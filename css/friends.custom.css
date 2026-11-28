@@ -149,6 +149,27 @@ body.fullheight {
     fill: var(--miku-teal-ink) !important;
 }
 
+/* Steam's TabSearchButton:hover paints a square dark grey box with a white
+   1px border behind the whole search row (the pointer is still there after
+   clicking into the field), so it showed as four dark corners around the
+   round field. The magnifier also turned white on the light header. */
+.TabSearchButton:hover {
+    background-color: transparent !important;
+    border-color: transparent !important;
+}
+
+.TabSearchButton:hover .ColorSelector {
+    stroke: var(--miku-teal-ink) !important;
+    fill: var(--miku-teal-ink) !important;
+}
+
+/* inputContainer clips to a 2px-radius box, which cut the focus ring off
+   the round field into faint square corners */
+.TabSearchButton .inputContainer {
+    overflow: visible !important;
+    border-radius: 999px !important;
+}
+
 /* ---------------------------------------------------------------------
    2. Friend list body
    --------------------------------------------------------------------- */
@@ -325,6 +346,14 @@ body.fullheight {
 /* AvatarFrame (animated / seasonal frames): hidden, the round avatar is the frame */
 .avatarHolder .avatarFrame {
     display: none !important;
+}
+
+/* Mini profile (the card that opens when hovering a friend): the avatar is
+   round here too, but its holder keeps Steam's square drop shadow, which
+   drew a square edge around it. The profile frame there is a separate
+   image (Frame) and stays. */
+.miniProfileHover .avatarHolder {
+    box-shadow: none !important;
 }
 
 .avatarHolder {
@@ -713,6 +742,12 @@ body.fullheight {
     color: var(--miku-teal-ink);
 }
 
+/* Steam turns these two buttons' text white on hover / focus; the icons are
+   coloured above, this keeps anything else in them teal too */
+.RVIs84dAE6wHcjH9tkinc:is(.Aupswi7-c-w3XwNO5cp2i, ._3zOBeq5W4cNK3lRz_7aroW):is(:hover, :focus) {
+    color: var(--miku-teal-ink) !important;
+}
+
 /* EmoticonPickerButton */
 .RVIs84dAE6wHcjH9tkinc.Aupswi7-c-w3XwNO5cp2i {
     background: rgba(var(--miku-teal-rgb), 0.15) !important;
@@ -779,6 +814,11 @@ body.fullheight {
     background: rgba(var(--miku-teal-rgb), 0.25);
 }
 
+/* Steam: #40434a on hover */
+.UA15KlVbtDSJkqSpIAMIN:hover {
+    background: rgba(var(--miku-teal-rgb), 0.4) !important;
+}
+
 /* Group chat channel list */
 .chatRoomTextChannel:hover,
 .chatRoomVoiceChannel:hover .chatRoomVoiceChannelName {
@@ -793,11 +833,34 @@ body.fullheight {
    5. Emoji / sticker picker
    --------------------------------------------------------------------- */
 
-/* FilterInputContainer > FilterInput */
-.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf {
+/* FilterInputContainer > FilterInput: the same round field as the friends
+   list search. Steam's own :hover / :focus rule is !important and one class
+   more specific (#2b2c2f), and DialogTextInputBase:focus adds a dark inset
+   shadow, so the container class is doubled to outrank both. */
+.EuFePPYFGrcf99uLXmBYN.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf,
+.EuFePPYFGrcf99uLXmBYN.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf:hover,
+.EuFePPYFGrcf99uLXmBYN.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf:focus {
     background: rgba(255, 255, 255, 0.9) !important;
     color: var(--miku-text) !important;
-    border: 1px solid var(--glass-line);
+    border: 1px solid var(--glass-line) !important;
+    border-radius: 999px !important;
+    box-shadow: none !important;
+    padding-inline-start: 12px !important;
+    outline: none;
+}
+
+.EuFePPYFGrcf99uLXmBYN.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf:focus {
+    border-color: var(--miku-teal) !important;
+    box-shadow: 0 0 0 3px rgba(var(--miku-teal-rgb), 0.18) !important;
+}
+
+.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf::placeholder {
+    color: var(--miku-text-3) !important;
+}
+
+/* Tabs: Steam draws a dark 2px line (#2b2c2f) under the category icons */
+._1yVkTX9Mo_7qb2sxWhM0Cr /* Tabs */ {
+    border-bottom-color: var(--glass-line) !important;
 }
 
 /* Tab / TabContent / Tab.Active */

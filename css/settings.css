@@ -53,6 +53,18 @@ body.ModalDialogBody {
     color: var(--miku-text) !important;
 }
 
+/* .DisabledItem (a page that can't be opened right now): Steam paints the
+   row #23262e, hovered or not, and its selector outranks the hover above */
+._1-vlriAtKYDViAEunue4VO.oUzYn48NLkHPRjiT8W86M,
+._1-vlriAtKYDViAEunue4VO.oUzYn48NLkHPRjiT8W86M:hover {
+    background: transparent !important;
+}
+
+._1-vlriAtKYDViAEunue4VO.oUzYn48NLkHPRjiT8W86M ._2PPbMrzl8PKBwpkjYs9b0i,
+._1-vlriAtKYDViAEunue4VO.oUzYn48NLkHPRjiT8W86M ._1rD8X96FdnksZLvRRlEiCR {
+    color: var(--miku-text-3) !important;
+}
+
 /* .Active page: soft rounded aqua fill, like the selected game in the
    library sidebar (no coloured side bar) */
 ._1-vlriAtKYDViAEunue4VO._2DpXjzK3WWsOtUWUrcuOG7 {

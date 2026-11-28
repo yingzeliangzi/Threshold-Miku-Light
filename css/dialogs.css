@@ -92,6 +92,35 @@
     color: var(--miku-text) !important;
 }
 
+/* Two-line options (Properties > Updates): Steam colours the title line
+   itself (#dcdedf), its "グローバル設定を使用" prefix and the description
+   line light grey, so the row colour above never reaches them */
+._30wJO3MC4x-I1OWpy1TAeE ._3g-QHB82IGz91Hsk1Hw4lh /* DropDownLabelTitle */ {
+    color: var(--miku-text) !important;
+}
+
+._30wJO3MC4x-I1OWpy1TAeE .TlSg5YiFT0KKv6hj9YlKm /* DefaultOptionText */ {
+    color: var(--miku-text-2) !important;
+}
+
+._30wJO3MC4x-I1OWpy1TAeE .cbinvNOoQE045ZV5gCk_N /* DropDownLabelDescription */ {
+    color: var(--miku-text-3) !important;
+}
+
+/* DriveSettingsButton (the "..." next to the drive picker in Settings >
+   Storage): Steam's dark slate square #3d4450 with a white icon */
+._1WKUOT3FdB9-48MMP0Tz9l {
+    background: rgba(255, 255, 255, 0.85) !important;
+    box-shadow: inset 0 0 0 1px var(--glass-line);
+    border-radius: 6px !important;
+    color: var(--miku-text-2) !important;
+}
+
+._1WKUOT3FdB9-48MMP0Tz9l:is(:hover, :focus) {
+    background: rgba(var(--miku-aqua-rgb), 0.55) !important;
+    color: var(--miku-teal-ink) !important;
+}
+
 /* Drive picker rows (Settings > Storage, install dialog):
    InstallDropdownOption > icon + DriveName (+ default-drive star) + DriveSize.
    Steam greys the other drives and turns the selected one white. */
@@ -445,6 +474,11 @@
     border-radius: 8px !important;
 }
 
+/* ...and Steam turns its text light grey (#b8bcbf) while hovered or pressed */
+._36KTbApKz0VLY9Q6lGt4aH:is(:hover, :active) {
+    color: var(--miku-text) !important;
+}
+
 /* (.DialogContent prefix: outranks the general ".DialogContent input" box below) */
 .DialogContent ._36KTbApKz0VLY9Q6lGt4aH input {
     background: transparent !important;
@@ -542,6 +576,13 @@
 .eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI:hover,
 .eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI:focus-within {
     background: rgba(255, 255, 255, 0.92) !important;
+}
+
+/* Field.Classic.Clickable rows: on hover Steam turns the text white (its
+   #3d4450 hover background is switched off again in the desktop UI, so the
+   white text lands on the light card) */
+.eKmEXJCm_lgme24Fp_HWt._2QgNsvFPYTZ5yRiTm7mUyu._2HuzvKQ2QMUJ-JJOeApaF1:hover /* Field.Classic.Clickable */ {
+    color: var(--miku-text) !important;
 }
 
 /* FieldLabel / FieldDescription */
@@ -667,6 +708,7 @@
 
 .Oo5JPcEk_erKEYAzYp2nY:hover {
     background: var(--miku-teal-wash) !important;
+    color: var(--miku-text) !important; /* Steam: white */
 }
 
 .Oo5JPcEk_erKEYAzYp2nY.gkgG-dWgjpwS_aqlcMNTM /* .Active */ {
@@ -752,6 +794,7 @@
 
 .DialogContent ._1SKB0Xc7OpWlOlr-wSi8ho:hover {
     background: rgba(var(--miku-aqua-rgb), 0.85) !important;
+    color: var(--miku-text) !important; /* Steam: #b8bcbf */
 }
 
 .DialogContent .X3pN_ESh0aoxmm2nK65Hu /* BetaHeaderRow (sits above BetasTable) */ {
@@ -760,7 +803,7 @@
 }
 
 /* DLC rows: name links teal on hover, date and size a step softer */
-.DialogContent ._3sXdOJ9DEh5zdS54_ptwgW .bP2Ipgau61tQ0ZGNU5LM /* Name */:hover,
+.DialogContent ._3sXdOJ9DEh5zdS54_ptwgW .bP2Ipgau61tQ0ZGNU5LM:hover /* Name */,
 .DialogContent ._3sXdOJ9DEh5zdS54_ptwgW .bP2Ipgau61tQ0ZGNU5LM:hover * {
     color: var(--miku-teal-ink) !important;
 }
@@ -882,4 +925,85 @@
 
 .MillenniumSettings .DialogDropDown_CurrentDisplay {
     color: #fff;
+}
+
+/* --- Game servers window (表示 > ゲームサーバー, ServerBrowserDialog) ---
+   Its tab / search / filter buttons are plain DialogButtons (neither Primary
+   nor Secondary), so they kept Steam's slate; the server list is #23262e with
+   a #3d4450 header row, and the selected row a blue gradient */
+._2rxrVvbku0AC8Qbequ4-z9 .DialogButton:not(.Primary) {
+    background: rgba(255, 255, 255, 0.85) !important;
+    color: var(--miku-text) !important;
+    box-shadow: inset 0 0 0 1px var(--glass-line) !important;
+    border-radius: 8px !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 .DialogButton:not(.Primary):hover {
+    background: rgba(var(--miku-aqua-rgb), 0.55) !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 .DialogButton:not(.Primary) svg {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* SwitchTabButton.Selected / ToggleShowFilterDetailsButton.Selected (#67707b),
+   SearchButton.SearchActive / NewSearchButton and ConnectButton (#1a9fff) */
+._2rxrVvbku0AC8Qbequ4-z9 :is(._1jEPp-_Fn1YtGfHenAZ7fT, ._30Bn7zCGRm9mu2m62-VXOF).L3t04yaV4NIy6qhVIquGp,
+._2rxrVvbku0AC8Qbequ4-z9 ._2KYMMVVayBKt9_rEg88mBZ:is(.B0KOfNkg7hq7nxHumDWOJ, ._3pbT219wBus5oyCafaW8dR),
+._2rxrVvbku0AC8Qbequ4-z9 ._21aBXrQ2uW4XxfgS8OM8Z-:not(.Disabled) {
+    background: var(--miku-teal-fill) !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 :is(._1jEPp-_Fn1YtGfHenAZ7fT, ._30Bn7zCGRm9mu2m62-VXOF).L3t04yaV4NIy6qhVIquGp svg,
+._2rxrVvbku0AC8Qbequ4-z9 ._2KYMMVVayBKt9_rEg88mBZ:is(.B0KOfNkg7hq7nxHumDWOJ, ._3pbT219wBus5oyCafaW8dR) svg {
+    color: #fff !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 ._2_4_nZy-T2C3pHa81tGH76 /* ServerList */ {
+    background: rgba(255, 255, 255, 0.72) !important;
+    border: 1px solid var(--glass-line) !important;
+    box-shadow: none !important;
+    border-radius: 8px;
+    overflow: hidden;
+    color: var(--miku-text) !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 ._2cIK-w-zexbpzoh8jWH-tn /* ServerListHeaderCtr */ {
+    background: rgba(var(--miku-aqua-rgb), 0.55) !important;
+    font-weight: 600;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 ._3mCrTKGesl-jD-k-buQ13_ /* SelectColumnsButton */ {
+    background: transparent !important;
+    color: var(--miku-text-2) !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 ._3mCrTKGesl-jD-k-buQ13_:hover {
+    background: rgba(var(--miku-aqua-rgb), 0.85) !important;
+    color: var(--miku-teal-ink) !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 ._1XAm7DWwrTa6XnYYJ5kxAK /* ColumnResizer */ {
+    background: transparent !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 ._1XAm7DWwrTa6XnYYJ5kxAK span {
+    border-left-color: rgba(var(--miku-ink-rgb), 0.2) !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 ._3mOBJyckqa4Zt5FoB_dBhZ:hover /* ServerListHeaderSort */,
+._2rxrVvbku0AC8Qbequ4-z9 ._1PuPpIr-INhTmdxOBEIaoE.YqWIL4IWbXSsejmllz4iL /* CurrentSortCol */ {
+    color: var(--miku-teal-ink) !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 .c8HfPY9sQZdSZtTna_qYB:hover /* ServerRow */ {
+    background: rgba(var(--miku-aqua-rgb), 0.4) !important;
+}
+
+._2rxrVvbku0AC8Qbequ4-z9 ._3vedM8he3cvXOGRug4HKZE /* SelectedRow */,
+._2rxrVvbku0AC8Qbequ4-z9 ._3vedM8he3cvXOGRug4HKZE:hover {
+    background: rgba(var(--miku-aqua-rgb), 0.75) !important;
+    color: var(--miku-text) !important;
 }

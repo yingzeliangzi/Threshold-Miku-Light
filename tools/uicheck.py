@@ -6,10 +6,14 @@
   python uicheck.py dark <window>                   elements painting a dark background
   python uicheck.py outline <window> <selector> [depth] [kids]
                                                     DOM tree with colours and backgrounds
+  python uicheck.py sweep <window>                  DOM-only check (works on hidden windows):
+                                                    dark backgrounds + text below 3:1 against
+                                                    the blended background behind it
 
 <window> is a regex on the window title: '^Steam$' (main window),
 'フレンドリスト' or 'Friends List', 'Steam設定' or 'Steam Settings', 'Root Menu$' ...
-Run "node cdp.mjs list" for all titles. The window must be visible (not minimised).
+Run "node cdp.mjs list" for all titles. contrast / dark need the window visible (not
+minimised or covered); sweep does not.
 
 Hashed classes in the output are shown as ReadableName{hash-prefix}; this needs
 classmap.json from "python steamclass.py export". "contrast" needs Pillow
@@ -109,6 +113,18 @@ def cmd_dark(window):
         print(f"{it['tag']}.{cls}  [{it['x']},{it['y']} {it['w']}x{it['h']}]  bg={it['bc']} {it['bi']}")
 
 
+def cmd_sweep(window):
+    res = json.loads(cdp(window, 'evalfile', str(TOOLS / 'page' / 'sweep.js')))
+    print(f"== {res['title']}: {len(res['dark'])} dark backgrounds, {len(res['text'])} low-contrast texts")
+    for it in res['dark']:
+        print(f"  DARK {it['w']}x{it['h']} bg={it['bg']} {it['bi'] if it['bi'] != 'none' else ''}  \"{it['t'][:30]}\"")
+        print('       ' + ' < '.join(readable('.' + c.split('.', 1)[1]) if '.' in c else c for c in it['chain'][:3]))
+    for it in res['text']:
+        art = ' (over artwork)' if it['art'] else ''
+        print(f"  TEXT {it['cr']:4.2f} \"{it['t'][:30]}\" {it['color']} on {it['bg']}{art}")
+        print('       ' + ' < '.join(readable('.' + c.split('.', 1)[1]) if '.' in c else c for c in it['chain'][:3]))
+
+
 def cmd_outline(window, selector, depth='6', kids='6'):
     args = json.dumps([selector, int(depth), int(kids)])
     print(readable(cdp(window, 'evalfile', str(TOOLS / 'page' / 'outline.js'), args)))
@@ -123,6 +139,8 @@ def main():
         cmd_contrast(a[1], float(a[2]) if len(a) > 2 else 3.0)
     elif a[0] == 'dark':
         cmd_dark(a[1])
+    elif a[0] == 'sweep':
+        cmd_sweep(a[1])
     elif a[0] == 'outline' and len(a) >= 3:
         cmd_outline(*a[1:])
     else:

@@ -93,6 +93,78 @@
     color: var(--miku-text-3) !important;
 }
 
+/* NotificationHeader: the "お知らせ" title is white (invisible on the light
+   menu) and "すべて表示" is a dark slate button */
+.MCa4RMSvWJwwWjcZP2wTT ._3zQLPuC3M-NPNa1tVda9Dz /* AllNotificationsTitle */ {
+    color: var(--miku-teal-ink) !important;
+    font-weight: 600;
+}
+
+.MCa4RMSvWJwwWjcZP2wTT ._1oERP7bVictkby2hP4BBva /* AllNotificationsButton */ {
+    background: var(--miku-teal-fill) !important;
+    color: #fff !important;
+    border-radius: 6px !important;
+}
+
+.MCa4RMSvWJwwWjcZP2wTT ._1oERP7bVictkby2hP4BBva:hover {
+    background: var(--miku-teal-fill-hover) !important;
+}
+
+/* Read items (StandardTemplateDesktop): translucent slate rows with white
+   text; hover went darker still */
+._3B8wRA4H7e_oSksYNqpSPv {
+    background: rgba(255, 255, 255, 0.6) !important;
+    border-radius: 8px;
+    color: var(--miku-text) !important;
+}
+
+._3B8wRA4H7e_oSksYNqpSPv:hover,
+._3B8wRA4H7e_oSksYNqpSPv._1B1XTNsfuwOaDPAkkr8M42:hover {
+    background: rgba(var(--miku-aqua-rgb), 0.55) !important;
+}
+
+._3B8wRA4H7e_oSksYNqpSPv ._2MGSmn9lIFnmLVIX49POSx /* Title */ {
+    color: var(--miku-text-2) !important;
+}
+
+._3B8wRA4H7e_oSksYNqpSPv :is(._3hEeummFKRey8l5VXxZwxz /* SubText */, ._7XKFnSNjW_tHfyxaezoD3 /* Timestamp */, ._2auM-VHPU-KKomAWyuWrSV /* Icon */) {
+    color: var(--miku-text-3) !important;
+    fill: var(--miku-text-3) !important;
+}
+
+/* Pinned rows on top (PinnedTemplateDesktop, e.g. "4件の新しいフレンドリクエスト"):
+   dark slate #3d4450 with light grey text */
+._3k90ug209sE23xAMqcM74s {
+    background: rgba(var(--miku-aqua-rgb), 0.45) !important;
+    border-radius: 8px !important;
+}
+
+._3k90ug209sE23xAMqcM74s:hover {
+    background: rgba(var(--miku-aqua-rgb), 0.75) !important;
+}
+
+._3k90ug209sE23xAMqcM74s :is(.h-lNlCUnCRbIcn38-Oqaw /* PinnedBody */, ._2auM-VHPU-KKomAWyuWrSV /* Icon */) {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* Count bubble: Steam blue */
+:is(._3B8wRA4H7e_oSksYNqpSPv, ._3k90ug209sE23xAMqcM74s) .CRYjulQaQOjokS7b_8cOH {
+    background-color: var(--miku-teal-ink) !important;
+}
+
+/* "No notifications" text: #b8bcbf */
+.p2CKe5nuC_8YgWL_lZbNn .cam5nVZiJHP17RZlbXzmE {
+    color: var(--miku-text-3) !important;
+}
+
+/* --- Account menu popup: account name and wallet balance are Steam's light
+   blue #4cb4ff (2.2:1 on the light menu) --- */
+.HoGkIKTQnkTEFGjqO-GMl :is(._11phBiBefcVQdzrnrezkKa, ._2jphjrSifC6orDT4g_7Wd),
+._11phBiBefcVQdzrnrezkKa,
+._2jphjrSifC6orDT4g_7Wd {
+    color: var(--miku-teal-ink) !important;
+}
+
 /* --- Add non-Steam game dialog list (AddNonSteamGameDialogContent > GameList) --- */
 .zhaKeChn9HPNSMtk0ami_ ._1e6tjguQEHdYIehM9aRmO5 {
     background: rgba(255, 255, 255, 0.85);

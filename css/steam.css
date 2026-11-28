@@ -91,6 +91,19 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     border-bottom: 1px solid var(--glass-line);
 }
 
+/* Custom cursor on the window chrome. Steam marks the empty parts of the top
+   bars and the bottom bar as window drag regions, and over a drag region
+   Windows draws its own arrow and ignores the CSS cursor. Only TitleBar (the
+   thin Steam / 表示 / フレンド row) stays draggable, so the window can still
+   be moved; SuperNavBar (back / forward + ストア / ライブラリ ...) and
+   BottomBar become ordinary page. */
+._3Z3ohQ8-1NKnCZkbS6fvy /* SuperNavBar */,
+._3Z3ohQ8-1NKnCZkbS6fvy *,
+._3vCzSrrXZzZjVJFZNg9SGu /* BottomBar */,
+._3vCzSrrXZzZjVJFZNg9SGu * {
+    -webkit-app-region: no-drag !important;
+}
+
 /* RootMenuButton (Steam / 表示 / フレンド ...) */
 ._2UyOBeiSdBayaFdRa39N2O,
 ._2UyOBeiSdBayaFdRa39N2O .bSKGlAJG2UVWTsntEJY2v /* SteamButton */ {
@@ -123,6 +136,11 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     color: var(--miku-text-2);
 }
 
+/* Steam: #dcdedf on hover, almost invisible on the light bar */
+._25lBLzuVeYAUG279up4xP8._1LYTHQzcI1u6tcxbbcc5V3:hover {
+    color: var(--miku-teal-ink) !important;
+}
+
 ._25lBLzuVeYAUG279up4xP8._2cO0HdvLEGAdhosLekWsmo /* Arrow.Disabled */ {
     color: rgba(61, 82, 96, 0.30);
 }
@@ -140,8 +158,10 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     color: var(--miku-teal-ink) !important;
 }
 
+/* (!important: Steam's NotificationsButton.WasNew / .NoNew and the Family View
+   lock buttons set the hovered icon to #b8bcbf / white with a longer selector) */
 ._3cykd-VfN_xBxf3Qxriccm ._2Szzh5sKyGgnLUR870zbDE ._34bQcTHo5QKzuujoEyU1tm /* Icon */ {
-    color: inherit;
+    color: inherit !important;
 }
 
 /* AccountMenu (avatar + name + wallet) */
@@ -177,10 +197,7 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
 .title-bar-actions .title-area-icon {
     color: var(--miku-text-2);
 }
-
-.title-bar-actions .title-area-icon:not(.closeButton):hover {
-    background: var(--miku-teal-wash-strong);
-}
+/* (their hover is in global.css, shared with every window) */
 
 
 /* --- Right-click menus inside the main window ---
@@ -923,6 +940,35 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     background: transparent !important;
     border-color: transparent;
     box-shadow: none;
+}
+
+/* Rollup ("新コンテンツリリース": a developer's new DLC / content carousel).
+   Steam lays a dark grey radial gradient over the card and writes the
+   title, description and "view all" link in light grey */
+._2UySYiE8fUGGugkHVm1Qb ._2kqz-bSlDu-I49_cV_wicB /* Rollup Contents */ {
+    background: transparent !important;
+    border-color: transparent !important;
+}
+
+._2UySYiE8fUGGugkHVm1Qb ._3hubFyqcbN0Tp93ajVPHLl /* CarouselHeader */ {
+    color: var(--miku-text) !important;
+    font-weight: 600;
+}
+
+._2UySYiE8fUGGugkHVm1Qb ._1M3piztNHu7tsD7h8OgpuI /* CarouselBody */ {
+    color: var(--miku-text-2) !important;
+}
+
+._2UySYiE8fUGGugkHVm1Qb ._2o5c89vAnrXN8C60QTSMqO /* HeaderPageControls (page count, close) */ {
+    color: var(--miku-text-3) !important;
+}
+
+._2UySYiE8fUGGugkHVm1Qb ._3m6qdpFN3Mop0iw9ZE3RRa /* ViewAll */ {
+    color: var(--miku-teal-ink) !important;
+}
+
+._2UySYiE8fUGGugkHVm1Qb ._3m6qdpFN3Mop0iw9ZE3RRa:hover {
+    color: var(--miku-teal) !important;
 }
 
 /* Links bar: Link > Text (ストアページ / DLC / コミュニティハブ ...) */
@@ -1703,6 +1749,53 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     flex: 1 1 auto !important;
 }
 
+/* Shared from another library: "あなたのSteamライブラリから共有。" is grey
+   (#89959a) and its "優先するコピーを変更" link Steam's light blue */
+.z8GYwNt_nbBZrf7OVjs-s /* Row.SharedLibrary */ {
+    color: var(--miku-text-2) !important;
+}
+
+.z8GYwNt_nbBZrf7OVjs-s ._2g3Gley034M1ZGhcq005s /* ChooseButton */ {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* "最新ニュースを閲覧" at the end of the activity feed (ViewLastNews): grey */
+._1EC1xjjUGqI7fqX6PVzJA3,
+._1EC1xjjUGqI7fqX6PVzJA3 span {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* "アクティビティ終了" (EndofFeed > EndText): Steam grey #8c9193 */
+._3jmKNZy10zi_ZKGqluFltQ {
+    color: var(--miku-text-3) !important;
+}
+
+/* "おすすめ" header over a featured event (PartnerEventFeaturedHeader):
+   a Steam-blue gradient, Miku teal here */
+._1WdC0YUP8FT0dYWZ-QIVZL {
+    background: linear-gradient(to right, var(--miku-teal-ink) 0%, rgba(15, 122, 115, 0.6) 35%, rgba(15, 122, 115, 0.12) 100%) !important;
+    color: #fff !important;
+}
+
+/* Steam client update / beta notices (Alert, module "UpdateAlert"): solid
+   Steam blue #1a9fff with white text (2.8:1) and dark slate progress bars.
+   Deep teal here; the red .Error variant stays as it is */
+._2iJsgdTIX9Tj23rWnB7Q-c:not(._2T8739wyg0K9mokTXWytuZ) /* Alert */ {
+    background-color: var(--miku-teal-ink) !important;
+}
+
+._2iJsgdTIX9Tj23rWnB7Q-c .uU3MM6b-4fpd3VsXT0M9Q /* ProgressTrack */ {
+    background-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+._2iJsgdTIX9Tj23rWnB7Q-c .pLUgQmqhYXuq7QbCIVo-5 /* Progress */ {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+._2iJsgdTIX9Tj23rWnB7Q-c .P_5THUb6lQkQp_hP7WGOD /* Percentage (#3d4450) */ {
+    color: #fff !important;
+}
+
 
 /* =====================================================================
    6. Collections page
@@ -1738,6 +1831,55 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
 ._3IWn-2rn7x98o5fDd0rAxb._2_dwxMdH27kBf-gQ3Wrk7z ._1J1LQ0vGtpM3n0xw7XwQM6 /* CollectionLabel */ {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
+}
+
+/* Collection tiles: Steam's navy base #313d53 (#6278a3 on hover) under the
+   blurred-cover haze, dimmed covers and white uppercase labels. Light glass
+   here: the haze becomes a pastel tint of the covers, the covers keep their
+   own colours, and the label is dark with a white halo like the shelf titles. */
+._3IWn-2rn7x98o5fDd0rAxb:not(._2_dwxMdH27kBf-gQ3Wrk7z) /* Collection */ {
+    background: rgba(250, 253, 253, 0.88) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 10px !important;
+    box-shadow: var(--glass-shadow) !important;
+}
+
+._3IWn-2rn7x98o5fDd0rAxb:not(._2_dwxMdH27kBf-gQ3Wrk7z):is(:hover, :focus) {
+    background: rgba(var(--miku-aqua-rgb), 0.7) !important;
+    box-shadow: 0 10px 22px rgba(var(--miku-deep-rgb), 0.22) !important;
+}
+
+/* DropTarget (a game dragged onto the tile): Steam blue */
+._3IWn-2rn7x98o5fDd0rAxb._2AN97sM1rwSxFm4tZqB4JK {
+    background: rgba(var(--miku-aqua-rgb), 0.8) !important;
+    border: 2px solid var(--miku-teal) !important;
+}
+
+/* CapsuleImage: Steam brightens the covers (contrast .8, brightness 1.3) to
+   lift them off the navy, which only washes them out on a light tile; the
+   dark "box edge" borders and shadow are softened */
+._3IWn-2rn7x98o5fDd0rAxb ._2zbkblS0wKex2zlrf1kmkQ {
+    filter: none !important;
+    border-left-color: rgba(var(--miku-ink-rgb), 0.35) !important;
+    border-bottom-color: rgba(var(--miku-ink-rgb), 0.35) !important;
+    box-shadow: -6px 10px 16px rgba(var(--miku-deep-rgb), 0.25) !important;
+}
+
+._3IWn-2rn7x98o5fDd0rAxb:not(._2_dwxMdH27kBf-gQ3Wrk7z) ._1J1LQ0vGtpM3n0xw7XwQM6 /* CollectionLabel */ {
+    color: var(--miku-text) !important;
+    font-weight: 700 !important;
+    text-shadow: 0 0 2px #fff, 0 0 6px rgba(255, 255, 255, 0.95), 0 0 14px rgba(255, 255, 255, 0.85) !important;
+}
+
+._3IWn-2rn7x98o5fDd0rAxb:not(._2_dwxMdH27kBf-gQ3Wrk7z) ._36QQLBgXFUVTOhU9jMkCWD /* CollectionLabelCount */ {
+    color: var(--miku-text-2) !important;
+}
+
+/* DynamicCollection badge (bottom-right icon): white on a dark square */
+._3IWn-2rn7x98o5fDd0rAxb .sZaUDqkKPd-EtHyaNfoKG svg {
+    fill: var(--miku-teal-ink) !important;
+    background-color: rgba(255, 255, 255, 0.9) !important;
 }
 
 /* Message (ここにドラッグしてホールドすると…, while dragging a game): white */

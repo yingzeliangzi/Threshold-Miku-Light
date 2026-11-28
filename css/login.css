@@ -141,7 +141,13 @@
     color: #fff !important;
 }
 
-/* MoreMenuIcon: Steam fills it white */
+/* MoreMenuIcon: Steam fills it white, and sets the icon itself white while
+   the button is hovered or focused; it follows the button colour instead
+   (grey on the white badge, white on the teal hover) */
+._1cpxSyGwDz13Qlo95Kbo5H ._3bvVUTxEPL3cm065bRRLEg ._1ytPahj2hONDeZYLCN7eEu {
+    color: inherit !important;
+}
+
 ._1cpxSyGwDz13Qlo95Kbo5H ._3bvVUTxEPL3cm065bRRLEg ._1ytPahj2hONDeZYLCN7eEu svg * {
     fill: currentColor !important;
     stroke: currentColor !important;

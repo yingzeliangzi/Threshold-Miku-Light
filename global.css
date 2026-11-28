@@ -103,6 +103,36 @@
     color: var(--miku-text);
 }
 
+/* Window controls (minimise / maximise) in every window: Steam's hover is a
+   dark #3d4450 square (.DesktopUI / .friendsui-container .title-area-icon:hover) */
+.title-bar-actions .title-area-icon:not(.closeButton):hover {
+    background: var(--miku-teal-wash-strong) !important;
+}
+
+/* Steam's newer control kit (ControlBox + Variant-*, e.g. the 通知方法 pickers
+   in Settings > Notifications): the backgrounds come from dark design tokens
+   (--color-dull-6 ... -12, #1D1F23) and the keyboard focus ring is white.
+   Steam wraps these rules in :where(), so plain class selectors here win. */
+._2gL71Yq-HzVI9oOGyWu3jH:is(.xqG5GdDEeYauX2ots2DLl /* basic */, .EFvA4gLIikUE06LDGCqg5 /* highlight */,
+    ._2RYWJyn7v0tvoY5cR63QuI /* inset-focus */, ._2Z-Zr4UW8-jHrU5olM_rpn /* inset */,
+    ._32JdL4FubsmwHfHXm6OB9I /* inset-glass */, ._2qQgKJgeeqc9lEI-i7HdsM /* dim */) {
+    --bg-color: rgba(255, 255, 255, 0.85);
+    --bg-color-hover: #fff;
+    --bg-color-focus: #fff;
+    --bg-color-active: rgba(var(--miku-aqua-rgb), 0.55);
+    color: var(--miku-text);
+    box-shadow: inset 0 0 0 1px var(--glass-line);
+}
+
+._2gL71Yq-HzVI9oOGyWu3jH._3vxqpebgJYIYNTcigTXx21 /* ControlBox.Variant-bare */ {
+    --bg-color-hover: rgba(var(--miku-aqua-rgb), 0.45);
+    --bg-color-focus: rgba(var(--miku-aqua-rgb), 0.45);
+}
+
+._2gL71Yq-HzVI9oOGyWu3jH:focus-visible {
+    outline-color: var(--miku-teal) !important;
+}
+
 /* Thin rounded scrollbars everywhere */
 ::-webkit-scrollbar {
     width: 6px;

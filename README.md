@@ -92,8 +92,9 @@ Miku/
 | Item | Details |
 |------|------|
 | Font | **PingFang SC** everywhere, falling back to Segoe UI / Microsoft YaHei (Don't you all think PingFang looks great?) |
-| Mouse cursor | Custom PNG cursor |
+| Mouse cursor | Custom PNG cursor, also over the empty parts of the tab row and the bottom bar; only the thin top row (Steam / View / Friends ...) is still a window drag area, and over a drag area Windows always shows its own arrow |
 | Scrollbars | Thin (6px), rounded, translucent teal |
+| Window buttons | Hovering minimise / maximise shows a light aqua square in every window (friends list, chat, settings, popups) instead of Steam's dark one |
 | Main colors | The official Miku color `#39C5BB` is for things you can click or that are selected; sakura pink is only a small accent |
 | Section headings | Always "text + a thin line fading out to the right"; no colored bars on the left (that's the typical AI-generated look) |
 | Panels | Near-white frosted glass (translucent white + blur) with neutral dark text `#1b2a33`, so the background art keeps its own colors |
@@ -116,6 +117,7 @@ All colors are defined in `:root` in `global.css`; to change the palette, only e
 | Item | Details |
 |------|------|
 | Main background | `mainBG.jpg` covers the whole page, with transparent panels on top |
+| Client update notices | Steam's "client updated" / beta notices are deep teal instead of Steam blue |
 | Top bar / bottom bar | Light frosted glass; account name, wallet balance and notification buttons are dark text on a light background |
 | Address bar | The URL bar above store / community pages is light frosted glass with a dark URL and icons (black in vanilla Steam); hovering the URL or reload button shows a white glass pill |
 | Store / community pages | Transparent instead of Steam's navy, so the background art shows through a deep-teal veil that keeps the white text readable (the veil strength is `--miku-web-veil` at the top of `css/webkit.css`) |
@@ -136,6 +138,8 @@ All colors are defined in `:root` in `global.css`; to change the palette, only e
 | Play button | Miku teal gradient + white bold text |
 | Info bar | Light frosted glass, dark teal labels |
 | Cards | Friends, achievements, DLC, Workshop etc. are all light glass cards; every post in the activity feed (including publisher news) is its own card; the "View community content" button at the bottom sits on the background with no strip behind it |
+| New content release | The carousel of a developer's new DLC ("New content release") is a light card with a dark title and description and a teal "View all in store" link |
+| Featured events and small labels | The "Recommended" header over a featured event is Miku teal instead of Steam blue; the "Shared from your library" line and its "Change preferred copy" link, "View latest news" and "End of activity" are readable |
 | Reviews | Your review card and reviews in the activity feed (yours and friends'): the verdict strip (Recommended, hours at review time) is a light aqua layer instead of Steam's dark grey; the review text, likes and comment counts are dark |
 | Activity feed | Status posts, shared screenshots / videos, badges and text-only news use dark text on the light cards, with no square box nested inside the rounded card |
 | Post-game summary / trading cards | The summary at the top of the page is a light glass card; the trading-card badge strip and the achievement progress bar are aqua / teal (dark in vanilla Steam) |
@@ -146,7 +150,7 @@ All colors are defined in `:root` in `global.css`; to change the palette, only e
 ### Collections / Downloads
 | Item | Details |
 |------|------|
-| Collections page | The title is a glass pill, "Create a new collection" is a dashed glass card |
+| Collections page | The title is a glass pill, "Create a new collection" is a dashed glass card; the collection tiles are light glass (dark navy in vanilla Steam) with the covers in their own colours and dark labels with a white halo, and a tile turns aqua while a game is dragged onto it |
 | Inside a collection | Vanilla Steam's dark blue background is replaced by the same blurred veil as the game page, so the background art shows; the title is followed by a thin line, and the sort dropdown is white; section headers that stick to the top while scrolling are frosted glass |
 | Cover hover card | The details card shown when hovering a game cover is light mist tinted with the game's own colors, with rounded corners, dark text and a teal "Playtime" heading (dark slate in vanilla Steam) |
 | Downloads page | `downloadBG.jpg` covers the whole page, the speed area at the top is frosted glass, and the queue below sits on one continuous glass sheet with teal section headings (no separate box per row) |
@@ -156,9 +160,10 @@ All colors are defined in `:root` in `global.css`; to change the palette, only e
 |------|------|
 | Background | `friendsBG.jpg` + a light veil |
 | Friend entries | Transparent, with a rounded light aqua highlight on hover |
-| Avatars | Discord style: round avatars with a status dot cut into the corner (online teal, in-game green, away an amber crescent, offline a hollow grey ring) instead of Steam's thin side bar; avatar frames are hidden. Also on your own avatar, chat tabs and the chat speaker line |
+| Avatars | Discord style: round avatars with a status dot cut into the corner (online teal, in-game green, away an amber crescent, offline a hollow grey ring) instead of Steam's thin side bar; avatar frames are hidden. Also on your own avatar, chat tabs and the chat speaker line. In the mini profile that opens when hovering a friend, the avatar has no square shadow behind it and the profile frame stays |
 | Group headers | Dark teal bold + a thin line extending to the right |
 | Status colors | Online / in-game / offline all use darker versions that are readable on a light background; the glow behind your own avatar follows your status (teal / green / amber); away friends' name and status line turn amber at full strength (Steam fades them to half) |
+| Search box | Round white field with a teal focus ring; no dark square around it while the pointer is on it, and the magnifier turns teal on hover |
 | Group chats bar | Miku teal gradient |
 
 ### Chat window
@@ -172,6 +177,7 @@ All colors are defined in `:root` in `global.css`; to change the palette, only e
 | Tab bar | Selected tab: white background + teal underline |
 | Toolbar buttons | Emoji, attachment and voice buttons are white rounded cards + teal icons |
 | Input box | Translucent white background + teal border |
+| Emoji picker | The search field is the same round white field as the friends list search, also while hovered or typing (dark in vanilla Steam); the line under the category tabs is a soft teal hairline instead of Steam's dark one |
 
 ### Settings / Dialogs
 | Item | Details |
@@ -181,10 +187,12 @@ All colors are defined in `:root` in `global.css`; to change the palette, only e
 | Toggles / radio buttons | Miku teal when on |
 | Dialogs | Light blue background + dark text + teal buttons; the overlay behind them is translucent frosted glass |
 | Install dialog | The install location list is white cards; the selected drive has a light aqua background + teal border |
-| Dropdown lists | Light glass lists with an aqua highlight (dark grey in vanilla Steam), e.g. the drive picker in Settings → Storage |
+| Dropdown lists | Light glass lists with an aqua highlight (dark grey in vanilla Steam), e.g. the drive picker in Settings → Storage; two-line options such as game Properties → Updates use dark text too |
 | Recordings & screenshots | Frosted light header with white glass buttons (the current view in teal); the game / media pickers, session view and screenshot viewer are light too (dark slate in vanilla Steam); the card shown while hovering a screenshot is light, and the cloud on uploaded screenshots is white with a dark edge, visible on dark shots |
 | Product activation | In "Activation successful", the game's name is highlighted in teal |
 | Popup windows | Windows such as Recordings & screenshots or game Properties fill the window edge to edge with square corners, like the window itself; the thin line along their top is Miku teal |
+| Game servers | View → Game Servers: light buttons with the selected tab in teal, a light server list with an aqua header row and aqua selection |
+| Newer Steam controls | Pickers built with Steam's newer control kit (e.g. the notification method pickers in Settings → Notifications) and the "..." drive button in Settings → Storage are white instead of dark slate |
 | Game Properties | The DLC list, the game versions & betas table and the Workshop list are light glass tables with aqua header rows; the selected version is teal. In Customization the logo sits on a light checkerboard with a thin dark outline, so white logos stay visible |
 
 ### Sign-in window
@@ -199,6 +207,7 @@ All colors are defined in `:root` in `global.css`; to change the palette, only e
 | Item | Details |
 |------|------|
 | All popup menus | Light glass + rounded corners + thin separators, Miku teal gradient on hover |
+| Notifications menu (bell) | Teal "Notifications" title and "Show all" button, light rows with an aqua hover, pinned items (e.g. new friend requests) aqua instead of dark slate; the account menu shows your account name and wallet in teal |
 | Right-click menu in the library | The game list's right-click menu and its Add / Remove / Manage submenus use the same light glass, with a light aqua hover; "Play" stays solid Miku teal like the Play button |
 
 ---
@@ -243,8 +252,22 @@ All colors are defined in `:root` in `global.css`; to change the palette, only e
 - Settings – all pages: setting rows were dark grey cards with black text, completely unreadable
 - Friends list: every row had a white block on top, messy
 - Menus: grey background + bright blue hover, didn't fit the theme
+- Main window: over the empty parts of the tab row and the bottom bar the custom cursor turned back into the Windows arrow, because Steam made them window drag areas
+- Library – game page: the "New content release" card (a developer's new DLC) was dark grey with light grey text
+- Game properties – Updates: the option titles and descriptions in the dropdowns were light grey on the light list
+- Friends list: with the search field active, four dark corners showed around the round field and the magnifier turned white
+- Friends list: the mini profile shown when hovering a friend drew a square edge around the round avatar
+- Chat window: the emoji picker's search field turned dark once hovered or clicked, and a dark line ran under its category tabs
+- Hover / focus states (found by comparing Steam's own CSS with the skin): disabled pages in the settings list went dark slate on hover; clickable setting rows, the Properties tag filter, install-folder rows and the DLC table header turned their text white or light grey on hover; chat message reactions went dark on hover; the account "…" button's icon disappeared while focused
+- Window buttons: hovering minimise / maximise in the friends list, chat, settings and popup windows showed Steam's dark square
+- Library: the Steam client update / beta notices were Steam blue with white text; the "Recommended" header over featured events was Steam blue; "Change preferred copy", "View latest news" and "End of activity" were light blue or light grey
+- Collections: every collection tile was Steam's dark navy
+- Settings – Notifications: the notification method pickers were dark slate with dark text, nearly invisible; Settings – Storage: the "..." drive button was a dark square
+- Notifications menu: the "Notifications" title was white on the light menu, "Show all" and pinned items were dark slate; the account menu showed the account name and wallet in Steam's light blue
+- Game servers window: the tab buttons, the server list and its header row were Steam's dark slate
+- Skin CSS: the DLC name hover rule had a stray space before a comment (`.Name /* Name */:hover` is read as `.Name :hover`), so it never matched the name itself
 
-Every selector has been checked against the current Steam version (all 617 hashed classes are valid), and the CSS comments note the readable names from Steam's source.
+Every selector has been checked against the current Steam version (all 683 hashed classes are valid), and the CSS comments note the readable names from Steam's source.
 
 ---
 
@@ -278,12 +301,15 @@ python steamclass.py hash _1LJqx_qFOC8199RBQO5kU8     # hashed -> readable name 
 python steamclass.py name PlayButton                  # readable name -> hashed
 python uicheck.py contrast "^Steam$"                  # find low-contrast, hard-to-read text in the main window
 python uicheck.py dark "^Steam$"                      # find dark blocks in the light theme
+python uicheck.py sweep "^Steam$"                     # dark blocks + low-contrast text from the DOM alone (works on hidden windows)
+python cssaudit.py states                             # Steam :hover / :focus rules that still beat the skin
+python cssaudit.py modules                            # Steam areas with dark rules the skin never touches (a checklist)
 python uicheck.py outline "^Steam$" "._3vCzSrrXZzZjVJFZNg9SGu" 3   # DOM structure with readable names
 node cdp.mjs list                                     # list the titles of all Steam windows
 node cdp.mjs "^Steam$" reloadcss                      # reload the CSS after editing, without restarting Steam
 ```
 
-The window argument is a regex for the window title, e.g. the main window `^Steam$`, the friends list `Friends List` (`フレンドリスト` in the Japanese client), settings `Steam Settings` (`Steam設定` in the Japanese client). Screenshot commands need the window to be showing (not minimized).
+The window argument is a regex for the window title, e.g. the main window `^Steam$`, the friends list `Friends List` (`フレンドリスト` in the Japanese client), settings `Steam Settings` (`Steam設定` in the Japanese client). Screenshot commands (`contrast`, `dark`) need the window to be showing (not minimized or covered); `sweep` and `cssaudit.py` don't.
 
 ---
 
