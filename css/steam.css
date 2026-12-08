@@ -93,10 +93,12 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
 
 /* Custom cursor on the window chrome. Steam marks the empty parts of the top
    bars and the bottom bar as window drag regions, and over a drag region
-   Windows draws its own arrow and ignores the CSS cursor. Only TitleBar (the
-   thin Steam / 表示 / フレンド row) stays draggable, so the window can still
-   be moved; SuperNavBar (back / forward + ストア / ライブラリ ...) and
-   BottomBar become ordinary page. */
+   Windows draws its own arrow and ignores the CSS cursor. SuperNavBar
+   (back / forward + ストア / ライブラリ ...) and BottomBar become ordinary
+   page here. TitleBar (the thin Steam / 表示 / フレンド row) is handled by
+   js/steam.js, which removes every drag region and moves the window itself;
+   without the skin's JavaScript it stays Steam's drag region (Windows arrow),
+   so the window can always be moved. */
 ._3Z3ohQ8-1NKnCZkbS6fvy /* SuperNavBar */,
 ._3Z3ohQ8-1NKnCZkbS6fvy *,
 ._3vCzSrrXZzZjVJFZNg9SGu /* BottomBar */,
@@ -704,6 +706,13 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
 ._2sGn0cBsD44TjnUIh-lx9d ._2RtE4QeKjPlWH1cqQFUfH3:hover {
     background: rgba(var(--miku-aqua-rgb), 0.6) !important;
     color: var(--miku-teal-ink) !important;
+}
+
+/* ProgressBarWrapper > ProgressBar (the thin bar under "ダウンロード中: 5/7"):
+   Steam blue #1a9fff on a black #000000 track */
+._2_FomluqqgQ2Hx8ON3AVep .wi0pDywRgOCxhG7OqQNaA {
+    --color-progress-bar-foreground: var(--miku-teal) !important;
+    --color-progress-bar-background: rgba(var(--miku-ink-rgb), 0.18) !important;
 }
 
 /* LibraryItemActionButton (download / play button on library tiles) */
@@ -1445,6 +1454,179 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     color: var(--miku-text-3) !important;
 }
 
+/* Hovering like / comment / reaction: Steam's dark slate square (#323941)
+   with #ccc icons and counts */
+._1_cYNJSvS6IXs9vLTEYjy5 ._1yWgPveQ73QeYCdLcs6oFQ ._3Mds9UG-5yRsWUclIV_Y9q:hover /* CanClick */ {
+    background-color: var(--miku-teal-wash) !important;
+}
+
+._1_cYNJSvS6IXs9vLTEYjy5 ._1yWgPveQ73QeYCdLcs6oFQ ._3Mds9UG-5yRsWUclIV_Y9q:hover :is(._3grvnr9zzkvx6NoBOdmTnf, ._2RkIcXHXACX4EdBluR3nAH, ._1S3Q9rK5wn6PAIXII0mBz4) /* Like / Comment / ReactionCount */ {
+    color: var(--miku-teal-ink) !important;
+}
+
+._1_cYNJSvS6IXs9vLTEYjy5 ._1yWgPveQ73QeYCdLcs6oFQ ._3Mds9UG-5yRsWUclIV_Y9q:hover svg,
+._1_cYNJSvS6IXs9vLTEYjy5 ._1yWgPveQ73QeYCdLcs6oFQ ._3Mds9UG-5yRsWUclIV_Y9q:hover path {
+    fill: var(--miku-teal-ink) !important;
+    stroke: var(--miku-teal-ink) !important;
+}
+
+/* Your own like (RatingIcon.UserRated): Steam blue, Miku teal here */
+._1_cYNJSvS6IXs9vLTEYjy5 ._1yWgPveQ73QeYCdLcs6oFQ ._2gr2M1hKDYXcLNwR7k05oF,
+._1_cYNJSvS6IXs9vLTEYjy5 ._1yWgPveQ73QeYCdLcs6oFQ ._2gr2M1hKDYXcLNwR7k05oF path {
+    fill: var(--miku-teal) !important;
+    stroke: var(--miku-teal) !important;
+}
+
+/* --- Comments under an activity item (e.g. a shared screenshot someone
+   commented on). ActivityCommentThread is Steam's dark slate box
+   rgba(36, 40, 47, .8) with grey #a0a0a0 comments. Its first child is the
+   item's own award / comment / like row (RatingContainer), then come
+   "show older comments", the comments and the reply box. Here the row stays
+   on the white card, under the screenshot it belongs to, and only the rest
+   gets a light aqua panel: the thread becomes a one-column grid and the
+   panel is a ::before from grid line 2 (below the row, however tall it is)
+   to the bottom edge. Absolutely positioned, so it takes no grid cell. */
+._39nnaT_CLE0m_WXVIrAwaG /* ActivityCommentThread */ {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    position: relative;
+    isolation: isolate;
+    background: transparent !important;
+    padding-bottom: 4px;
+    /* Steam only indents it on the left; with a visible panel it would touch
+       the card's right and bottom edges */
+    margin-right: 12px !important;
+    margin-bottom: 12px !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG::before {
+    content: "";
+    position: absolute;
+    grid-row: 2 / auto;
+    inset: 0;
+    z-index: -1;
+    background: rgba(var(--miku-aqua-rgb), 0.22);
+    border: 1px solid rgba(var(--miku-teal-rgb), 0.22);
+    border-radius: 8px;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG > ._3KynfhyRTjRbiUVeqUdUBJ /* RatingContainer */ {
+    margin-bottom: 6px;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG ._515RL2DZmyqkYq3yOP_m7 /* Comment */ {
+    color: var(--miku-text) !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG ._2310BE4LDI9G7LhkIKV0xI /* CommentTime (#545454) */ {
+    color: var(--miku-text-3) !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG ._3XbaozTrhmZDRbFN7-enHx a /* CommentText links */ {
+    color: var(--miku-teal-ink) !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG ._3XbaozTrhmZDRbFN7-enHx a:hover {
+    color: var(--miku-teal-deep) !important;
+}
+
+/* Commenter avatar: dark #383c43 frame and black shadow */
+._39nnaT_CLE0m_WXVIrAwaG img.avatar {
+    border-color: rgba(255, 255, 255, 0.9) !important;
+    box-shadow: 0 1px 4px rgba(var(--miku-deep-rgb), 0.2) !important;
+}
+
+/* Thumb-up and delete on each comment (shown on hover): dark squares
+   (#323941 / #3b414a) with #ccc icons */
+._39nnaT_CLE0m_WXVIrAwaG :is(._2ftHa0u7C-t3VTf5-DR9cr /* CommentRatingButton */, .n-qlRG1MHN-y7LM_7dvhs /* DeleteButton */):hover {
+    background: var(--miku-teal-wash-strong) !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG ._1L2ebAbSkdFHZXadTWXA_6 /* CommentRating */ {
+    color: var(--miku-text-3) !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG ._1DwcIwxQ_JgjtF66k_Wfus /* ThumbsUpComment */ {
+    fill: var(--miku-text-3) !important;
+    stroke: var(--miku-text-3) !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG ._2ftHa0u7C-t3VTf5-DR9cr:hover ._1L2ebAbSkdFHZXadTWXA_6,
+._39nnaT_CLE0m_WXVIrAwaG ._2ftHa0u7C-t3VTf5-DR9cr:hover ._1DwcIwxQ_JgjtF66k_Wfus,
+._39nnaT_CLE0m_WXVIrAwaG ._1DwcIwxQ_JgjtF66k_Wfus._2gr2M1hKDYXcLNwR7k05oF /* UserRated */ {
+    color: var(--miku-teal-ink) !important;
+    fill: var(--miku-teal-ink) !important;
+    stroke: var(--miku-teal-ink) !important;
+}
+
+/* "Show older comments" (MakeCommentsVisible): grey on a dark chip, and its
+   child turns #323941 on hover */
+._39nnaT_CLE0m_WXVIrAwaG .FPxfNOUIyMTxA5iyxVWGX {
+    background-color: rgba(255, 255, 255, 0.75) !important;
+    color: var(--miku-teal-ink) !important;
+    border-radius: 6px !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG .FPxfNOUIyMTxA5iyxVWGX:hover {
+    background-color: var(--miku-teal-wash-strong) !important;
+}
+
+._39nnaT_CLE0m_WXVIrAwaG .FPxfNOUIyMTxA5iyxVWGX :hover {
+    background-color: transparent !important;
+    color: var(--miku-teal-ink) !important;
+}
+
+/* Collapsed thread (ActivityCommentThreadMinimized): view comments / thumb /
+   delete, with #1d2227 and #282e35 squares and white on hover */
+.EhWKRN0QCGwfB7zcx7DwQ :is(._2ox3wM56Ewt8IfxzNUE3Lv /* MaximizeButton */, .n-qlRG1MHN-y7LM_7dvhs /* DeleteButton */) {
+    background: rgba(255, 255, 255, 0.75) !important;
+    color: var(--miku-text-3) !important;
+}
+
+.EhWKRN0QCGwfB7zcx7DwQ :is(._2ox3wM56Ewt8IfxzNUE3Lv, .n-qlRG1MHN-y7LM_7dvhs):hover {
+    background: var(--miku-teal-wash-strong) !important;
+}
+
+.EhWKRN0QCGwfB7zcx7DwQ :is(._2y_jV3a-8SoXT8hX3HDFHq /* RateButton */, ._19xW0U-1UdRPoyUthA6nFx /* ViewComments */) {
+    color: var(--miku-text-3) !important;
+}
+
+.EhWKRN0QCGwfB7zcx7DwQ :is(._2y_jV3a-8SoXT8hX3HDFHq, ._19xW0U-1UdRPoyUthA6nFx):hover {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* Reply box: no dark inner shadow while typing, and a readable 投稿 button.
+   Steam paints the enabled PostButton blue with a white label, which the
+   white button background above made invisible */
+._1JlC29Ic6L-QvL-39X_d-X:focus {
+    background: rgba(255, 255, 255, 0.92) !important;
+    border-color: rgba(var(--miku-teal-rgb), 0.6) !important;
+    box-shadow: 0 0 0 2px rgba(var(--miku-teal-rgb), 0.18) !important;
+}
+
+._1_cYNJSvS6IXs9vLTEYjy5 ._2JSyABqFEh-v_dwaTnBydR ._3jvEkfXhmZjvEbkpEv5EsH /* PostButton > Label */ {
+    color: var(--miku-text-3) !important;
+}
+
+._1_cYNJSvS6IXs9vLTEYjy5 ._2JSyABqFEh-v_dwaTnBydR.bGfjajFo4DI-ULSQxw1KY /* Enabled */ {
+    background: var(--miku-teal-fill) !important;
+}
+
+._1_cYNJSvS6IXs9vLTEYjy5 ._2JSyABqFEh-v_dwaTnBydR.bGfjajFo4DI-ULSQxw1KY:hover {
+    background: var(--miku-teal-fill-hover) !important;
+}
+
+._1_cYNJSvS6IXs9vLTEYjy5 ._2JSyABqFEh-v_dwaTnBydR.bGfjajFo4DI-ULSQxw1KY ._3jvEkfXhmZjvEbkpEv5EsH {
+    color: #fff !important;
+    font-weight: 600;
+    text-shadow: var(--miku-text-shadow-on-accent);
+}
+
+._1_cYNJSvS6IXs9vLTEYjy5 .bACIuqv-b_9TztCczFK19:hover /* EmoticonButton */ {
+    background: var(--miku-teal-wash-strong) !important;
+}
+
 /* --- Reviews: the "レビュー" card in the right column, and reviews in the
    activity feed (your own and friends'). Steam gives the verdict strip a
    dark grey gradient and keeps the verdict, review text and counts light
@@ -1743,6 +1925,37 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     background-color: rgba(var(--miku-teal-rgb), 0.3) !important;
 }
 
+/* --- Prompts Steam shows now and then at the top of a game page (the
+   Spotlights row): "匿名のフレームレートデータ" (share frame rates?) and
+   "このゲームを他のプレイヤーにおすすめしますか？" (review it?). Steam
+   paints both dark slate (#434953 / a dark radial gradient, Steam-blue
+   frame) with grey text. Light glass cards here, like the post-game
+   summary. */
+.v66w8s0IBeRURM9hD5nAw /* FramerateReportingBanner */,
+._3LE-6w1ItIAB4CKJFCa3Od /* ReviewContainer */ {
+    background: rgba(255, 255, 255, 0.62) !important;
+    border: 1px solid var(--glass-border) !important;
+    border-image: none !important;
+    border-radius: 10px !important;
+    box-shadow: var(--glass-shadow) !important;
+    color: var(--miku-text-2) !important;
+}
+
+.v66w8s0IBeRURM9hD5nAw ._2T8UwmbZ9jJzntqjQU4czU /* Title (#ccc) */ {
+    color: var(--miku-teal-ink) !important;
+    font-weight: 600 !important;
+}
+
+.v66w8s0IBeRURM9hD5nAw ._1zb2MrzgdBlkpvIFIjM_t /* Confirmation (white) */ {
+    color: var(--miku-text) !important;
+}
+
+/* The review question (RatingContainer) sits in ReviewContainer here and
+   is the only box in the write-review dialog: transparent inside the card */
+._3LE-6w1ItIAB4CKJFCa3Od ._2SAb6geDpe6toA1GaP0GjH {
+    background: transparent !important;
+}
+
 /* Friend activity container - fill parent width */
 ._3cntzF30xAuwn1ARWJjvCb._1uS70KI6ZbUE94jUB27ioB {
     width: 100% !important;
@@ -1993,6 +2206,14 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     border-bottom: 1px solid var(--glass-line);
 }
 
+/* SectionItem.Active: the game downloading right now, which fills that block
+   behind the hero, the speed graph and the details column. Steam paints it
+   #0e141b; the row rules below only cover the lists, so the glass panels
+   on it turned grey */
+._373v1eWNyaPKhgnea9FZSt ._1VNuYHM6BPBOJspC6zPf5r.IbePLaw-vSvhG1GTenYFg {
+    background: transparent !important;
+}
+
 /* ItemLists (queue / finished lists, the page's scroller) sit on one continuous
    glass sheet. A separate strip per title and per row turned into a zebra of
    white bands over the busy sky; on one sheet the sections are just headings.
@@ -2027,9 +2248,12 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
     color: var(--miku-text-2) !important;
 }
 
-/* HeroAndLogo.Empty (blue gradient placeholder) */
+/* HeroAndLogo: a teal wash behind the game's hero (which Steam fades out to
+   the right), or the whole placeholder for a game without one
+   (.NoHeroImage). It fades out completely: ending at 0.10 left a hard edge
+   in the middle of the speed graph, where the hero's box ends. */
 ._3mZ2rKd2RECK4q4ufmsDYX {
-    background: linear-gradient(to right, rgba(var(--miku-teal-rgb), 0.55), rgba(var(--miku-teal-rgb), 0.10)) !important;
+    background: linear-gradient(to right, rgba(var(--miku-teal-rgb), 0.55), rgba(var(--miku-teal-rgb), 0)) !important;
 }
 
 /* GraphAndStats (speed chart panel) */
@@ -2056,6 +2280,11 @@ body._2LxgdMcpWJRjkxZKbmeEEb /* v6 */ {
 ._373v1eWNyaPKhgnea9FZSt ._3a973VY2X3US_cZqA9ZgNF /* Label */,
 ._373v1eWNyaPKhgnea9FZSt ._35T9nZ2RsVs8kf7OMPlaxe /* ThrottleValue */ {
     color: var(--miku-text) !important;
+}
+
+/* DownloadTimeRemaining (推定残り時間): Steam's pale #b8bcbf */
+._2sCvZTD6ZTZz3p9_ekH_gI /* DownloadSectionActiveItem */ ._3nx-k9xXUVgejG1BIAc84r {
+    color: var(--miku-text-3) !important;
 }
 
 /* SectionTitle (このあと / 予定 / 完了 ...): a teal heading on the sheet with the

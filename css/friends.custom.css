@@ -1,4 +1,11 @@
 @import url(../global.css);
+/* Right-click menus and dialogs opened from the friends list (friend menu,
+   ニックネームの変更, カテゴリー分け ...) are windows of their own, but their
+   body carries friendsui-container, and only the first patch in skin.json
+   that matches a window is applied: they get this file and never
+   menus.css or the dialog styles, so both are pulled in here */
+@import url(./menus.css);
+@import url(./dialogs.css);
 
 /* =====================================================================
    Threshold-Miku Light - Friends list & chat windows
@@ -201,6 +208,19 @@ body.fullheight {
     border-radius: 8px;
     margin: 0 4px;
     transition: background-color 0.12s;
+}
+
+/* Collapsing a group froze the friends list for seconds (about 5 s for
+   オフライン with 200 friends; Steam's own behaviour, not the skin's). Each
+   row leaves with its own exit animation (friend-anim: margin-bottom slides
+   to -36px) and Steam reads the row's layout right after starting it, so
+   every row costs a full layout of the list: hundreds of layouts in a row.
+   Once the header says Collapsed (Steam sets it before the rows start to
+   leave) the row list is hidden here, so the leaving rows sit in a hidden
+   subtree and cost nothing. The rows disappear at once instead of sliding
+   up. Friend requests keep their accept / decline buttons as before. */
+.friendGroup:not(.friendRequests):has(> .groupHeaderContainer > .groupName.Collapsed) > .groupList {
+    display: none !important;
 }
 
 .friend:hover,
@@ -917,6 +937,109 @@ body.fullheight {
 
 .popup_chat_frame ._2EstNjFIIZm_WUSKm5Wt7n hr {
     border-color: var(--glass-line);
+}
+
+/* A friend's menu (its own window, styled by menus.css): the block for the
+   game they are playing (game title, ゲームを起動, ゲームを見る ...) is
+   rgba(0, 0, 0, 0.4) under Steam's light grey game name. The title row is
+   a .disabled item, which menus.css makes transparent, hence the doubled
+   class. */
+.contextMenuGameTitle.contextMenuGameTitle,
+.contextMenuGameOptions,
+.contextMenuBroadcast,
+.contextMenuUnselectable.contextMenuUnselectable {
+    background: rgba(var(--miku-aqua-rgb), 0.3) !important;
+}
+
+.contextMenuGameName {
+    color: var(--miku-text) !important;
+    font-weight: 600;
+}
+
+/* ゲームを見る / ゲーム情報 ... line up with the text after the ▶ icon of
+   ゲームを起動 (Steam indents them by the icon's 32px; menus.css's
+   !important row padding replaced that) */
+.contextMenuGameOptions:not(.contextMenuPlayButton) {
+    padding-inline-start: 54px !important;
+}
+
+.contextMenuGameOptions .SVGIcon_Play {
+    border-color: var(--miku-teal-ink) !important;
+}
+
+.contextMenuGameOptions .SVGIcon_Play .playTriangle {
+    fill: var(--miku-teal-ink) !important;
+}
+
+.contextMenuGameOptions:hover .SVGIcon_Play {
+    border-color: #ffffff !important;
+}
+
+.contextMenuGameOptions:hover .SVGIcon_Play .playTriangle {
+    fill: #ffffff !important;
+}
+
+/* "Join the lobby" row: Steam's light green #91c257 */
+.contextMenuGameOptions.contextMenuPartyBeacon {
+    color: var(--user-ingame-color) !important;
+}
+
+.contextMenuGameOptions.contextMenuPartyBeacon:hover {
+    color: #ffffff !important;
+}
+
+/* SubMenu arrow (トレード中 >, 管理 >): white with the text on hover */
+._1n7Wloe5jZ6fSuvV18NNWI:hover ._114nFoGF7tZ4PpremDP2w0,
+._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK ._114nFoGF7tZ4PpremDP2w0 {
+    color: #ffffff !important;
+    fill: #ffffff;
+}
+
+/* ---------------------------------------------------------------------
+   6b. Dialogs opened from the friends list (dialogs.css does the frame,
+   buttons and inputs)
+   --------------------------------------------------------------------- */
+
+/* Dialog windows: Steam paints the body black (html.client_chat_frame
+   body), which tinted the slightly see-through dialog grey */
+html.client_chat_frame body.ModalDialogBody {
+    background: #f0f8fb !important;
+}
+
+/* Friend pickers (カテゴリーを作成 / カテゴリー分け, inviting to a group
+   chat): the chosen-friend chips are Steam blue #1f8dfe */
+.DialogContent .FriendPicker_ChosenFriend {
+    background: var(--miku-teal-fill) !important;
+}
+
+.DialogContent .FriendPicker_ChosenFriend span {
+    color: #ffffff !important;
+}
+
+/* ニックネームの変更: the friend's card keeps its status colour (dialogs.css
+   turns every dialog text dark) */
+.editNickname.online .mediumName:not(.asNickName) {
+    color: var(--user-online-color) !important;
+}
+
+.editNickname.ingame .mediumName:not(.asNickName) {
+    color: var(--user-ingame-color) !important;
+}
+
+.editNickname.offline .mediumName:not(.asNickName) {
+    color: var(--user-offline-color) !important;
+}
+
+.editNickname .nickNamedAs {
+    color: var(--miku-text-3) !important;
+}
+
+/* Avatar: Steam gives it a 1px black border and a heavy black shadow
+   (Dialog_EditNickName / Dialog_ChangePersonaName .friend .avatarMedium) */
+:is(.Dialog_EditNickName, .Dialog_ChangePersonaName) .friend .avatarMedium {
+    border: 2px solid #ffffff !important;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(var(--miku-deep-rgb), 0.18) !important;
 }
 
 /* ---------------------------------------------------------------------

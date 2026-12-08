@@ -566,6 +566,21 @@
     color: var(--miku-text-3) !important;
 }
 
+/* The text field inside a list-builder box (friend pickers: after the
+   chosen-friend chips) drew a second box inside the first */
+.DialogContent input.DialogListBuilderInput_Input {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+}
+
+/* insetShadow: Steam's dark fade for the top and bottom of a scrolling
+   list (friend pickers). It is positioned against the whole dialog, so it
+   greyed the top and bottom edges of the window instead. */
+.DialogContent .insetShadow {
+    display: none !important;
+}
+
 /* --- Settings rows: Field.Background (Steam paints them #23262e) --- */
 .eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI {
     background: rgba(255, 255, 255, 0.80) !important;
@@ -1006,4 +1021,93 @@
 ._2rxrVvbku0AC8Qbequ4-z9 ._3vedM8he3cvXOGRug4HKZE:hover {
     background: rgba(var(--miku-aqua-rgb), 0.75) !important;
     color: var(--miku-text) !important;
+}
+
+/* --- Review question and the レビューを書く dialog (module WriteReview):
+   the "プレイ時間 / このゲームを他のプレイヤーにおすすめしますか？" box
+   (RatingContainer) is #434953 with Steam-blue playtime and white text, the
+   はい / いいえ / 後で buttons are translucent Steam blue; in the dialog the
+   two option panels and the text box are #434953 too. Used both on the game
+   page (inside ReviewContainer, see steam.css) and in the dialog. */
+._2SAb6geDpe6toA1GaP0GjH /* RatingContainer */ {
+    background: rgba(var(--miku-aqua-rgb), 0.3) !important;
+    border-radius: 8px;
+    color: var(--miku-text-2) !important;
+}
+
+._2SAb6geDpe6toA1GaP0GjH .qX4kNo6O0M-mYntdErKSJ /* Playtime */ {
+    color: var(--miku-teal-ink) !important;
+}
+
+._2SAb6geDpe6toA1GaP0GjH .My1beniJXh9pXud8rxYLK /* RecommendGame */ {
+    color: var(--miku-text) !important;
+    font-weight: 600;
+}
+
+:is(._1kCN0pAntrcGCSmcc-vYdk /* ReviewThumbButton */, ._35_OgqfHHZfSzTYfv367K6 /* CompactThumbButton */) {
+    background: rgba(255, 255, 255, 0.85) !important;
+    color: var(--miku-teal-ink) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--miku-teal-rgb), 0.45);
+    border-radius: 6px !important;
+}
+
+:is(._1kCN0pAntrcGCSmcc-vYdk, ._35_OgqfHHZfSzTYfv367K6):not(.Z3L6KGVxi4ZjGUzbYUjBC):hover,
+:is(._1kCN0pAntrcGCSmcc-vYdk, ._35_OgqfHHZfSzTYfv367K6).Z3L6KGVxi4ZjGUzbYUjBC /* Selected */ {
+    background: var(--miku-teal-fill) !important;
+    color: #fff !important;
+    text-shadow: var(--miku-text-shadow-on-accent);
+    box-shadow: none;
+}
+
+._2Jkk-4RGWzhce22lSnA9Em /* ThumbIcon (#67c1f5) */,
+._14twsfFmb2daghAWWJgFRG /* DelayIcon */ {
+    fill: var(--miku-teal-ink) !important;
+}
+
+:is(._1kCN0pAntrcGCSmcc-vYdk, ._35_OgqfHHZfSzTYfv367K6):hover ._2Jkk-4RGWzhce22lSnA9Em,
+._2Jkk-4RGWzhce22lSnA9Em.Z3L6KGVxi4ZjGUzbYUjBC {
+    fill: #fff !important;
+}
+
+/* Dialog: game name in Steam blue, white links */
+._10bN3WMeG0xP9KCqsxx7ea /* WriteReviewContainer */ ._27mfPohuGzwxwaotA5Pk9 /* Header */ {
+    color: var(--miku-teal-ink) !important;
+    font-weight: 600;
+}
+
+._10bN3WMeG0xP9KCqsxx7ea a {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* サポートを受ける / レビューを書く panels and their blue buttons */
+.lNPFwADeWOcU-YOPlwMzV /* OptionsContainer */ {
+    background: rgba(var(--miku-aqua-rgb), 0.3) !important;
+    border-radius: 8px;
+    color: var(--miku-text-2) !important;
+}
+
+.lNPFwADeWOcU-YOPlwMzV ._2aeAnRfwltWfd9Hb9M_1uE /* LeftContainer */ {
+    border-inline-end-color: var(--glass-line) !important;
+}
+
+.lNPFwADeWOcU-YOPlwMzV ._2gJ9F_Ox8xa-jD-JD0eNrB /* OptionButton */ {
+    background: var(--miku-teal-fill) !important;
+    color: #fff !important;
+    border-radius: 8px;
+    text-shadow: var(--miku-text-shadow-on-accent);
+}
+
+.lNPFwADeWOcU-YOPlwMzV ._2gJ9F_Ox8xa-jD-JD0eNrB:hover {
+    background: var(--miku-teal-fill-hover) !important;
+}
+
+._392iEmqj65Eac9ealm4Pmi /* ReviewTextArea (#434953, light grey text) */ {
+    background: rgba(255, 255, 255, 0.85) !important;
+    color: var(--miku-text) !important;
+    border: 1px solid var(--glass-line) !important;
+    border-radius: 6px;
+}
+
+._392iEmqj65Eac9ealm4Pmi:focus {
+    border-color: rgba(var(--miku-teal-rgb), 0.6) !important;
 }
