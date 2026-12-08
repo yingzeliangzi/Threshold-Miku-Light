@@ -38,7 +38,7 @@ The screenshots use the Japanese Steam client; the skin works with any Steam lan
    **Millennium**: choose **Threshold-Miku-Light**.
 3. Fully quit Steam (Steam → Exit) and start it again.
 
-The one script only makes the background show on the first store / community page you open; everything else is CSS.
+The scripts (Inject JavaScript) do three small things: show the background on the first store / community page you open, keep the skin's cursor over window title bars (the skin moves the window itself), and size the friends list's right-click menus to fit. Everything else is CSS.
 
 ---
 
