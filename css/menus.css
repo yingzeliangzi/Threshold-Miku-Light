@@ -7,14 +7,14 @@
    ===================================================================== */
 
 /* contextMenu (outer popup) */
-.PP7LM0Ow1K5qkR8WElLpt {
+.JFSzUCtMXFw- {
     background: transparent !important;
     box-shadow: none !important;
 }
 
 /* contextMenuContents / MenuPopup (the visible panel) */
-._2EstNjFIIZm_WUSKm5Wt7n,
-._3pofGqV0buiKAfMPEs3_82 {
+.n2n5yuvfD-s-,
+.YdiQsZuXg2E- {
     background: rgba(248, 252, 253, 0.97) !important;
     backdrop-filter: blur(10px);
     border: 1px solid rgba(var(--miku-ink-rgb), 0.22) !important;
@@ -25,8 +25,8 @@
 }
 
 /* contextMenuItem / MenuItem */
-._1n7Wloe5jZ6fSuvV18NNWI,
-._2jXHP0742MyApMUVUM8IFn,
+._76JQCA2LSJ0-,
+.odv3qL0jKrQ-,
 .contextMenuItem {
     color: var(--miku-text) !important;
     background: transparent !important;
@@ -35,31 +35,31 @@
 }
 
 /* Hover / keyboard focus (.active) */
-._1n7Wloe5jZ6fSuvV18NNWI:hover,
-._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK,
-._2jXHP0742MyApMUVUM8IFn:hover {
+._76JQCA2LSJ0-:hover,
+._76JQCA2LSJ0-._1Zkw8Hwe0PE-,
+.odv3qL0jKrQ-:hover {
     background: var(--miku-teal-fill) !important;
     color: #ffffff !important;
 }
 
 /* MenuItem.Disabled */
-._2jXHP0742MyApMUVUM8IFn.d8GPmAyQdRQwoHiPbc8Js,
-._1n7Wloe5jZ6fSuvV18NNWI.disabled {
+.odv3qL0jKrQ-.kG4N8oiCjH8-,
+._76JQCA2LSJ0-.disabled {
     color: var(--miku-text-3) !important;
     background: transparent !important;
 }
 
 /* MenuSectionHeader */
-._2Bb4JC5n6anf32WgmTfeMP {
+.pju3qtKRy-U- {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
 }
 
 /* Separators: ContextMenuSeparator / ContextMenuHRSeparator / Separator */
-.WUOrULWKkGLl3ZUQdDXg8,
-.IjIBR_wDDi2N77Oz4KAT4,
-._21GPYlKBCLsHQpTsHw_RL_,
-._2EstNjFIIZm_WUSKm5Wt7n hr {
+._1PjdoSdI-Ds-,
+.TeCmREWVgIQ-,
+.W3k-lO8dAVk-,
+.n2n5yuvfD-s- hr {
     border: none !important;
     background: rgba(var(--miku-ink-rgb), 0.15) !important;
     height: 1px !important;
@@ -69,7 +69,7 @@
 }
 
 /* SubMenu arrow */
-._114nFoGF7tZ4PpremDP2w0 {
+.NAZVjigYLJU- {
     color: var(--miku-text-3) !important;
     fill: var(--miku-text-3);
 }
@@ -83,90 +83,85 @@
 
 /* --- Notifications menu (bell) --- */
 /* StandardTemplateDesktop.Unread */
-._3B8wRA4H7e_oSksYNqpSPv._1B1XTNsfuwOaDPAkkr8M42 {
+.rnSSdvjnnIY-._78CF9aUvUeY- {
     background: var(--miku-teal-wash) !important;
     color: var(--miku-text) !important;
 }
 
 /* StandardNotificationDescription */
-._26v9mHAi56x63OwY-jxett {
+.uxNRiRH0W-8- {
     color: var(--miku-text-3) !important;
 }
 
 /* NotificationHeader: the "お知らせ" title is white (invisible on the light
    menu) and "すべて表示" is a dark slate button */
-.MCa4RMSvWJwwWjcZP2wTT ._3zQLPuC3M-NPNa1tVda9Dz /* AllNotificationsTitle */ {
+.JX7h-dItcEs- .-fXlVm2q6Sk- /* AllNotificationsTitle */ {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
 }
 
-.MCa4RMSvWJwwWjcZP2wTT ._1oERP7bVictkby2hP4BBva /* AllNotificationsButton */ {
+.JX7h-dItcEs- .xplDJzQRG2A- /* AllNotificationsButton */ {
     background: var(--miku-teal-fill) !important;
     color: #fff !important;
     border-radius: 6px !important;
 }
 
-.MCa4RMSvWJwwWjcZP2wTT ._1oERP7bVictkby2hP4BBva:hover {
+.JX7h-dItcEs- .xplDJzQRG2A-:hover {
     background: var(--miku-teal-fill-hover) !important;
 }
 
 /* Read items (StandardTemplateDesktop): translucent slate rows with white
    text; hover went darker still */
-._3B8wRA4H7e_oSksYNqpSPv {
+.rnSSdvjnnIY- {
     background: rgba(255, 255, 255, 0.6) !important;
     border-radius: 8px;
     color: var(--miku-text) !important;
 }
 
-._3B8wRA4H7e_oSksYNqpSPv:hover,
-._3B8wRA4H7e_oSksYNqpSPv._1B1XTNsfuwOaDPAkkr8M42:hover {
+.rnSSdvjnnIY-:hover,
+.rnSSdvjnnIY-._78CF9aUvUeY-:hover {
     background: rgba(var(--miku-aqua-rgb), 0.55) !important;
 }
 
-._3B8wRA4H7e_oSksYNqpSPv ._2MGSmn9lIFnmLVIX49POSx /* Title */ {
+.rnSSdvjnnIY- .YhW9H-T-Hto- /* Title */ {
     color: var(--miku-text-2) !important;
 }
 
-._3B8wRA4H7e_oSksYNqpSPv :is(._3hEeummFKRey8l5VXxZwxz /* SubText */, ._7XKFnSNjW_tHfyxaezoD3 /* Timestamp */, ._2auM-VHPU-KKomAWyuWrSV /* Icon */) {
+.rnSSdvjnnIY- :is(.ts49d7c2wyQ- /* SubText */, ._6e5Lw2oBEA8- /* Timestamp */, .X7vR4UwyQ10- /* Icon */) {
     color: var(--miku-text-3) !important;
     fill: var(--miku-text-3) !important;
 }
 
 /* Pinned rows on top (PinnedTemplateDesktop, e.g. "4件の新しいフレンドリクエスト"):
    dark slate #3d4450 with light grey text */
-._3k90ug209sE23xAMqcM74s {
+.N-3dV6EGIb0- {
     background: rgba(var(--miku-aqua-rgb), 0.45) !important;
     border-radius: 8px !important;
 }
 
-._3k90ug209sE23xAMqcM74s:hover {
+.N-3dV6EGIb0-:hover {
     background: rgba(var(--miku-aqua-rgb), 0.75) !important;
 }
 
-._3k90ug209sE23xAMqcM74s :is(.h-lNlCUnCRbIcn38-Oqaw /* PinnedBody */, ._2auM-VHPU-KKomAWyuWrSV /* Icon */) {
+.N-3dV6EGIb0- :is(._4wHdhfSncuQ- /* PinnedBody */, .X7vR4UwyQ10- /* Icon */) {
     color: var(--miku-teal-ink) !important;
 }
 
-/* Count bubble: Steam blue */
-:is(._3B8wRA4H7e_oSksYNqpSPv, ._3k90ug209sE23xAMqcM74s) .CRYjulQaQOjokS7b_8cOH {
-    background-color: var(--miku-teal-ink) !important;
-}
-
 /* "No notifications" text: #b8bcbf */
-.p2CKe5nuC_8YgWL_lZbNn .cam5nVZiJHP17RZlbXzmE {
+.CZZybaGEQkg- .hKIADPYJUtg- {
     color: var(--miku-text-3) !important;
 }
 
 /* --- Account menu popup: account name and wallet balance are Steam's light
    blue #4cb4ff (2.2:1 on the light menu) --- */
-.HoGkIKTQnkTEFGjqO-GMl :is(._11phBiBefcVQdzrnrezkKa, ._2jphjrSifC6orDT4g_7Wd),
-._11phBiBefcVQdzrnrezkKa,
-._2jphjrSifC6orDT4g_7Wd {
+.FmcppMZdOcg- :is(.B-2aWlfRh60-, ._36OzmTZ5Kwo-),
+.B-2aWlfRh60-,
+._36OzmTZ5Kwo- {
     color: var(--miku-teal-ink) !important;
 }
 
 /* --- Add non-Steam game dialog list (AddNonSteamGameDialogContent > GameList) --- */
-.zhaKeChn9HPNSMtk0ami_ ._1e6tjguQEHdYIehM9aRmO5 {
+.KxUGCcjKvz4- .uOtlrDj-4uM- {
     background: rgba(255, 255, 255, 0.85);
     color: var(--miku-text);
 }

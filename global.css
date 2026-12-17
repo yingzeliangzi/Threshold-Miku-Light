@@ -113,9 +113,9 @@
    in Settings > Notifications): the backgrounds come from dark design tokens
    (--color-dull-6 ... -12, #1D1F23) and the keyboard focus ring is white.
    Steam wraps these rules in :where(), so plain class selectors here win. */
-._2gL71Yq-HzVI9oOGyWu3jH:is(.xqG5GdDEeYauX2ots2DLl /* basic */, .EFvA4gLIikUE06LDGCqg5 /* highlight */,
-    ._2RYWJyn7v0tvoY5cR63QuI /* inset-focus */, ._2Z-Zr4UW8-jHrU5olM_rpn /* inset */,
-    ._32JdL4FubsmwHfHXm6OB9I /* inset-glass */, ._2qQgKJgeeqc9lEI-i7HdsM /* dim */) {
+.SPBgilcrPoU-:is(.WvP1Y18EUvo- /* basic */, .rVesyBhAePM- /* highlight */,
+    .D6wVVV-X5y0- /* inset-focus */, .cD3sooLYRIw- /* inset */,
+    ._9bvc1oT8XTs- /* inset-glass */, .cnHW45U8yJQ- /* dim */) {
     --bg-color: rgba(255, 255, 255, 0.85);
     --bg-color-hover: #fff;
     --bg-color-focus: #fff;
@@ -124,12 +124,12 @@
     box-shadow: inset 0 0 0 1px var(--glass-line);
 }
 
-._2gL71Yq-HzVI9oOGyWu3jH._3vxqpebgJYIYNTcigTXx21 /* ControlBox.Variant-bare */ {
+.SPBgilcrPoU-.k9-hKA0sTXo- /* ControlBox.Variant-bare */ {
     --bg-color-hover: rgba(var(--miku-aqua-rgb), 0.45);
     --bg-color-focus: rgba(var(--miku-aqua-rgb), 0.45);
 }
 
-._2gL71Yq-HzVI9oOGyWu3jH:focus-visible {
+.SPBgilcrPoU-:focus-visible {
     outline-color: var(--miku-teal) !important;
 }
 

@@ -59,7 +59,7 @@ body.fullheight {
 }
 
 /* Current user name / status */
-.currentUserContainer .nOdcT-MoOaXGePXLyPe0H /* playerName */ {
+.currentUserContainer .DiM-YEuAiRQ- /* playerName */ {
     font-weight: 600;
 }
 
@@ -190,8 +190,8 @@ body.fullheight {
 }
 
 /* FriendListInsetShadowTop / Bottom */
-._1osHa9KHOmdCDNrA232z4N,
-._2OoTJwlWvzvAysWOOEQaXS {
+.doqBDS-zTtg-,
+.DHv28C3kLqY- {
     background: none !important;
 }
 
@@ -273,50 +273,50 @@ body.fullheight {
 }
 
 /* --- Names & rich presence (playerName / richPresenceLabel / gameName) --- */
-.online .nOdcT-MoOaXGePXLyPe0H,
+.online .DiM-YEuAiRQ-,
 .friend.online {
     color: var(--user-online-color) !important;
 }
 
-.ingame .nOdcT-MoOaXGePXLyPe0H,
+.ingame .DiM-YEuAiRQ-,
 .friend.ingame {
     color: var(--user-ingame-color) !important;
 }
 
-.offline .nOdcT-MoOaXGePXLyPe0H {
+.offline .DiM-YEuAiRQ- {
     color: var(--miku-text-2) !important;
 }
 
-.online ._2Ri005Wg_uXDTa71kdRbcN,
-.online ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN a {
+.online .KzNkmPbkAaI-,
+.online .-rLUGeiOB5k-.KzNkmPbkAaI- a {
     color: #2b7f99 !important;
 }
 
-.ingame ._2Ri005Wg_uXDTa71kdRbcN,
-.ingame ._2Ri005Wg_uXDTa71kdRbcN a,
-.ingame ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN,
-.ingame ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN a {
+.ingame .KzNkmPbkAaI-,
+.ingame .KzNkmPbkAaI- a,
+.ingame .-rLUGeiOB5k-.KzNkmPbkAaI-,
+.ingame .-rLUGeiOB5k-.KzNkmPbkAaI- a {
     color: #3f6600 !important;
 }
 
-.offline ._2Ri005Wg_uXDTa71kdRbcN,
-.offline ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN a {
+.offline .KzNkmPbkAaI-,
+.offline .-rLUGeiOB5k-.KzNkmPbkAaI- a {
     color: var(--miku-text-3) !important;
 }
 
 /* Away / snooze friends: name, nickname mark, status line (game or 退席中)
    and the little "zzz" turn amber, like the crescent on their avatar.
    A deep amber, since bright yellow can't be read on the light list. */
-.friend.awayOrSnooze .nOdcT-MoOaXGePXLyPe0H /* playerName */,
-.friend.awayOrSnooze ._3XEmWmfQy7gbYJ4KJ1N9tp /* playerNicknameBracket */,
-.friend.awayOrSnooze ._2Ri005Wg_uXDTa71kdRbcN /* richPresenceLabel */,
-.friend.awayOrSnooze ._2Ri005Wg_uXDTa71kdRbcN a,
-.friend.awayOrSnooze ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN /* gameName */,
-.friend.awayOrSnooze ._1cB0qtF0paHWWyj1XNcnbG._2Ri005Wg_uXDTa71kdRbcN a {
+.friend.awayOrSnooze .DiM-YEuAiRQ- /* playerName */,
+.friend.awayOrSnooze .-oIKqTeuyo8- /* playerNicknameBracket */,
+.friend.awayOrSnooze .KzNkmPbkAaI- /* richPresenceLabel */,
+.friend.awayOrSnooze .KzNkmPbkAaI- a,
+.friend.awayOrSnooze .-rLUGeiOB5k-.KzNkmPbkAaI- /* gameName */,
+.friend.awayOrSnooze .-rLUGeiOB5k-.KzNkmPbkAaI- a {
     color: var(--status-away-text) !important;
 }
 
-.friend.awayOrSnooze ._2n0EiKMGRP-r_BI5tDtttu /* SnoozeZ */ {
+.friend.awayOrSnooze .rALHh8gNXzk- /* SnoozeZ */ {
     color: var(--status-away) !important;
 }
 
@@ -327,7 +327,7 @@ body.fullheight {
 }
 
 /* Nickname "*" (playerNicknameBracket) */
-._3XEmWmfQy7gbYJ4KJ1N9tp,
+.-oIKqTeuyo8-,
 .playerNicknameBracket {
     color: var(--miku-teal-ink) !important;
 }
@@ -522,25 +522,25 @@ body.fullheight {
 }
 
 /* ChatTab (+ .Active) */
-._2XZq-_f6npaQdAgeRzKIkz {
+.CKeTo7GUttw- {
     background: rgba(255, 255, 255, 0.45) !important;
     border-bottom: 3px solid transparent !important;
     border-radius: 6px 6px 0 0;
     color: var(--miku-text-2) !important;
 }
 
-._2XZq-_f6npaQdAgeRzKIkz:hover {
+.CKeTo7GUttw-:hover {
     background: rgba(255, 255, 255, 0.75) !important;
 }
 
-._2XZq-_f6npaQdAgeRzKIkz.Yd-DsWkYiFiYwpci--Yk_ {
+.CKeTo7GUttw-.vkipGY2XbEk- {
     background: rgba(255, 255, 255, 0.92) !important;
     border-bottom-color: var(--miku-teal) !important;
     color: var(--miku-text) !important;
 }
 
 /* ChatTabContent_ChatRoomName */
-._1HNpQBKKKQ1tG2OZH3CSsh {
+._6utW6katxYQ- {
     color: var(--miku-text) !important;
 }
 
@@ -597,13 +597,13 @@ body.fullheight {
 
 /* Hovering a message (MsgWithAddons): Steam paints the whole row dark
    (rgb(41,44,52)); a soft white wash on the chat artwork instead */
-._3qYm9oxf8MdyvQDJgbfCrF:hover {
+.BSurIEbLTEY-:hover {
     background-color: rgba(255, 255, 255, 0.32) !important;
     border-radius: 8px;
 }
 
 /* Addons: the small react / more toolbar on the hovered message */
-._3qYm9oxf8MdyvQDJgbfCrF ._10OzYaCdn7cgVMec9ozEJG {
+.BSurIEbLTEY- .annOJrdexyI- {
     background: rgba(255, 255, 255, 0.96) !important;
     border: 1px solid var(--glass-line);
     border-radius: 8px;
@@ -611,13 +611,13 @@ body.fullheight {
 }
 
 /* Addons > Emoticon (the buttons) */
-._3qYm9oxf8MdyvQDJgbfCrF ._10OzYaCdn7cgVMec9ozEJG ._2ovvDFSsxzUoYuqzJsxecQ {
+.BSurIEbLTEY- .annOJrdexyI- .hkbWIe5uDCY- {
     color: var(--miku-teal-ink) !important;
     opacity: 0.75;
     border-radius: 50%;
 }
 
-._3qYm9oxf8MdyvQDJgbfCrF ._10OzYaCdn7cgVMec9ozEJG ._2ovvDFSsxzUoYuqzJsxecQ:hover {
+.BSurIEbLTEY- .annOJrdexyI- .hkbWIe5uDCY-:hover {
     color: var(--miku-teal-ink) !important;
     fill: var(--miku-teal-ink) !important;
     background: rgba(var(--miku-aqua-rgb), 0.55);
@@ -628,7 +628,7 @@ body.fullheight {
    (its name, and the game it comes from). It sits inside the message
    bubble and took the bubble's text colour (white in own teal bubbles,
    dark in friends') on Steam's dark card; give it its own light card */
-.W_hPU2JmhTx3oUqDN9ADo {
+._4q--1VsTk5U- {
     background: rgba(255, 255, 255, 0.97) !important;
     border: 1px solid var(--glass-line);
     border-radius: 10px !important;
@@ -638,14 +638,14 @@ body.fullheight {
 }
 
 /* Info > Name */
-.W_hPU2JmhTx3oUqDN9ADo ._29D_0UxbftoceIAKZktndo ._3zUR2KWg7TNWOQx2nDFyoh {
+._4q--1VsTk5U- ._669DaDTMhYs- .dohGHt1ixUc- {
     color: var(--miku-text) !important;
     font-weight: 600;
 }
 
 /* Info > AppName (doubled class so it beats the white link colour in own bubbles) */
-.W_hPU2JmhTx3oUqDN9ADo.W_hPU2JmhTx3oUqDN9ADo ._29D_0UxbftoceIAKZktndo ._2JWWOJGZuX70xQcA2QaBg,
-.W_hPU2JmhTx3oUqDN9ADo.W_hPU2JmhTx3oUqDN9ADo ._29D_0UxbftoceIAKZktndo ._2JWWOJGZuX70xQcA2QaBg * {
+._4q--1VsTk5U-._4q--1VsTk5U- ._669DaDTMhYs- .C9qi0C7EUeo-,
+._4q--1VsTk5U-._4q--1VsTk5U- ._669DaDTMhYs- .C9qi0C7EUeo- * {
     color: var(--miku-teal-ink) !important;
     text-decoration: none;
 }
@@ -709,67 +709,67 @@ body.fullheight {
 
 /* --- Message entry box --- */
 /* chatEntryControls */
-._3Ule3rolhZJiBN4yNNtk1s {
+.pvP8JT4e7EA- {
     box-shadow: none;
     background: rgba(255, 255, 255, 0.85);
     border-top: 1px solid rgba(var(--miku-teal-rgb), 0.3);
 }
 
 /* chatTextarea */
-._113iuw_HlE_qSgt9cGWCSv {
+.FcUxYTJ41iw- {
     color: var(--miku-text) !important;
 }
 
-._113iuw_HlE_qSgt9cGWCSv::placeholder {
+.FcUxYTJ41iw-::placeholder {
     color: var(--miku-text-3) !important;
 }
 
 /* chatSubmitButton (send) */
-.RVIs84dAE6wHcjH9tkinc {
+.kzKCSSWaRZ4- {
     border: 1.5px solid rgba(var(--miku-teal-rgb), 0.5);
     border-radius: 18px;
     background: rgba(255, 255, 255, 0.9) !important;
     transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-.RVIs84dAE6wHcjH9tkinc:hover {
+.kzKCSSWaRZ4-:hover {
     background: #fff !important;
     border-color: var(--miku-teal);
     box-shadow: 0 0 0 2px rgba(var(--miku-teal-rgb), 0.18);
 }
 
-._3Ule3rolhZJiBN4yNNtk1s .RVIs84dAE6wHcjH9tkinc {
+.pvP8JT4e7EA- .kzKCSSWaRZ4- {
     background: none !important;
     border: none;
 }
 
-.RVIs84dAE6wHcjH9tkinc:not(.jaQN2IyN4P8LZXJ6P11qy) .SVGIcon_Button.SVGIcon_Submit path {
+.kzKCSSWaRZ4-:not(._4X5-n9MaD8g-) .SVGIcon_Button.SVGIcon_Submit path {
     fill: var(--miku-teal-ink);
 }
 
 /* chatEntryActionsGroup (emoji / attachment buttons) */
-._2WfNoLBdfKwyutA6ho4aSH {
+.CVH0kQ-5qJ4- {
     background: rgba(255, 255, 255, 0.75) !important;
     border-radius: 8px;
     box-shadow: none !important;
 }
 
-._2WfNoLBdfKwyutA6ho4aSH svg,
-._2WfNoLBdfKwyutA6ho4aSH path,
-.RVIs84dAE6wHcjH9tkinc.Aupswi7-c-w3XwNO5cp2i svg,
-.RVIs84dAE6wHcjH9tkinc._3zOBeq5W4cNK3lRz_7aroW svg /* EmbedButton */ {
+.CVH0kQ-5qJ4- svg,
+.CVH0kQ-5qJ4- path,
+.kzKCSSWaRZ4-._1zsmA-mI3cU- svg,
+.kzKCSSWaRZ4-.KRQYA30hbUE- svg /* EmbedButton */ {
     fill: var(--miku-teal-ink);
     color: var(--miku-teal-ink);
 }
 
 /* Steam turns these two buttons' text white on hover / focus; the icons are
    coloured above, this keeps anything else in them teal too */
-.RVIs84dAE6wHcjH9tkinc:is(.Aupswi7-c-w3XwNO5cp2i, ._3zOBeq5W4cNK3lRz_7aroW):is(:hover, :focus) {
+.kzKCSSWaRZ4-:is(._1zsmA-mI3cU-, .KRQYA30hbUE-):is(:hover, :focus) {
     color: var(--miku-teal-ink) !important;
 }
 
 /* EmoticonPickerButton */
-.RVIs84dAE6wHcjH9tkinc.Aupswi7-c-w3XwNO5cp2i {
+.kzKCSSWaRZ4-._1zsmA-mI3cU- {
     background: rgba(var(--miku-teal-rgb), 0.15) !important;
     border: 1.5px solid rgba(var(--miku-teal-rgb), 0.5) !important;
 }
@@ -830,12 +830,12 @@ body.fullheight {
 }
 
 /* MessageReaction (emoji reactions under a message) */
-.UA15KlVbtDSJkqSpIAMIN {
+.Peoo7SZxxBg- {
     background: rgba(var(--miku-teal-rgb), 0.25);
 }
 
 /* Steam: #40434a on hover */
-.UA15KlVbtDSJkqSpIAMIN:hover {
+.Peoo7SZxxBg-:hover {
     background: rgba(var(--miku-teal-rgb), 0.4) !important;
 }
 
@@ -857,9 +857,9 @@ body.fullheight {
    list search. Steam's own :hover / :focus rule is !important and one class
    more specific (#2b2c2f), and DialogTextInputBase:focus adds a dark inset
    shadow, so the container class is doubled to outrank both. */
-.EuFePPYFGrcf99uLXmBYN.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf,
-.EuFePPYFGrcf99uLXmBYN.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf:hover,
-.EuFePPYFGrcf99uLXmBYN.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf:focus {
+._0ZS8IEfJKto-._0ZS8IEfJKto- .R-BER3-p7c8-,
+._0ZS8IEfJKto-._0ZS8IEfJKto- .R-BER3-p7c8-:hover,
+._0ZS8IEfJKto-._0ZS8IEfJKto- .R-BER3-p7c8-:focus {
     background: rgba(255, 255, 255, 0.9) !important;
     color: var(--miku-text) !important;
     border: 1px solid var(--glass-line) !important;
@@ -869,35 +869,35 @@ body.fullheight {
     outline: none;
 }
 
-.EuFePPYFGrcf99uLXmBYN.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf:focus {
+._0ZS8IEfJKto-._0ZS8IEfJKto- .R-BER3-p7c8-:focus {
     border-color: var(--miku-teal) !important;
     box-shadow: 0 0 0 3px rgba(var(--miku-teal-rgb), 0.18) !important;
 }
 
-.EuFePPYFGrcf99uLXmBYN ._2l4z-U60lABvd9XWArGjAf::placeholder {
+._0ZS8IEfJKto- .R-BER3-p7c8-::placeholder {
     color: var(--miku-text-3) !important;
 }
 
 /* Tabs: Steam draws a dark 2px line (#2b2c2f) under the category icons */
-._1yVkTX9Mo_7qb2sxWhM0Cr /* Tabs */ {
+.nnMTzvpAu6Y- /* Tabs */ {
     border-bottom-color: var(--glass-line) !important;
 }
 
 /* Tab / TabContent / Tab.Active */
-.popup_chat_frame ._2CJ0LpiSgVs2JuTlwbzBM ._1mROo5bpUJSg8D8ILx7qpw {
+.popup_chat_frame .plDm7MqblvA- ._6gRC1q99lWw- {
     color: var(--miku-text-2);
 }
 
-.popup_chat_frame ._2CJ0LpiSgVs2JuTlwbzBM._1ddEQAfz6GuVRSEqk-d0r svg {
+.popup_chat_frame .plDm7MqblvA-.f-iRFuUHuSo- svg {
     fill: var(--miku-teal-ink);
 }
 
-.popup_chat_frame ._2CJ0LpiSgVs2JuTlwbzBM._1ddEQAfz6GuVRSEqk-d0r div {
+.popup_chat_frame .plDm7MqblvA-.f-iRFuUHuSo- div {
     color: var(--miku-teal-ink);
 }
 
 /* Content > Item */
-.dUQIH8Qg80N6kjB8UQO0P ._1SFqyFzFrpPOEAKCrq2kKZ:hover {
+.a1l1nhz8GFU- .G30RxXBSXck-:hover {
     background: rgba(var(--miku-teal-rgb), 0.15);
 }
 
@@ -906,13 +906,13 @@ body.fullheight {
    --------------------------------------------------------------------- */
 
 /* contextMenu */
-.popup_chat_frame .PP7LM0Ow1K5qkR8WElLpt {
+.popup_chat_frame .JFSzUCtMXFw- {
     background: transparent !important;
     box-shadow: none !important;
 }
 
 /* contextMenuContents */
-.popup_chat_frame ._2EstNjFIIZm_WUSKm5Wt7n {
+.popup_chat_frame .n2n5yuvfD-s- {
     background: rgba(248, 252, 253, 0.97) !important;
     backdrop-filter: blur(10px);
     border: 1px solid var(--glass-line);
@@ -923,19 +923,19 @@ body.fullheight {
 }
 
 /* contextMenuItem */
-.popup_chat_frame ._1n7Wloe5jZ6fSuvV18NNWI {
+.popup_chat_frame ._76JQCA2LSJ0- {
     color: var(--miku-text) !important;
     border: none;
     padding: 7px 22px;
 }
 
-.popup_chat_frame ._1n7Wloe5jZ6fSuvV18NNWI:hover,
-.popup_chat_frame ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK /* .active */ {
+.popup_chat_frame ._76JQCA2LSJ0-:hover,
+.popup_chat_frame ._76JQCA2LSJ0-._1Zkw8Hwe0PE- /* .active */ {
     background: var(--miku-teal-fill) !important;
     color: #ffffff !important;
 }
 
-.popup_chat_frame ._2EstNjFIIZm_WUSKm5Wt7n hr {
+.popup_chat_frame .n2n5yuvfD-s- hr {
     border-color: var(--glass-line);
 }
 
@@ -989,8 +989,8 @@ body.fullheight {
 }
 
 /* SubMenu arrow (トレード中 >, 管理 >): white with the text on hover */
-._1n7Wloe5jZ6fSuvV18NNWI:hover ._114nFoGF7tZ4PpremDP2w0,
-._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK ._114nFoGF7tZ4PpremDP2w0 {
+._76JQCA2LSJ0-:hover .NAZVjigYLJU-,
+._76JQCA2LSJ0-._1Zkw8Hwe0PE- .NAZVjigYLJU- {
     color: #ffffff !important;
     fill: #ffffff;
 }

@@ -5,21 +5,31 @@
    ===================================================================== */
 
 /* LoginStaticBackground: dark gradient behind everything */
-._3NH9aXAeVjt_j6_vKppevN {
+.vFrnDKZM1hQ- {
     background: rgb(var(--miku-mist-rgb)) !important;
 }
 
-/* LoginAnimatedBackground: Steam pans a grid of game capsules here, corner
-   to corner over 60s. Here: the library artwork under a light mist, panned
-   along the top so it starts on her face and drifts across the hair. */
-._3MJTdOkAxu5hiJ565avrpz {
+/* LoginAnimatedBackground: Steam pans an <img> of game capsules here
+   (._0bxuA37JkKU-, 160% wide, 60s). Hidden; in its place the library
+   artwork under a light mist, panned along the top so it starts on her
+   face and drifts across the hair. */
+.vFrnDKZM1hQ- > ._0bxuA37JkKU- {
+    visibility: hidden !important;
+}
+
+.vFrnDKZM1hQ-::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
     background-image:
         linear-gradient(rgba(var(--miku-mist-rgb), 0.55), rgba(var(--miku-mist-rgb), 0.55)),
-        url(../imgs/mainBG.jpg) !important;
-    background-size: 160% auto !important;
+        url(../imgs/mainBG.jpg);
+    background-size: 160% auto;
     background-position: 0% 0%;
-    --infiniteScroll: miku-login-pan 50s ease-in-out infinite alternate !important;
+    animation: miku-login-pan 50s ease-in-out infinite alternate;
     filter: blur(2px) saturate(1.1);
+    pointer-events: none;
 }
 
 @keyframes miku-login-pan {
@@ -30,20 +40,20 @@
 /* Login: base text colour of the whole window. Steam's light grey is made
    for its dark design; anything without its own colour (the signing-in
    status line, for one) inherits it and vanishes on the light background. */
-.VZ6x_grhNkIYJG__jEEyp {
+.nDeyaiwwOlE- {
     color: var(--miku-text-2) !important;
 }
 
 /* --- Signing in (after picking an account): avatar, name, status --- */
 
 /* UserAvatar / UserAccountName / StatusThrobber (same module as the picker) */
-.VZ6x_grhNkIYJG__jEEyp ._2NV3-IwT0p3REl8xKd6Iqk {
+.nDeyaiwwOlE- .Do01Osm0Lbw- {
     border: 2px solid #fff !important;
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(var(--miku-deep-rgb), 0.22) !important;
 }
 
-.VZ6x_grhNkIYJG__jEEyp ._1xMYO5Rk-ghmixXaxecuo- {
+.nDeyaiwwOlE- .PHRkLdmf0mU- {
     color: var(--miku-text) !important;
     font-weight: 600;
     text-shadow: var(--miku-halo);
@@ -51,15 +61,15 @@
 
 /* LoginStatusContainer > LoginStatus (サインインしています… / Signing in…)
    and UserContainer > Avatar + PersonaName: Steam sets the name near-white */
-._1TR3CCCdSmI-0MXucYBuP2,
-._1TR3CCCdSmI-0MXucYBuP2 ._234vZnlQxRbmkpJ5Qq82Mc {
+.ALIKoeQQuBs-,
+.ALIKoeQQuBs- ._66wxc2vLW9A- {
     color: var(--miku-text) !important;
     text-shadow: var(--miku-halo);
 }
 
 /* No box behind avatar + name (desktop Steam has none either): the name
    gets the same white outline as chat names so it reads on the artwork */
-._1TR3CCCdSmI-0MXucYBuP2 ._6Z2AOU-R-8aK7KZevey0W ._2tyxJwWA7FRwarLgRU2dWa /* PersonaName */ {
+.ALIKoeQQuBs- .Bpm70Aoxu4o- .gWtosMKtI5M- /* PersonaName */ {
     color: var(--miku-text) !important;
     font-weight: 600;
     text-shadow:
@@ -68,33 +78,33 @@
         0 0 6px rgba(255, 255, 255, 0.9);
 }
 
-._1TR3CCCdSmI-0MXucYBuP2 ._6Z2AOU-R-8aK7KZevey0W ._3YzgVE15q0lUY1uAwRQm1U /* Avatar */ > img {
+.ALIKoeQQuBs- .Bpm70Aoxu4o- ._96IfoOQ-HGU- /* Avatar */ > img {
     border-radius: 6px;
     box-shadow: 0 2px 6px rgba(var(--miku-deep-rgb), 0.25);
 }
 
 /* LoginError: Steam's red, a shade darker for the light background */
-.uRCcu_Z4VjNgLhrUthswE {
+.WuGMRtEgF7A- {
     color: #c0392b !important;
 }
 
 /* Title bar highlight (Steam blue gradient) and close button */
-.VZ6x_grhNkIYJG__jEEyp .title-area-highlight {
+.nDeyaiwwOlE- .title-area-highlight {
     background: linear-gradient(to right, rgba(var(--miku-teal-rgb), 0.30), rgba(var(--miku-teal-rgb), 0)) !important;
 }
 
-.VZ6x_grhNkIYJG__jEEyp .title-area-icon {
+.nDeyaiwwOlE- .title-area-icon {
     color: var(--miku-text-2) !important;
 }
 
 /* HeaderLogo (STEAM wordmark, white) */
-._2E_ejdBSC79L4iDC4FAMHY,
-._2E_ejdBSC79L4iDC4FAMHY * {
+.cLR-lHLFrhI-,
+.cLR-lHLFrhI- * {
     fill: var(--miku-text) !important;
 }
 
 /* WhosPlaying (プレイヤーを選択) */
-._2OLQBEFErC3eaxHeD7--LU {
+.h64NzMgcDZQ- {
     color: var(--miku-text) !important;
     text-shadow: var(--miku-halo);
 }
@@ -102,18 +112,18 @@
 /* --- CachedUsers > UserList > User (.Existing account / .New "+") --- */
 
 /* Icon of an existing account: Steam draws a dark frame and a heavy shadow */
-._1cpxSyGwDz13Qlo95Kbo5H .hPf0QcicQJpY6-6E43gi6.szwarX82VO26tR6sfO_XV ._1q5iGs9FEBhJcXc2mY3HPG {
+.J2EqT-H6LPA- .NYFwsUw3zBw-.AEJ-hUMSXr0- .wgcVdagL2Lo- {
     background-color: #fff !important;
     border: 2px solid #fff !important;
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(var(--miku-deep-rgb), 0.22) !important;
 }
 
-._1cpxSyGwDz13Qlo95Kbo5H .hPf0QcicQJpY6-6E43gi6.szwarX82VO26tR6sfO_XV ._1q5iGs9FEBhJcXc2mY3HPG img {
+.J2EqT-H6LPA- .NYFwsUw3zBw-.AEJ-hUMSXr0- .wgcVdagL2Lo- img {
     border-radius: 8px;
 }
 
-._1cpxSyGwDz13Qlo95Kbo5H .hPf0QcicQJpY6-6E43gi6:is(:hover, :focus-within) ._1q5iGs9FEBhJcXc2mY3HPG {
+.J2EqT-H6LPA- .NYFwsUw3zBw-:is(:hover, :focus-within) .wgcVdagL2Lo- {
     border-color: var(--miku-teal) !important;
     box-shadow: 0 0 0 3px rgba(var(--miku-teal-rgb), 0.25), 0 4px 12px rgba(var(--miku-deep-rgb), 0.22) !important;
 }
@@ -122,7 +132,7 @@
    bottom-right corner; with many accounts the avatars shrink to ~37px and the
    square covers most of the avatar, so clicks hit the menu instead of the
    account. Here it is a small round badge sitting on the top-right corner. */
-._1cpxSyGwDz13Qlo95Kbo5H .hPf0QcicQJpY6-6E43gi6.szwarX82VO26tR6sfO_XV ._1q5iGs9FEBhJcXc2mY3HPG ._3bvVUTxEPL3cm065bRRLEg {
+.J2EqT-H6LPA- .NYFwsUw3zBw-.AEJ-hUMSXr0- .wgcVdagL2Lo- ._7fYw6qDY6lY- {
     width: 18px !important;
     height: 18px !important;
     min-width: 0 !important;
@@ -136,7 +146,7 @@
     color: var(--miku-text-2) !important;
 }
 
-._1cpxSyGwDz13Qlo95Kbo5H ._3bvVUTxEPL3cm065bRRLEg:hover {
+.J2EqT-H6LPA- ._7fYw6qDY6lY-:hover {
     background: var(--miku-teal-fill) !important;
     color: #fff !important;
 }
@@ -144,29 +154,29 @@
 /* MoreMenuIcon: Steam fills it white, and sets the icon itself white while
    the button is hovered or focused; it follows the button colour instead
    (grey on the white badge, white on the teal hover) */
-._1cpxSyGwDz13Qlo95Kbo5H ._3bvVUTxEPL3cm065bRRLEg ._1ytPahj2hONDeZYLCN7eEu {
+.J2EqT-H6LPA- ._7fYw6qDY6lY- ._6TflMOQrUnc- {
     color: inherit !important;
 }
 
-._1cpxSyGwDz13Qlo95Kbo5H ._3bvVUTxEPL3cm065bRRLEg ._1ytPahj2hONDeZYLCN7eEu svg * {
+.J2EqT-H6LPA- ._7fYw6qDY6lY- ._6TflMOQrUnc- svg * {
     fill: currentColor !important;
     stroke: currentColor !important;
 }
 
 /* Name: Persona (display name) / Account (login name), shown on hover */
-._1cpxSyGwDz13Qlo95Kbo5H ._3ywfzCGY59FNeDwi9wBXUv._1TlEvP30mzqbqbKluifFEN {
+.J2EqT-H6LPA- .JDKRfeNuz4w-.fp-GXibSTwI- {
     color: var(--miku-text) !important;
     font-weight: 600;
     text-shadow: var(--miku-halo);
 }
 
-._1cpxSyGwDz13Qlo95Kbo5H ._3ywfzCGY59FNeDwi9wBXUv.cG5NAvF5GI4xApThQ-oON {
+.J2EqT-H6LPA- .JDKRfeNuz4w-.AykEVOIpXsk- {
     color: var(--miku-text-2) !important;
     text-shadow: var(--miku-halo);
 }
 
 /* .New ("+" add another account): black square in Steam */
-._1cpxSyGwDz13Qlo95Kbo5H .hPf0QcicQJpY6-6E43gi6._1vFy9XM83l2YQ2QjmWl1CK ._1q5iGs9FEBhJcXc2mY3HPG {
+.J2EqT-H6LPA- .NYFwsUw3zBw-.Rkk7CwqzO4E- .wgcVdagL2Lo- {
     background-color: rgba(255, 255, 255, 0.85) !important;
     border: 1px solid var(--glass-line) !important;
     border-radius: 50%;
@@ -174,13 +184,13 @@
     box-shadow: 0 2px 8px rgba(var(--miku-deep-rgb), 0.15);
 }
 
-._1cpxSyGwDz13Qlo95Kbo5H .hPf0QcicQJpY6-6E43gi6._1vFy9XM83l2YQ2QjmWl1CK ._1q5iGs9FEBhJcXc2mY3HPG svg * {
+.J2EqT-H6LPA- .NYFwsUw3zBw-.Rkk7CwqzO4E- .wgcVdagL2Lo- svg * {
     fill: currentColor !important;
     stroke: currentColor !important;
 }
 
 /* "Ask which account to use every time Steam starts" toggle row */
-._1cpxSyGwDz13Qlo95Kbo5H ._2tALpM7z8naXJ35Pp5fNAG /* FieldLeftColumn */ {
+.J2EqT-H6LPA- .KCUAMncpiAg- /* FieldLeftColumn */ {
     color: var(--miku-text-2) !important;
     text-shadow: var(--miku-halo);
 }
@@ -192,84 +202,84 @@
    ===================================================================== */
 
 /* EmbeddedRoot: the dark gradient panel, now frosted glass over the art */
-._3EoMsOmqpdSZOFkxEPOqTw .TvElg4VsyN1GxOEpTVQc1 {
+.ZhRwp4aSW-8- .u95III-ojfU- {
     background: rgba(var(--miku-mist-rgb), 0.8) !important;
     backdrop-filter: blur(10px);
     color: var(--miku-text-2) !important;
 }
 
 /* LogoContainer > BackArrow + HeaderLogo (white) */
-._3EoMsOmqpdSZOFkxEPOqTw .oAWNw68bqhTRPJd84QL1Z ._17kS9-opjUu0_sWVRWR1g- {
+.ZhRwp4aSW-8- ._4p53BqicMtw- .NoRFObwpjo0- {
     color: var(--miku-text-2) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw .oAWNw68bqhTRPJd84QL1Z ._17kS9-opjUu0_sWVRWR1g-:hover {
+.ZhRwp4aSW-8- ._4p53BqicMtw- .NoRFObwpjo0-:hover {
     color: var(--miku-teal-ink) !important;
     opacity: 1;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._63TCBNFd_pkhljzxYXa6y,
-._3EoMsOmqpdSZOFkxEPOqTw ._63TCBNFd_pkhljzxYXa6y * {
+.ZhRwp4aSW-8- ._19NDBszdpt8-,
+.ZhRwp4aSW-8- ._19NDBszdpt8- * {
     fill: var(--miku-text) !important;
 }
 
 /* FieldLabel (.Highlight = the active step, Steam blue) */
-._3EoMsOmqpdSZOFkxEPOqTw ._3b5iWfynCg_r6hD9d08oXV {
+.ZhRwp4aSW-8- .F2-23fRyFdg- {
     color: var(--miku-text-2) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._3b5iWfynCg_r6hD9d08oXV._1zuuucB7YqhY_RMCWAJp6G,
-._3EoMsOmqpdSZOFkxEPOqTw .K_2Ai5_jvZtY4oUCBDwQR ._2EGclwCQC0ib8xDSUC_hHh /* MessagingTag */ {
+.ZhRwp4aSW-8- .F2-23fRyFdg-.jAjiX6ujKzY-,
+.ZhRwp4aSW-8- .Lw5H9Bgq0ww- .t972389vN-Y- /* MessagingTag */ {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
 }
 
 /* TextInput (+ .Danger after a wrong password) */
-._3EoMsOmqpdSZOFkxEPOqTw ._12BVjL3eO97hYIP0GX9FM4 {
+.ZhRwp4aSW-8- .sljnSz9B7VM- {
     background-color: rgba(255, 255, 255, 0.92) !important;
     color: var(--miku-text) !important;
     border: 1px solid rgba(var(--miku-ink-rgb), 0.3) !important;
     border-radius: 8px !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._12BVjL3eO97hYIP0GX9FM4:hover {
+.ZhRwp4aSW-8- .sljnSz9B7VM-:hover {
     background-color: #fff !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._12BVjL3eO97hYIP0GX9FM4:focus {
+.ZhRwp4aSW-8- .sljnSz9B7VM-:focus {
     background-color: #fff !important;
     border-color: var(--miku-teal) !important;
     box-shadow: 0 0 0 3px rgba(var(--miku-teal-rgb), 0.22) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._12BVjL3eO97hYIP0GX9FM4._3fknRtD-7H3DjZylCHp5Vk /* .Danger */ {
+.ZhRwp4aSW-8- .sljnSz9B7VM-.kbZo38RXgJ0- /* .Danger */ {
     border-color: #c0392b !important;
 }
 
 /* CheckboxField > Checkbox + label (このアカウントを記憶する) */
-._3EoMsOmqpdSZOFkxEPOqTw ._2yqO16VrJmXTQtsz8EQTY9 {
+.ZhRwp4aSW-8- ._0O9XQ4NvNgg- {
     background-color: rgba(255, 255, 255, 0.92) !important;
     border: 1.5px solid rgba(var(--miku-ink-rgb), 0.5);
     border-radius: 4px !important;
     color: var(--miku-teal-ink);
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._2cCWZqqqazcW4NU2qo0MR9:hover ._2yqO16VrJmXTQtsz8EQTY9 {
+.ZhRwp4aSW-8- ._9ehBJOSNpjY-:hover ._0O9XQ4NvNgg- {
     background-color: #fff !important;
     border-color: var(--miku-teal);
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._2yqO16VrJmXTQtsz8EQTY9 svg * {
+.ZhRwp4aSW-8- ._0O9XQ4NvNgg- svg * {
     fill: currentColor !important;
     stroke: currentColor !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._2cCWZqqqazcW4NU2qo0MR9 ._2cqJp3NfMyZCwf9WMjNGp8 {
+.ZhRwp4aSW-8- ._9ehBJOSNpjY- .H2e67uoFTZo- {
     color: var(--miku-text-2) !important;
 }
 
 /* SubmitButton (ログイン) and GuestButton: Steam's blue gradient -> teal */
-._3EoMsOmqpdSZOFkxEPOqTw :is(._3r0A-NOc7ara3PHSF3Irh, .JZ8d4WZvtm8Q8DiIiyNnN) {
+.ZhRwp4aSW-8- :is(.Rq9MD5lNpxw-, ._7xRNYgociu0-) {
     background: var(--miku-teal-fill) !important;
     color: #fff !important;
     border-radius: 8px !important;
@@ -278,123 +288,123 @@
     box-shadow: 0 2px 8px rgba(var(--miku-ink-rgb), 0.25);
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw :is(._3r0A-NOc7ara3PHSF3Irh, .JZ8d4WZvtm8Q8DiIiyNnN):hover {
+.ZhRwp4aSW-8- :is(.Rq9MD5lNpxw-, ._7xRNYgociu0-):hover {
     background: var(--miku-teal-fill-hover) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._3r0A-NOc7ara3PHSF3Irh._3MgO_F_9ZP02EzKnnt1nv6 /* .Loading hides the label */ {
+.ZhRwp4aSW-8- .Rq9MD5lNpxw-.QAA-fChDQFA- /* .Loading hides the label */ {
     color: transparent !important;
     text-shadow: none;
 }
 
 /* RefreshQuitButton / OfferOfflineButton / TryAgainButton: dark slate */
-._3EoMsOmqpdSZOFkxEPOqTw :is(._3a20KLIkla_4hh7nOwjF0s, .LlCy5xHhJOBsK0dwvwFiZ, ._3_ywpZx7p0NUA6i6aDRhG0) {
+.ZhRwp4aSW-8- :is(.JRre8-r--eY-, .-wYn7tUZ-Qc-, .Y0ZBzWFxTiU-) {
     background: rgba(255, 255, 255, 0.85) !important;
     color: var(--miku-text) !important;
     border: 1.5px solid rgba(var(--miku-teal-rgb), 0.55) !important;
     border-radius: 8px !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw :is(._3a20KLIkla_4hh7nOwjF0s, .LlCy5xHhJOBsK0dwvwFiZ, ._3_ywpZx7p0NUA6i6aDRhG0):hover {
+.ZhRwp4aSW-8- :is(.JRre8-r--eY-, .-wYn7tUZ-Qc-, .Y0ZBzWFxTiU-):hover {
     background: var(--miku-teal-wash-strong) !important;
 }
 
 /* QR side: QRBits keeps its white frame, rounded; links and messages */
-._3EoMsOmqpdSZOFkxEPOqTw ._3BALYLTpJdiDaC7JKmeeFJ {
+.ZhRwp4aSW-8- .RuVnOcF9yRI- {
     border-radius: 12px;
     box-shadow: 0 2px 10px rgba(var(--miku-deep-rgb), 0.15);
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw :is(._2aPWIUqiibGsbbAQ2L9Tvb /* UseMobileAppForQR */, ._1awiHLJOivIyO1a6tHqeYu /* MessagingSubtitle */, .ufgzMhvhzcaI96Vtm8RCW /* QRHideLink */) {
+.ZhRwp4aSW-8- :is(.l-m0O8YsKvg- /* UseMobileAppForQR */, ._5U7-qgmzcvo- /* MessagingSubtitle */, .X1WW6U5nVKQ- /* QRHideLink */) {
     color: var(--miku-text-2) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw :is(._2FA-wGswb4_gH8XHPj6qhY /* MessagingButton */, ._32aFqErf7QAi0DQrXEFJxf /* ScanQRButton */) {
+.ZhRwp4aSW-8- :is(.-HdQ6mrZKtA- /* MessagingButton */, .BTAfaXSkiew- /* ScanQRButton */) {
     background-color: rgba(255, 255, 255, 0.85) !important;
     color: var(--miku-text) !important;
     border: 1px solid var(--glass-line) !important;
     border-radius: 8px !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._32aFqErf7QAi0DQrXEFJxf:hover {
+.ZhRwp4aSW-8- .BTAfaXSkiew-:hover {
     background-color: #fff !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._2keix-vBIE1EfoFz0Kf2dY /* QRIcon */ {
+.ZhRwp4aSW-8- .ZYFszTolgUQ- /* QRIcon */ {
     color: var(--miku-teal-ink) !important;
 }
 
 /* TextLink (ログインできません… / 無料アカウントを作成 / Steamモバイルアプリ) */
-._3EoMsOmqpdSZOFkxEPOqTw ._2GmYiBCtWUCWZ0JLymkz-n {
+.ZhRwp4aSW-8- .aDxXoSR2-2M- {
     color: var(--miku-text-2) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._2GmYiBCtWUCWZ0JLymkz-n:hover {
+.ZhRwp4aSW-8- .aDxXoSR2-2M-:hover {
     color: var(--miku-teal-ink) !important;
 }
 
 /* EmbeddedRootFooter, AccountCreationPrompt, Text, InsecureComputer */
-._3EoMsOmqpdSZOFkxEPOqTw :is(._1xB7QcGIOGoU6PMrLiHHXk, ._35spav7NxktKwLc-_KJjrT, ._2ZSz3czzvBWnU9UFq5-qVl, .dah0Jp3JNsKqpoTyaKyTn) {
+.ZhRwp4aSW-8- :is(.-iy7zxvavFA-, .V6VD9IECTcA-, .kFEWpnkuEBw-, .EWu0dHs0CgM-) {
     color: var(--miku-text-2) !important;
 }
 
 /* FormError */
-._3EoMsOmqpdSZOFkxEPOqTw ._3QfTGN2Nik8ZpRND4qHypV {
+.ZhRwp4aSW-8- .A44IVG2oXaA- {
     color: #c0392b !important;
 }
 
 /* ConfirmCredntialsNag (sic): Steam-blue strip */
-._3EoMsOmqpdSZOFkxEPOqTw ._1dKpPdS8HqvzBJKNpLpkFv {
+.ZhRwp4aSW-8- .p0lt1P2vwbI- {
     background: var(--miku-teal-fill) !important;
     color: #fff !important;
     border-radius: 8px;
 }
 
 /* --- Steam Guard: ProtectingAccount (Label + AccountName + Description) --- */
-._3EoMsOmqpdSZOFkxEPOqTw ._3YghC3pSEVXvRvcefF9imL ._1maTE41FBhseFUGoRndEZN,
-._3EoMsOmqpdSZOFkxEPOqTw :is(.oiJ1RKOjn4pU_HwQ7K_9J, ._33U5MpTzkUI1G-YrMwHjOa, ._2FF7DFRbKtCkOJb2cLhqbk) ._1maTE41FBhseFUGoRndEZN {
+.ZhRwp4aSW-8- ._6uA-qQnXgqs- .zS2JKIAoqLs-,
+.ZhRwp4aSW-8- :is(._4cSRMvOczro-, .urTXd9G8cNM-, .tk1GT5on9gQ-) .zS2JKIAoqLs- {
     color: var(--miku-text-2) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._3YghC3pSEVXvRvcefF9imL ._2vGa9R21vKtCftqXaF-zlx {
+.ZhRwp4aSW-8- ._6uA-qQnXgqs- .g2m1tomZf5Y- {
     color: var(--miku-text) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._3YghC3pSEVXvRvcefF9imL ._2B5YFPWgcdxOGNlMyi6lGQ {
+.ZhRwp4aSW-8- ._6uA-qQnXgqs- .DSy9L5eaj5o- {
     color: var(--miku-text-3) !important;
     opacity: 1 !important;
 }
 
 /* AwaitingMobileConfText + icons ("confirm in the Steam app" / email) */
-._3EoMsOmqpdSZOFkxEPOqTw ._1wyzmoizDxt1_jtJkEWuXa .D2wDvK5PPSMMovLI504J1 {
+.ZhRwp4aSW-8- .riI5q82cESo- .gjs7dr1G9B4- {
     color: var(--miku-text) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw :is(._1LQLTpv1Wc9Og_CjEDhwUz, ._1tKOM6kFMJ5bX02eJaVJuS) {
+.ZhRwp4aSW-8- :is(.QDXFvQ1VRGs-, .iI4-KPYmClQ-) {
     color: var(--miku-teal-ink) !important;
 }
 
 /* CodeInputField: 5-character Steam Guard code over underline segments */
-._3EoMsOmqpdSZOFkxEPOqTw ._353PGaprlCZrKXtPv3eWgd ._2CquAyPMwC5fXKV89pBW9n {
+.ZhRwp4aSW-8- .eRcml1A8BR4- .Q4oIchnKCxw- {
     color: var(--miku-text) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._353PGaprlCZrKXtPv3eWgd ._3No2U7WBgXNv3trBe35u2p ._6dEEAOmICYjdPXfyJVs42 {
+.ZhRwp4aSW-8- .eRcml1A8BR4- .OhTs7A9mO4g- .z4Q-f-sjuP0- {
     background-color: var(--miku-teal-ink) !important;
     opacity: 0.45 !important;
 }
 
 /* Refresh / failure / waiting-for-token screens */
-._3EoMsOmqpdSZOFkxEPOqTw :is(._3hZJzWdHW0dKM71CLaLgYH /* RefreshTitle */, .yJskfS6UJMuhCvWheUjae ._47Dg51SMNXg14ErliHkeA /* PrimaryHeader */, ._351-GDJL2cMGtsTx06k8N2 ._2B5YFPWgcdxOGNlMyi6lGQ),
-.ckyl8s69ac87iY9v9cBL /* FailureTitle */ {
+.ZhRwp4aSW-8- :is(.e5FVer86lmY- /* RefreshTitle */, ._3M1tVbU6uAM- .G3u-Es6yEe8- /* PrimaryHeader */, .qeijEUL7oHU- .DSy9L5eaj5o-),
+.eDuVIFYKU84- /* FailureTitle */ {
     color: var(--miku-text) !important;
 }
 
-._3EoMsOmqpdSZOFkxEPOqTw ._1-59VgMCyMukDhl3Qyl6w3 /* RefreshReason */,
-._3x7ANq5knLAC5UtPzq1u5k /* FailureDescription */ {
+.ZhRwp4aSW-8- .O8iS-RxIxMc- /* RefreshReason */,
+.sH-b0kW7QCY- /* FailureDescription */ {
     color: var(--miku-text-2) !important;
 }
 
-._36ocUpHPapyxxRIWSdS1NO /* MutedErrorReference */ {
+.La0SBF0lXr0- /* MutedErrorReference */ {
     color: var(--miku-text-3) !important;
 }

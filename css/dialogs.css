@@ -73,7 +73,7 @@
 /* The open list (DialogDropDownMenu) is not inside .DialogContent, so the
    dialog rules above don't reach it: Steam paints it #373c44 and the
    focused row #3e444d. Same glass as the context menus instead. */
-._30wJO3MC4x-I1OWpy1TAeE._DialogInputContainer /* DialogDropDownMenu */ {
+.AWM2T-sfNd0-._DialogInputContainer /* DialogDropDownMenu */ {
     background: rgba(var(--miku-mist-rgb), 0.97) !important;
     color: var(--miku-text) !important;
     border: 1px solid rgba(var(--miku-teal-rgb), 0.35) !important;
@@ -82,12 +82,12 @@
     backdrop-filter: blur(10px);
 }
 
-._30wJO3MC4x-I1OWpy1TAeE ._2oAiZidGyUxL-hfupFDQ2m /* DialogDropDownMenu_Item */ {
+.AWM2T-sfNd0- .S7ceo4XABGY- /* DialogDropDownMenu_Item */ {
     color: var(--miku-text) !important;
     border-radius: 8px !important;
 }
 
-._30wJO3MC4x-I1OWpy1TAeE ._2oAiZidGyUxL-hfupFDQ2m:is(:hover, :focus) {
+.AWM2T-sfNd0- .S7ceo4XABGY-:is(:hover, :focus) {
     background: rgba(var(--miku-aqua-rgb), 0.55) !important;
     color: var(--miku-text) !important;
 }
@@ -95,28 +95,28 @@
 /* Two-line options (Properties > Updates): Steam colours the title line
    itself (#dcdedf), its "グローバル設定を使用" prefix and the description
    line light grey, so the row colour above never reaches them */
-._30wJO3MC4x-I1OWpy1TAeE ._3g-QHB82IGz91Hsk1Hw4lh /* DropDownLabelTitle */ {
+.AWM2T-sfNd0- ._3L1VI5GIie4- /* DropDownLabelTitle */ {
     color: var(--miku-text) !important;
 }
 
-._30wJO3MC4x-I1OWpy1TAeE .TlSg5YiFT0KKv6hj9YlKm /* DefaultOptionText */ {
+.AWM2T-sfNd0- .QufKH-JYLD4- /* DefaultOptionText */ {
     color: var(--miku-text-2) !important;
 }
 
-._30wJO3MC4x-I1OWpy1TAeE .cbinvNOoQE045ZV5gCk_N /* DropDownLabelDescription */ {
+.AWM2T-sfNd0- .YPbcZU2JQOg- /* DropDownLabelDescription */ {
     color: var(--miku-text-3) !important;
 }
 
 /* DriveSettingsButton (the "..." next to the drive picker in Settings >
    Storage): Steam's dark slate square #3d4450 with a white icon */
-._1WKUOT3FdB9-48MMP0Tz9l {
+.TTZ9NSR4SCU- {
     background: rgba(255, 255, 255, 0.85) !important;
     box-shadow: inset 0 0 0 1px var(--glass-line);
     border-radius: 6px !important;
     color: var(--miku-text-2) !important;
 }
 
-._1WKUOT3FdB9-48MMP0Tz9l:is(:hover, :focus) {
+.TTZ9NSR4SCU-:is(:hover, :focus) {
     background: rgba(var(--miku-aqua-rgb), 0.55) !important;
     color: var(--miku-teal-ink) !important;
 }
@@ -124,97 +124,97 @@
 /* Drive picker rows (Settings > Storage, install dialog):
    InstallDropdownOption > icon + DriveName (+ default-drive star) + DriveSize.
    Steam greys the other drives and turns the selected one white. */
-._3YelWui4gQvucX_bHwvl15 /* InstallDropdownOption */ {
+.HwicZfNiEaI- /* InstallDropdownOption */ {
     background: transparent !important;
 }
 
-._3YelWui4gQvucX_bHwvl15 > svg,
-._3YelWui4gQvucX_bHwvl15 ._1rihlgVMF4Q_fFZDnXeVt5 /* DriveName */ {
+.HwicZfNiEaI- > svg,
+.HwicZfNiEaI- .OjuGFLJQEkg- /* DriveName */ {
     color: var(--miku-text) !important;
     text-decoration: none !important;
 }
 
-._3YelWui4gQvucX_bHwvl15 ._5bG9Iwr014pu3H1SPRwYh /* DriveSize */ {
+.HwicZfNiEaI- .PudT8BgYLqA- /* DriveSize */ {
     color: var(--miku-text-3) !important;
 }
 
 /* IsSelectedDropdownOption: teal and bold instead of a link underline */
-._3YelWui4gQvucX_bHwvl15._1TyV26CL6Wjd3gaJsh_rpr > svg,
-._3YelWui4gQvucX_bHwvl15._1TyV26CL6Wjd3gaJsh_rpr ._1rihlgVMF4Q_fFZDnXeVt5 {
+.HwicZfNiEaI-.qATftCMqS2s- > svg,
+.HwicZfNiEaI-.qATftCMqS2s- .OjuGFLJQEkg- {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
 }
 
 /* Default-drive star: Steam's yellow is too pale on white */
-._3YelWui4gQvucX_bHwvl15 ._1rihlgVMF4Q_fFZDnXeVt5 svg {
+.HwicZfNiEaI- .OjuGFLJQEkg- svg {
     color: #c48a00 !important;
 }
 
-.uKeuMqJfqlpqWCHcUojnE /* AddFolderDropdownOption (ドライブを追加) */ {
+.hHtEVXTUnas- /* AddFolderDropdownOption (ドライブを追加) */ {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
 }
 
-.uKeuMqJfqlpqWCHcUojnE svg {
+.hHtEVXTUnas- svg {
     color: var(--miku-teal-ink) !important;
 }
 
 /* --- ButtonBox: Steam's newer button (Recordings & Screenshots toolbar).
    .Secondary is slate #3d4450 with white icons, .Active / .Primary Steam blue. --- */
-._28eIRmQ229ntDIyQXTn3Ub /* ButtonBox */ {
+.DC-f4I-fz5I- /* ButtonBox */ {
     border-radius: 8px !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub svg {
+.DC-f4I-fz5I- svg {
     fill: currentColor !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub.QE3sHW9puNTAjiRDY71Xy /* .Secondary */ {
+.DC-f4I-fz5I-.Jas3Hp3fn2A- /* .Secondary */ {
     background-color: rgba(255, 255, 255, 0.85) !important;
     box-shadow: inset 0 0 0 1px rgba(var(--miku-teal-rgb), 0.4), 0 1px 4px rgba(var(--miku-deep-rgb), 0.1) !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub.QE3sHW9puNTAjiRDY71Xy,
-._28eIRmQ229ntDIyQXTn3Ub.QE3sHW9puNTAjiRDY71Xy :is(svg, ._2X6Uf9dpYzWmrq3hGfefrI /* Text */) {
+.DC-f4I-fz5I-.Jas3Hp3fn2A-,
+.DC-f4I-fz5I-.Jas3Hp3fn2A- :is(svg, .gUmyoD6WNJo- /* Text */) {
     color: var(--miku-text-2) !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub._32Lfwcdolc3ByZWItfR3ni.QE3sHW9puNTAjiRDY71Xy:is(:hover, .gpfocus) /* .Interactable */ {
+.DC-f4I-fz5I-.niFxGOEOod0-.Jas3Hp3fn2A-:is(:hover, .gpfocus) /* .Interactable */ {
     background-color: #fff !important;
     box-shadow: inset 0 0 0 1px rgba(var(--miku-teal-rgb), 0.8), 0 2px 6px rgba(var(--miku-deep-rgb), 0.14) !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub._32Lfwcdolc3ByZWItfR3ni.QE3sHW9puNTAjiRDY71Xy:is(:hover, .gpfocus) :is(svg, ._2X6Uf9dpYzWmrq3hGfefrI) {
+.DC-f4I-fz5I-.niFxGOEOod0-.Jas3Hp3fn2A-:is(:hover, .gpfocus) :is(svg, .gUmyoD6WNJo-) {
     color: var(--miku-teal-ink) !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub._32Lfwcdolc3ByZWItfR3ni.QE3sHW9puNTAjiRDY71Xy:active {
+.DC-f4I-fz5I-.niFxGOEOod0-.Jas3Hp3fn2A-:active {
     background-color: rgba(var(--miku-aqua-rgb), 0.55) !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub.QE3sHW9puNTAjiRDY71Xy._36CGU2t5Vavx0_9dwem6kb /* .Disabled */ {
+.DC-f4I-fz5I-.Jas3Hp3fn2A-._1WF1Jhm8u-E- /* .Disabled */ {
     background-color: rgba(255, 255, 255, 0.45) !important;
     box-shadow: inset 0 0 0 1px rgba(var(--miku-ink-rgb), 0.15) !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub.QE3sHW9puNTAjiRDY71Xy._36CGU2t5Vavx0_9dwem6kb svg {
+.DC-f4I-fz5I-.Jas3Hp3fn2A-._1WF1Jhm8u-E- svg {
     color: var(--miku-text-3) !important;
 }
 
 /* IconButton.Active (the current view) and .Primary: Miku teal */
-._28eIRmQ229ntDIyQXTn3Ub._2T45kYJmyvQWyxytQeohuY._3JYigpIF46lZDATkhxHZmZ,
-._28eIRmQ229ntDIyQXTn3Ub._2kVw_wgJd5TfnNePlpwmN {
+.DC-f4I-fz5I-.s8jGDmKU-V4-.r9ItPneiW4k-,
+.DC-f4I-fz5I-.Q2WWmqHd7Do- {
     background: var(--miku-teal-fill) !important;
     box-shadow: 0 2px 6px rgba(var(--miku-ink-rgb), 0.3) !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub._32Lfwcdolc3ByZWItfR3ni._2T45kYJmyvQWyxytQeohuY._3JYigpIF46lZDATkhxHZmZ :is(svg, svg *, .OshLau78NSt9yYd3ifber),
-._28eIRmQ229ntDIyQXTn3Ub._2kVw_wgJd5TfnNePlpwmN,
-._28eIRmQ229ntDIyQXTn3Ub._2kVw_wgJd5TfnNePlpwmN :is(svg, ._2X6Uf9dpYzWmrq3hGfefrI) {
+.DC-f4I-fz5I-.niFxGOEOod0-.s8jGDmKU-V4-.r9ItPneiW4k- :is(svg, svg *, .AKiZaEkxyGM-),
+.DC-f4I-fz5I-.Q2WWmqHd7Do-,
+.DC-f4I-fz5I-.Q2WWmqHd7Do- :is(svg, .gUmyoD6WNJo-) {
     color: #fff !important;
 }
 
-._28eIRmQ229ntDIyQXTn3Ub._32Lfwcdolc3ByZWItfR3ni._2kVw_wgJd5TfnNePlpwmN:hover {
+.DC-f4I-fz5I-.niFxGOEOod0-.Q2WWmqHd7Do-:hover {
     background: var(--miku-teal-fill-hover) !important;
 }
 
@@ -224,7 +224,7 @@
    the grid, with a grey gradient border. Light glass, no border. */
 /* Even frosted panel: Steam's fade-out lower half turned the thumbnails
    scrolling under it into a dark smear on the light theme */
-._1f9_BgoyE1cjqyeKD8dh9u .YzIcpcz4oFx-nndxro5jE {
+._4mFaLvKZA4g- .rsRuk1J11Tk- {
     background: rgba(var(--miku-mist-rgb), 0.9) !important;
     backdrop-filter: blur(14px) saturate(1.1) !important;
     border-color: transparent !important;
@@ -234,7 +234,7 @@
 
 /* The bottom strip is empty; its blur smeared the dark thumbnails above it
    into a grey band, so it is simply cleared */
-._1f9_BgoyE1cjqyeKD8dh9u ._162CJAH8jPwIYGGg5Q2YIc {
+._4mFaLvKZA4g- .hNxfOE3-JHw- {
     background: transparent !important;
     backdrop-filter: none !important;
     border-color: transparent !important;
@@ -243,14 +243,14 @@
 }
 
 /* TopListTitle (録画とスクリーンショット): Steam blue, uppercase */
-._1f9_BgoyE1cjqyeKD8dh9u .YzIcpcz4oFx-nndxro5jE .hXJt8CFzzitOG3moJEGg- {
+._4mFaLvKZA4g- .rsRuk1J11Tk- .ug45IMQVEzM- {
     color: var(--miku-teal-ink) !important;
 }
 
 /* Game / media pickers (ComboboxSelectorContextMenu): a slate #3d4450 list
    with a near-black search box. It opens outside .DialogContent, so the
    text colours are set here too. */
-._29AJUo6aKT93gX24N5WFj_ {
+._9nmdNVdaIPc- {
     background-color: rgba(var(--miku-mist-rgb), 0.97) !important;
     border: 1px solid rgba(var(--miku-teal-rgb), 0.35);
     border-radius: 12px !important;
@@ -258,111 +258,111 @@
     backdrop-filter: blur(10px);
 }
 
-._2tKr_CSDskG6HFUPMfBQrc /* ComboboxSelector */,
-._2tKr_CSDskG6HFUPMfBQrc :is(.G3_eozBlouid6uYGgY2Lf /* Option */, ._3DAQazNvMPYWuIE5MCN-BE /* OptionText */) {
+.Jc04tpt1nbM- /* ComboboxSelector */,
+.Jc04tpt1nbM- :is(.Z-c0hmPI-Ps- /* Option */, .ZwhsTy9Twxs- /* OptionText */) {
     color: var(--miku-text) !important;
 }
 
-._2tKr_CSDskG6HFUPMfBQrc .G3_eozBlouid6uYGgY2Lf {
+.Jc04tpt1nbM- .Z-c0hmPI-Ps- {
     border-radius: 8px !important;
 }
 
-._2tKr_CSDskG6HFUPMfBQrc .G3_eozBlouid6uYGgY2Lf:is(:hover, :focus, .gpfocus) {
+.Jc04tpt1nbM- .Z-c0hmPI-Ps-:is(:hover, :focus, .gpfocus) {
     background-color: rgba(var(--miku-aqua-rgb), 0.55) !important;
 }
 
-.DesktopUI ._3GbHFVMCkeB-Dv1uphs9Xo /* SearchBar */ {
+.DesktopUI .ZLajUQluJY0- /* SearchBar */ {
     background: transparent !important;
     opacity: 1 !important;
     border: none !important;
     box-shadow: none !important;
 }
 
-._3GbHFVMCkeB-Dv1uphs9Xo ._3rd-7k8MaTd-1s1N1zlrbG ._2tNpad3vtsqKJArP-xArfx /* InputContainer > Input */ {
+.ZLajUQluJY0- .e7tElx8lQXQ- .-TlrALOOSOk- /* InputContainer > Input */ {
     background-color: #fff !important;
     color: var(--miku-text) !important;
     border: 1px solid rgba(var(--miku-ink-rgb), 0.3) !important;
     border-radius: 8px !important;
 }
 
-._3GbHFVMCkeB-Dv1uphs9Xo ._3rd-7k8MaTd-1s1N1zlrbG input::placeholder {
+.ZLajUQluJY0- .e7tElx8lQXQ- input::placeholder {
     color: var(--miku-text-3) !important;
 }
 
-._3GbHFVMCkeB-Dv1uphs9Xo ._3rd-7k8MaTd-1s1N1zlrbG ._2tNpad3vtsqKJArP-xArfx:focus {
+.ZLajUQluJY0- .e7tElx8lQXQ- .-TlrALOOSOk-:focus {
     border-color: var(--miku-teal) !important;
     box-shadow: 0 0 0 3px rgba(var(--miku-teal-rgb), 0.22) !important;
 }
 
-._17HUNixDThgFwFsLEDJ12K /* NoMatches */ {
+.DDQqkG-QEGQ- /* NoMatches */ {
     color: var(--miku-text-2) !important;
 }
 
 /* Screenshot viewer: FocusedScreenshotImageContainer is a black letterbox
    with an 80px inner shadow; the side panel and caption box are #23262e */
-.IZLKpdf1TW21itUMICab8 {
+.rdt9mr0PWec- {
     background-color: rgba(var(--miku-deep-rgb), 0.07) !important;
     box-shadow: inset 0 0 0 1px rgba(var(--miku-ink-rgb), 0.08) !important;
 }
 
-._3aynTMg-fZH1PpSAzSVq2u /* FocusedScreenshots */,
-.QFVXM_1rWs04OyJDUaCom /* ExplainerBox */ {
+.vFoy4ztjGmw- /* FocusedScreenshots */,
+.iBfdskl4HpU- /* ExplainerBox */ {
     background-color: rgba(255, 255, 255, 0.75) !important;
     border-radius: 12px !important;
 }
 
-._2z545OkOmT3z-TvUBbkNl0 /* ExplainerBox Divider */ {
+.LPiDUAWOGqc- /* ExplainerBox Divider */ {
     background-color: rgba(var(--miku-ink-rgb), 0.15) !important;
 }
 
-:is(.PNDAt1rt4GBfwzzelpFO0 /* NewCallout */, ._8qb2xNBusUCNIDKy-BgBF /* UploadedIcon */, .m1-1F-uygFDU5cdXSV1Jz ._1qABO0SwwMTGrwO3UvqE-g /* upload Label */) {
+:is(.PLuKdkXWo-Q- /* NewCallout */, .akuA9RmFmvI- /* UploadedIcon */, .wjJnlynYO6c- ._-32ihywNiHA- /* upload Label */) {
     color: var(--miku-teal-ink) !important;
 }
 
-._3bqJjSW-9aJRlQejFL9lqs /* KeyboardKey */ {
+.AtzUBxfK8xI- /* KeyboardKey */ {
     background: #fff;
     border-color: rgba(var(--miku-ink-rgb), 0.45) !important;
     color: var(--miku-teal-ink) !important;
     border-radius: 6px !important;
 }
 
-._-8fRT1eDDVo6CU2ehlzmG /* CaptionField */ {
+.Xav08fOMDYs- /* CaptionField */ {
     background-color: rgba(255, 255, 255, 0.92) !important;
     color: var(--miku-text) !important;
     border: 1px solid rgba(var(--miku-ink-rgb), 0.3) !important;
     border-radius: 8px !important;
 }
 
-._-8fRT1eDDVo6CU2ehlzmG::placeholder {
+.Xav08fOMDYs-::placeholder {
     color: var(--miku-text-3) !important;
 }
 
 /* UGCCount > UGCCountIcon (likes / comments / favourites): Steam blue. The
    favourite star is two-tone with its own fills (#0056D6 / #1A9FFF). */
 /* (paths too: ".DialogContent *" would darken their currentColor) */
-.mZYRu1dN5Q9aQ1r3Cq_NE ._3qU1y0b7iBL_tHtWv97ff9,
-.mZYRu1dN5Q9aQ1r3Cq_NE ._3qU1y0b7iBL_tHtWv97ff9 * {
+._2uzgSghQACE- .pi5t-iRbVGE-,
+._2uzgSghQACE- .pi5t-iRbVGE- * {
     color: var(--miku-teal-ink) !important;
 }
 
-.mZYRu1dN5Q9aQ1r3Cq_NE ._3qU1y0b7iBL_tHtWv97ff9 {
+._2uzgSghQACE- .pi5t-iRbVGE- {
     fill: var(--miku-teal-ink) !important;
 }
 
-.mZYRu1dN5Q9aQ1r3Cq_NE ._3qU1y0b7iBL_tHtWv97ff9 path[fill="#0056D6"] {
+._2uzgSghQACE- .pi5t-iRbVGE- path[fill="#0056D6"] {
     fill: var(--miku-teal-ink) !important;
 }
 
-.mZYRu1dN5Q9aQ1r3Cq_NE ._3qU1y0b7iBL_tHtWv97ff9 path[fill="#1A9FFF"] {
+._2uzgSghQACE- .pi5t-iRbVGE- path[fill="#1A9FFF"] {
     fill: var(--miku-teal) !important;
 }
 
-._14IPqL5ydLg6NIV5q2LqPf /* UGCReaction */ {
+.iUBVX-RD8-s- /* UGCReaction */ {
     background-color: rgba(255, 255, 255, 0.75) !important;
 }
 
 /* ScreenshotStack (the "+N" pile when several are selected) */
-._3qaqEMdxuioe_cF3lO5Scs :is(._3FW0zOOxCBqJGPav1c8hWf, ._3mULD4eVmgqeJry1G4l8wV, ._2jHpoK6XDXAeYSeRGQl3FC) {
+.Ij3ftpY1DeU- :is(.jHp2alPgSbo-, .P4e34IyaDkc-, ._1qRNlQl0Vp0-) {
     border-color: #fff !important;
     box-shadow: 0 2px 8px rgba(var(--miku-deep-rgb), 0.18);
 }
@@ -370,23 +370,23 @@
 /* ListItemTooltipBase: the card shown while hovering a screenshot (game,
    type, date). Steam: slate #3d4450 with white text, which ".DialogContent *"
    turned dark */
-._1JVxK7k1dVGT-XnDTUFrIC {
+._5M0GMixIHkM- {
     background-color: rgba(var(--miku-mist-rgb), 0.97) !important;
     border: 1px solid rgba(255, 255, 255, 0.9);
     border-radius: 10px;
     box-shadow: 0 8px 24px rgba(var(--miku-deep-rgb), 0.22), 0 0 0 1px rgba(var(--miku-teal-rgb), 0.18) !important;
 }
 
-._1JVxK7k1dVGT-XnDTUFrIC ._3gofIRJCg1EDHUFbiOdy9X /* Title */ {
+._5M0GMixIHkM- .ddY-0M7JaJA- /* Title */ {
     color: var(--miku-text) !important;
 }
 
-.DialogContent ._1JVxK7k1dVGT-XnDTUFrIC ._2zd6wk4PWP9jThpnLBZS95 /* ListItemTooltipDetail */,
-.DialogContent ._1JVxK7k1dVGT-XnDTUFrIC ._2zd6wk4PWP9jThpnLBZS95 * {
+.DialogContent ._5M0GMixIHkM- .ovLSAQ1gpLo- /* ListItemTooltipDetail */,
+.DialogContent ._5M0GMixIHkM- .ovLSAQ1gpLo- * {
     color: var(--miku-text-2) !important;
 }
 
-.DialogContent ._1JVxK7k1dVGT-XnDTUFrIC ._2zd6wk4PWP9jThpnLBZS95._1qlDylpYiPJqoFca2QMEld /* Weak */ {
+.DialogContent ._5M0GMixIHkM- .ovLSAQ1gpLo-.-sbok3Famdk- /* Weak */ {
     color: var(--miku-text-3) !important;
 }
 
@@ -394,113 +394,113 @@
    Steam draws it white (currentColor) with a 1px shadow; ".DialogContent *"
    made it dark, lost on dark screenshots. White with a deep-teal edge reads
    on both dark and light shots. */
-.DialogContent ._1FnA1W6A9RGHLjle5tB8Hs,
-.DialogContent ._1FnA1W6A9RGHLjle5tB8Hs * {
+.DialogContent ._1EZbnXS-4hI-,
+.DialogContent ._1EZbnXS-4hI- * {
     color: #fff !important;
 }
 
-._1FnA1W6A9RGHLjle5tB8Hs ._3wB8-TJDTgB3JtGoSJJ02J {
+._1EZbnXS-4hI- ._25rfd4gmc-w- {
     filter: drop-shadow(0 0 1px rgba(var(--miku-deep-rgb), 0.9)) drop-shadow(0 1px 2px rgba(var(--miku-deep-rgb), 0.6)) !important;
 }
 
 /* Upload progress, loading skeletons, failed thumbnails */
-._10hh85J75faHJ8ChhjlzLl /* ProgressTrack */ {
+.AtUvlNbrHDA- /* ProgressTrack */ {
     background-color: rgba(var(--miku-ink-rgb), 0.15) !important;
 }
 
-._2Kwx2_3UQZVDF9eWFVuk06 /* Progress */ {
+.iKe7UnJzQRA- /* Progress */ {
     background-color: var(--miku-teal) !important;
 }
 
-._13LoHE22iGo7eWHNFp5f9L /* Skeleton */ {
+.Uq1Ucyx1Fkk- /* Skeleton */ {
     background-color: rgba(var(--miku-aqua-rgb), 0.35) !important;
 }
 
-._3xXvCbPSIbZttSKUFZbFe- /* ErrorScreenshot */ {
+.Uv-SgjVIaiQ- /* ErrorScreenshot */ {
     background-color: rgba(255, 255, 255, 0.7) !important;
 }
 
-._2X6Uf9dpYzWmrq3hGfefrI._15Fj5nK4Zo29jNeQ_4mYP4 /* Text.Warning: yellow */ {
+.gUmyoD6WNJo-.pJnTar0duKA- /* Text.Warning: yellow */ {
     color: #a86b00 !important;
 }
 
-.hwP1MOTgigg-9XwJyhFTO /* CloudStorageImpact */,
-._2LUzrSm9sUE6ZGMS1cIE-c /* FilterText */ {
+.bpAvZ9H1YFE- /* CloudStorageImpact */,
+.HvwJ-2OU0RU- /* FilterText */ {
     color: var(--miku-text-2) !important;
 }
 
-.atQY7rSyaNKh0d4H1V_U8 /* FilterDivider */ {
+.LfmT2TyYSqg- /* FilterDivider */ {
     border-color: rgba(var(--miku-ink-rgb), 0.2) !important;
 }
 
 /* FloatingItemControls: dark glass bar over a thumbnail */
-._2JO6FoYf-a7P9DWgxnw1Dt {
+.HMHYI8T3AOg- {
     background: linear-gradient(rgba(var(--miku-mist-rgb), 0.3) 0%, rgba(var(--miku-mist-rgb), 0.95) 90%) !important;
 }
 
-.VT4foks3c7PnmezrI6Jkm .DialogButton._1YCCffk57wIFq_yC8mr14P /* Tabs > Selected */ {
+.LuyzcqWubEY- .DialogButton.s-bNagsQspw- /* Tabs > Selected */ {
     border-color: var(--miku-teal) !important;
 }
 
-._3aw8rnUVmbcILzeqlj7uuP ._1XMsukW7tjbY8BC341fPNa:hover /* PhaseFilterTag > Close */ {
+._4XDVBH9fY9U- .wWnWCI4xA9A-:hover /* PhaseFilterTag > Close */ {
     background-color: rgba(var(--miku-aqua-rgb), 0.55) !important;
 }
 
 /* --- Session (timeline) view: PhaseListContainer is #0e141b --- */
-._2OsQkIMNf9Cnl4xfBXMApr {
+.Bu1Bm5LcsfQ- {
     background-color: transparent !important;
 }
 
-.uCBCZOATxD3vzPCGUgDEp /* PhaseGridItem */ {
+.sGzirgkJ0pI- /* PhaseGridItem */ {
     background-color: rgba(255, 255, 255, 0.7) !important;
     border-radius: 8px;
 }
 
-._39iQ4SVmUraaIzKiGXcZ_f /* BlankPhaseGridItem: striped */ {
+.Ok1wwah5W4A- /* BlankPhaseGridItem: striped */ {
     background: repeating-linear-gradient(135deg,
         rgba(var(--miku-aqua-rgb), 0.35), rgba(var(--miku-aqua-rgb), 0.35) 4px,
         rgba(255, 255, 255, 0.45) 4px, rgba(255, 255, 255, 0.45) 8px) !important;
     border-radius: 8px;
 }
 
-.LXSDTbESQvn-zKZCQ3wBF ._2ear7ibzGm0Ir71HLpaJra /* MediaListItem > OverflowItem */ {
+.b86VqZwtYVI- .up81orav5iY- /* MediaListItem > OverflowItem */ {
     background-color: rgba(var(--miku-aqua-rgb), 0.45) !important;
 }
 
 /* InputFilter (タグ): dark well with a black inner shadow */
-._36KTbApKz0VLY9Q6lGt4aH {
+.VaFyiTEL6FQ- {
     background-color: rgba(255, 255, 255, 0.85) !important;
     box-shadow: inset 0 0 0 1px rgba(var(--miku-teal-rgb), 0.4) !important;
     border-radius: 8px !important;
 }
 
 /* ...and Steam turns its text light grey (#b8bcbf) while hovered or pressed */
-._36KTbApKz0VLY9Q6lGt4aH:is(:hover, :active) {
+.VaFyiTEL6FQ-:is(:hover, :active) {
     color: var(--miku-text) !important;
 }
 
 /* (.DialogContent prefix: outranks the general ".DialogContent input" box below) */
-.DialogContent ._36KTbApKz0VLY9Q6lGt4aH input {
+.DialogContent .VaFyiTEL6FQ- input {
     background: transparent !important;
     border: none !important;
     box-shadow: none !important;
 }
 
-._36KTbApKz0VLY9Q6lGt4aH input::placeholder {
+.VaFyiTEL6FQ- input::placeholder {
     color: var(--miku-text-3) !important;
 }
 
-._1rhLTraGkRDOPJslCL3i9C /* FilterOptionButton */ {
+.opRn0m2sRJk- /* FilterOptionButton */ {
     background-color: rgba(255, 255, 255, 0.85) !important;
 }
 
-._1rhLTraGkRDOPJslCL3i9C:hover,
-._1rhLTraGkRDOPJslCL3i9C._2_K-vDkSsSw6FxrfZL-ScT /* .Selected */ {
+.opRn0m2sRJk-:hover,
+.opRn0m2sRJk-.rvftZ7cPl18- /* .Selected */ {
     background-color: rgba(var(--miku-aqua-rgb), 0.55) !important;
     border-color: var(--miku-teal) !important;
 }
 
-._2qm_fJcwhV6H_wMT8bvLQq ._3qs2GKynYkxCbVbV-u6wln /* ActiveTagContainer > ActiveLabel */ {
+.O1Hkj6FRxl8- .cO2pSj3E-xI- /* ActiveTagContainer > ActiveLabel */ {
     color: #2e7d1f !important;
 }
 
@@ -582,202 +582,195 @@
 }
 
 /* --- Settings rows: Field.Background (Steam paints them #23262e) --- */
-.eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI {
+.kwxrGJQL5-4-.-ELZx7BKnW4- {
     background: rgba(255, 255, 255, 0.80) !important;
     border: 1px solid rgba(255, 255, 255, 0.9);
     box-shadow: 0 1px 4px rgba(var(--miku-deep-rgb), 0.08);
 }
 
-.eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI:hover,
-.eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI:focus-within {
+.kwxrGJQL5-4-.-ELZx7BKnW4-:hover,
+.kwxrGJQL5-4-.-ELZx7BKnW4-:focus-within {
     background: rgba(255, 255, 255, 0.92) !important;
 }
 
 /* Field.Classic.Clickable rows: on hover Steam turns the text white (its
    #3d4450 hover background is switched off again in the desktop UI, so the
    white text lands on the light card) */
-.eKmEXJCm_lgme24Fp_HWt._2QgNsvFPYTZ5yRiTm7mUyu._2HuzvKQ2QMUJ-JJOeApaF1:hover /* Field.Classic.Clickable */ {
+.kwxrGJQL5-4-.-EO4FT59VAE-.DEO4wTNKBQY-:hover /* Field.Classic.Clickable */ {
     color: var(--miku-text) !important;
 }
 
 /* FieldLabel / FieldDescription */
-._3jMlJm4PQCA8SfNlUR99Fo,
-._3jMlJm4PQCA8SfNlUR99Fo * {
+.ApdBYSq-TZo-,
+.ApdBYSq-TZo- * {
     color: var(--miku-text) !important;
 }
 
-._1W1to_azoBRG95oNAFpf9Q,
-._1W1to_azoBRG95oNAFpf9Q * {
+._7IQ7dO6JJsQ-,
+._7IQ7dO6JJsQ- * {
     color: var(--miku-text-3) !important;
 }
 
 /* --- Toggle switch --- */
-._9Ql-oVe_j8E-vsDdyVdWo ._2bl0iQ9xigbq4Zd1NI6NZl /* ToggleRail */ {
+.afIqIzaVohw- .mF7P-GaWW84- /* ToggleRail */ {
     background: rgba(61, 82, 96, 0.28) !important;
 }
 
-._9Ql-oVe_j8E-vsDdyVdWo.yLrDAetGoWx0GYqA6ShfS ._2bl0iQ9xigbq4Zd1NI6NZl /* .On */,
-._9Ql-oVe_j8E-vsDdyVdWo ._2bl0iQ9xigbq4Zd1NI6NZl::before /* the blue "on" fill */ {
+.afIqIzaVohw-.kYWJ-fTvdPQ- .mF7P-GaWW84- /* .On */,
+.afIqIzaVohw- .mF7P-GaWW84-::before /* the blue "on" fill */ {
     background: var(--miku-teal) !important;
 }
 
-._9Ql-oVe_j8E-vsDdyVdWo ._1PQppcgkuXQAiFPar9AGi- /* ToggleSwitch (knob) */ {
+.afIqIzaVohw- .MGJwtg4H5Gw- /* ToggleSwitch (knob) */ {
     background: #ffffff !important;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.30);
 }
 
 /* --- Radio button group (e.g. 小 / 大 / 自動, push-to-talk modes) --- */
-._1ml4SNc3LIyBDHIf8ekVSw /* Group */ {
+.S-ML1xJ2g6g- /* Group */ {
     background: rgba(255, 255, 255, 0.70) !important;
     border: 1px solid var(--glass-line);
     box-shadow: none !important;
 }
 
-._1ml4SNc3LIyBDHIf8ekVSw .HijmccPB1BKyhOwhX1EVl /* Button */ {
+.S-ML1xJ2g6g- ._6zj1EJeADnw- /* Button */ {
     background: transparent !important;
 }
 
-._1ml4SNc3LIyBDHIf8ekVSw .HijmccPB1BKyhOwhX1EVl:hover {
+.S-ML1xJ2g6g- ._6zj1EJeADnw-:hover {
     background: var(--miku-teal-wash) !important;
 }
 
-._1ml4SNc3LIyBDHIf8ekVSw .HijmccPB1BKyhOwhX1EVl._3-_jME_xsuvgT3Dvq4bw_q /* .Active */ {
+.S-ML1xJ2g6g- ._6zj1EJeADnw-.mHUNUyJB78w- /* .Active */ {
     background: var(--miku-teal-fill) !important;
 }
 
-.DialogContent ._1ml4SNc3LIyBDHIf8ekVSw .HijmccPB1BKyhOwhX1EVl._3-_jME_xsuvgT3Dvq4bw_q,
-.DialogContent ._1ml4SNc3LIyBDHIf8ekVSw .HijmccPB1BKyhOwhX1EVl._3-_jME_xsuvgT3Dvq4bw_q * {
+.DialogContent .S-ML1xJ2g6g- ._6zj1EJeADnw-.mHUNUyJB78w-,
+.DialogContent .S-ML1xJ2g6g- ._6zj1EJeADnw-.mHUNUyJB78w- * {
     color: #ffffff !important;
     font-weight: 600;
 }
 
 /* FakeContainer (info box, e.g. game update timing on Downloads page) */
-._3Vl2zkYPoCpw1q_1n28D3z {
+.qGe1GQebZIg- {
     background: rgba(255, 255, 255, 0.80) !important;
     border: 1px solid rgba(255, 255, 255, 0.9);
 }
 
 /* --- Game Recording page --- */
-._7EGqd8bdiXJBd2fj5Hh8r /* RecordingModeOption */ {
+.lTCTwzSuWec- /* RecordingModeOption */ {
     background: rgba(255, 255, 255, 0.80) !important;
     border: 1px solid rgba(255, 255, 255, 0.9);
 }
 
-._7EGqd8bdiXJBd2fj5Hh8r.MYyvJ6lNQZtM4MHwS-Y3g /* .Active */ {
+.lTCTwzSuWec-.wUV6ipJKOzY- /* .Active */ {
     background: var(--miku-teal-wash-strong) !important;
     border-color: var(--miku-teal) !important;
 }
 
-._20ZzHxTmtWU8kWGA6YqWfa /* IntroContainer (first-run overlay) */ {
+.K-l5fUV0QZA- /* IntroContainer (first-run overlay) */ {
     background: rgba(220, 240, 245, 0.75) !important;
     backdrop-filter: blur(6px);
 }
 
-._1TV2TLk7RNa3PqD1_WKqfs /* SinglePageIntro */ {
+._24Zx17JSvEc- /* SinglePageIntro */ {
     background: rgba(255, 255, 255, 0.94) !important;
     border: 1px solid var(--glass-line);
     border-radius: 12px;
     box-shadow: 0 8px 32px rgba(var(--miku-deep-rgb), 0.22);
 }
 
-._35OPW6SSVNT98PMn5YpdWe /* IconCircle */ {
+.q9q7-hVsHGo- /* IconCircle */ {
     background: var(--miku-teal) !important;
 }
 
 /* --- Settings buttons --- */
 /* SettingsDialogButton (プロフィールを表示 / フレンドを追加 ...) */
-._3epr8QYWw_FqFgMx38YEEm.DialogButton {
+.XLOnFhzOwb0-.DialogButton {
     background: rgba(255, 255, 255, 0.85) !important;
     color: var(--miku-teal-ink) !important;
     border: 1.5px solid rgba(var(--miku-teal-rgb), 0.55) !important;
 }
 
-._3epr8QYWw_FqFgMx38YEEm.DialogButton:hover {
+.XLOnFhzOwb0-.DialogButton:hover {
     background: var(--miku-teal-fill) !important;
     color: #ffffff !important;
 }
 
 /* FatButton (big tiles on the account page) */
-.TEWmsM70ZLEOxLAjDMpcv.DialogButton {
+._0MmUrot5OVQ-.DialogButton {
     background: rgba(255, 255, 255, 0.82) !important;
     border: 1px solid rgba(255, 255, 255, 0.9) !important;
     box-shadow: 0 2px 10px rgba(var(--miku-deep-rgb), 0.10);
 }
 
-.TEWmsM70ZLEOxLAjDMpcv.DialogButton:hover {
+._0MmUrot5OVQ-.DialogButton:hover {
     background: rgba(255, 255, 255, 0.95) !important;
     border-color: var(--miku-teal) !important;
 }
 
-.TEWmsM70ZLEOxLAjDMpcv.DialogButton svg {
+._0MmUrot5OVQ-.DialogButton svg {
     color: var(--miku-teal-ink) !important;
 }
 
 /* --- Install dialog: FolderSelector > FolderOption (install location) ---
    Steam: dark grey rows, the selected (.Active) one Steam blue */
-.Oo5JPcEk_erKEYAzYp2nY {
+.-L1rZRFyJLA- {
     background: rgba(255, 255, 255, 0.85) !important;
     border: 1px solid var(--glass-line);
     border-radius: 8px;
 }
 
-.Oo5JPcEk_erKEYAzYp2nY:hover {
+.-L1rZRFyJLA-:hover {
     background: var(--miku-teal-wash) !important;
     color: var(--miku-text) !important; /* Steam: white */
 }
 
-.Oo5JPcEk_erKEYAzYp2nY.gkgG-dWgjpwS_aqlcMNTM /* .Active */ {
+.-L1rZRFyJLA-.VWhP9TyH8qM- /* .Active */ {
     background: var(--miku-teal-wash-strong) !important;
     border-color: var(--miku-teal) !important;
 }
 
-.Oo5JPcEk_erKEYAzYp2nY ._2vs_5hKYSMZTn7dKHTim5D /* FolderName */ {
+.-L1rZRFyJLA- ._3qcUEo6mp88- /* FolderName */ {
     color: var(--miku-text) !important;
 }
 
-.Oo5JPcEk_erKEYAzYp2nY.gkgG-dWgjpwS_aqlcMNTM ._2vs_5hKYSMZTn7dKHTim5D {
+.-L1rZRFyJLA-.VWhP9TyH8qM- ._3qcUEo6mp88- {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
 }
 
-.Oo5JPcEk_erKEYAzYp2nY ._3a3KjxO7NqnVAjxtVypiCk /* FreeSpace */ {
+.-L1rZRFyJLA- ._5K5FRa7U2Os- /* FreeSpace */ {
     color: var(--miku-text-3) !important;
 }
 
-.Oo5JPcEk_erKEYAzYp2nY ._1p727K-lt5u7dR3PbUTcNZ /* FolderFlag (drive icon) */ {
+.-L1rZRFyJLA- .OwRl6ijP1bM- /* FolderFlag (drive icon) */ {
     color: var(--miku-text-3) !important;
 }
 
-.Oo5JPcEk_erKEYAzYp2nY ._VEHWl9XgUCHDV7oGKSW4 /* FolderFlagStar (default drive) */ {
+.-L1rZRFyJLA- .Wy8klEdQCkE- /* FolderFlagStar (default drive) */ {
     color: var(--miku-teal-ink) !important;
 }
 
 /* .DialogContent * sets every element dark; let the icons follow their row instead */
-.Oo5JPcEk_erKEYAzYp2nY :is(._1p727K-lt5u7dR3PbUTcNZ, ._VEHWl9XgUCHDV7oGKSW4) :is(svg, svg path) {
+.-L1rZRFyJLA- :is(.OwRl6ijP1bM-, .Wy8klEdQCkE-) :is(svg, svg path) {
     color: inherit !important;
     fill: currentColor !important;
 }
 
-/* Product activation (製品コードを入力 / 有効化成功：…): Steam shows the
-   activated game's name in Steam blue; ".DialogContent *" turned it the
-   same dark grey as the rest. Teal highlight here, the result text a step
-   softer so the headline leads. */
-.DialogContent ._2yUw38WTqPyZaPo3WENI46 /* ProductName */ {
-    color: var(--miku-teal-ink) !important;
-    font-weight: 600;
-}
-
-.DialogContent ._1aSkOCX_EmlK4A7z7HBIj /* ResultBody */ {
+/* Product activation (製品コードを入力 / 有効化成功：…): the result text a
+   step softer than the headline. */
+.DialogContent .PpQ9IUT3Y8A- /* ResultBody */ {
     color: var(--miku-text-2) !important;
 }
 
 /* ActivateResultContainer / ProductActivationInfoContainer: #0e141b panels */
-:is(._3E6rB9pDlvyWWqXbkFN44E, ._1Amz7PFnleTDRVu5Fldf9T) {
+:is(.FtsCmJ5X8VU-, .NWwAW94ua-c-) {
     background-color: transparent !important;
     border-color: var(--glass-line) !important;
 }
 
-.DialogContent ._8Uz6LLW9xjRoUVI56xELt /* InfoIcon (i) */ {
+.DialogContent ._8jK-Ou4CIUY- /* InfoIcon (i) */ {
     color: var(--miku-teal-ink) !important;
 }
 
@@ -786,125 +779,125 @@
    list #23262e / #2c303a with #3d4450 headers, and ".DialogContent *" turns
    all their text dark, so nothing in them could be read. Light glass tables,
    aqua header rows, teal for the selected version. */
-.DialogContent :is(._3sXdOJ9DEh5zdS54_ptwgW /* DlcGrid */, ._3jWpi0kJp_piNEvdMufMmy /* BetasTable */, ._3SPlcoJKzx2TM4WVMW9Xpt /* WorkshopItemRowsScroll */) {
+.DialogContent :is(._3kKLl3QpdkA- /* DlcGrid */, .m6hn22gN-Zw- /* BetasTable */, .QrVCmqff7sI- /* WorkshopItemRowsScroll */) {
     background: rgba(255, 255, 255, 0.72) !important;
     border: 1px solid var(--glass-line) !important;
     border-radius: 10px;
     box-shadow: none !important;
 }
 
-.DialogContent :is(._3sXdOJ9DEh5zdS54_ptwgW, ._3jWpi0kJp_piNEvdMufMmy, ._3SPlcoJKzx2TM4WVMW9Xpt)::-webkit-scrollbar-thumb {
+.DialogContent :is(._3kKLl3QpdkA-, .m6hn22gN-Zw-, .QrVCmqff7sI-)::-webkit-scrollbar-thumb {
     background-color: rgba(var(--miku-teal-rgb), 0.45) !important;
 }
 
-.DialogContent :is(._3sXdOJ9DEh5zdS54_ptwgW, ._3jWpi0kJp_piNEvdMufMmy, ._3SPlcoJKzx2TM4WVMW9Xpt)::-webkit-scrollbar-thumb:hover {
+.DialogContent :is(._3kKLl3QpdkA-, .m6hn22gN-Zw-, .QrVCmqff7sI-)::-webkit-scrollbar-thumb:hover {
     background-color: rgba(var(--miku-teal-rgb), 0.7) !important;
 }
 
 /* Header rows: DlcHeader (sortable column titles), BetaHeaderRow, WorkshopHeader */
-.DialogContent :is(._1SKB0Xc7OpWlOlr-wSi8ho, .X3pN_ESh0aoxmm2nK65Hu, ._2TJyz1F52D-aTOe8RdwFIK) {
+.DialogContent :is(.-gPAsiRrZdw-, .X1ChXI1mIQg-, .SY8aLLAi3U0-) {
     background: rgba(var(--miku-aqua-rgb), 0.55) !important;
     font-weight: 600;
 }
 
-.DialogContent ._1SKB0Xc7OpWlOlr-wSi8ho:hover {
+.DialogContent .-gPAsiRrZdw-:hover {
     background: rgba(var(--miku-aqua-rgb), 0.85) !important;
     color: var(--miku-text) !important; /* Steam: #b8bcbf */
 }
 
-.DialogContent .X3pN_ESh0aoxmm2nK65Hu /* BetaHeaderRow (sits above BetasTable) */ {
+.DialogContent .X1ChXI1mIQg- /* BetaHeaderRow (sits above BetasTable) */ {
     border-radius: 10px;
     border: none !important;
 }
 
 /* DLC rows: name links teal on hover, date and size a step softer */
-.DialogContent ._3sXdOJ9DEh5zdS54_ptwgW .bP2Ipgau61tQ0ZGNU5LM:hover /* Name */,
-.DialogContent ._3sXdOJ9DEh5zdS54_ptwgW .bP2Ipgau61tQ0ZGNU5LM:hover * {
+.DialogContent ._3kKLl3QpdkA- .jdXU-D7mYck-:hover /* Name */,
+.DialogContent ._3kKLl3QpdkA- .jdXU-D7mYck-:hover * {
     color: var(--miku-teal-ink) !important;
 }
 
-.DialogContent ._3sXdOJ9DEh5zdS54_ptwgW :is(.dR1gzt2Xg4CjsE9T0Q4Lc /* Added */, ._2tvvLzzndDzD9b0ORuVNjk /* SizeDisk */) {
+.DialogContent ._3kKLl3QpdkA- :is(.s-eRtpXYBT4- /* Added */, .G3FnthxRrlw- /* SizeDisk */) {
     color: var(--miku-text-2) !important;
 }
 
 /* Version rows (BetaRow: OddRow / EvenRow / Selected) */
-.DialogContent ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG {
+.DialogContent .m6hn22gN-Zw- ._5riNLTXRS8c- {
     background: transparent !important;
     border-bottom: 1px solid rgba(var(--miku-ink-rgb), 0.08) !important;
 }
 
-.DialogContent ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG._231y-BrqpRH85PNLgfseSR /* EvenRow */ {
+.DialogContent .m6hn22gN-Zw- ._5riNLTXRS8c-.iDc5vJOihH4- /* EvenRow */ {
     background: rgba(var(--miku-aqua-rgb), 0.14) !important;
 }
 
-.DialogContent ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG:hover {
+.DialogContent .m6hn22gN-Zw- ._5riNLTXRS8c-:hover {
     background: rgba(var(--miku-aqua-rgb), 0.32) !important;
 }
 
-.DialogContent ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG.dB7T-kfL2b2b0jd9Zg9fa /* Selected */ {
+.DialogContent .m6hn22gN-Zw- ._5riNLTXRS8c-.CJynx1dCb34- /* Selected */ {
     background: rgba(var(--miku-aqua-rgb), 0.5) !important;
 }
 
-.DialogContent ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG.dB7T-kfL2b2b0jd9Zg9fa ._2d_FE9TOpHt1FsYhLEpjCp /* BetaRadioButton */ {
+.DialogContent .m6hn22gN-Zw- ._5riNLTXRS8c-.CJynx1dCb34- .nH9IZR2K0pI- /* BetaRadioButton */ {
     border-left-color: var(--miku-teal) !important;
 }
 
-.DialogContent ._2d_FE9TOpHt1FsYhLEpjCp input {
+.DialogContent .nH9IZR2K0pI- input {
     accent-color: var(--miku-teal-ink);
 }
 
-.DialogContent ._1LCoWsUrJmZHr7SVX0luaG.dB7T-kfL2b2b0jd9Zg9fa .a19KifKnB2YZP_hYoFsar /* NameText */ {
+.DialogContent ._5riNLTXRS8c-.CJynx1dCb34- .knHav0fSqh4- /* NameText */ {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
 }
 
-.DialogContent ._1LCoWsUrJmZHr7SVX0luaG :is(._3OwCSCZC5BPFq4X7PLVzKp /* DescText */, ._3FgV6oQH8JCN-J9BPCCs14 /* BetaLastUpdated */),
-.DialogContent .TlSg5YiFT0KKv6hj9YlKm /* DefaultOptionText */ {
+.DialogContent ._5riNLTXRS8c- :is(.wM0VaXxdUwA- /* DescText */, .UGR5jENdtJM- /* BetaLastUpdated */),
+.DialogContent .QufKH-JYLD4- /* DefaultOptionText */ {
     color: var(--miku-text-2) !important;
 }
 
 /* Workshop rows */
-.DialogContent ._3SPlcoJKzx2TM4WVMW9Xpt .pht3SaejGcAJEjNG8d6nd /* WorkshopItemRow */ {
+.DialogContent .QrVCmqff7sI- .r1D-exBStKs- /* WorkshopItemRow */ {
     background: transparent !important;
     border-bottom: 1px solid rgba(var(--miku-ink-rgb), 0.08);
 }
 
-.DialogContent ._3SPlcoJKzx2TM4WVMW9Xpt .pht3SaejGcAJEjNG8d6nd._2xFFnTn_oVln8SzeVQVvZ /* IsDragging */ {
+.DialogContent .QrVCmqff7sI- .r1D-exBStKs-.zsMhawhrovc- /* IsDragging */ {
     background: rgba(255, 255, 255, 0.95) !important;
     box-shadow: 0 6px 18px rgba(var(--miku-deep-rgb), 0.25) !important;
 }
 
-.DialogContent ._3SPlcoJKzx2TM4WVMW9Xpt ._1Apujm9YkB1MT7tiEHslUE /* PreviewArt */ {
+.DialogContent .QrVCmqff7sI- .n1KuukhsWqM- /* PreviewArt */ {
     background-color: rgba(var(--miku-ink-rgb), 0.10) !important;
 }
 
-.DialogContent ._3SPlcoJKzx2TM4WVMW9Xpt ._2AQozUFcCfBh1F-oJjSTzj /* WorkshopItemAuthorSnapshot */ {
+.DialogContent .QrVCmqff7sI- .KTJaOtfvFek- /* WorkshopItemAuthorSnapshot */ {
     background-color: rgba(var(--miku-aqua-rgb), 0.45) !important;
 }
 
-.DialogContent ._3SPlcoJKzx2TM4WVMW9Xpt ._2AQozUFcCfBh1F-oJjSTzj._109YF7t1pD9IURC8Yr7a6K /* UsedAuthorSnapshot */ {
+.DialogContent .QrVCmqff7sI- .KTJaOtfvFek-.b5tm4bNV9YY- /* UsedAuthorSnapshot */ {
     background-color: rgba(var(--miku-teal-rgb), 0.45) !important;
 }
 
 /* Privacy > the DLC privacy expand button (PrefDetailsToggle): a .Small
    DialogButton, which the Secondary button style above doesn't cover, so it
    stayed Steam's #3d4450 square */
-.DialogContent .Htkkt1r5GiHi-0US69HQ_.DialogButton {
+.DialogContent .hax1CD5of0c-.DialogButton {
     background: rgba(255, 255, 255, 0.78) !important;
     border: 1.5px solid rgba(var(--miku-teal-rgb), 0.55) !important;
     border-radius: 8px !important;
 }
 
-.DialogContent .Htkkt1r5GiHi-0US69HQ_.DialogButton:hover {
+.DialogContent .hax1CD5of0c-.DialogButton:hover {
     background: var(--miku-teal-wash-strong) !important;
 }
 
-.DialogContent .Htkkt1r5GiHi-0US69HQ_ svg :is(path, polygon, polyline, line) {
+.DialogContent .hax1CD5of0c- svg :is(path, polygon, polyline, line) {
     fill: var(--miku-teal-ink) !important;
 }
 
 /* Controller > Steam Input status grid: grey rgba(59,63,72,.2) box */
-.DialogContent ._3lj3-GDYOlcoIFB3fFo1ko /* SteamInputStatusGrid */ {
+.DialogContent .Hz0kfNgBexQ- /* SteamInputStatusGrid */ {
     background-color: rgba(255, 255, 255, 0.6) !important;
     border: 1px solid var(--glass-line);
     border-radius: 10px;
@@ -914,7 +907,7 @@
    made for the dark hero art, so on the light dialog they disappeared. A soft
    checkerboard (the usual "transparent" sign) sits behind the logo and a thin
    dark outline keeps light logos legible; dark logos look as before. */
-.DialogContent ._1FVCHX9qE_3k4o1H8yYRod.OrlARf9Hm_q0bVt_Wh18d /* Artwork.Logo */ {
+.DialogContent .PHnfX0bOorM-._-3fkoYQjyXM- /* Artwork.Logo */ {
     background-color: #e6ecef;
     background-image:
         linear-gradient(45deg, #cfd9de 25%, transparent 25%, transparent 75%, #cfd9de 75%),
@@ -927,7 +920,7 @@
     padding: 8px 10px;
 }
 
-.DialogContent ._1FVCHX9qE_3k4o1H8yYRod.OrlARf9Hm_q0bVt_Wh18d img._2PkdSkPEHTZqCS7c0Tx25X /* Image */ {
+.DialogContent .PHnfX0bOorM-._-3fkoYQjyXM- img._9NxnXXiLk0I- /* Image */ {
     filter: drop-shadow(0 0 1px rgba(var(--miku-deep-rgb), 0.75)) drop-shadow(0 1px 3px rgba(var(--miku-deep-rgb), 0.45));
 }
 
@@ -946,37 +939,37 @@
    Its tab / search / filter buttons are plain DialogButtons (neither Primary
    nor Secondary), so they kept Steam's slate; the server list is #23262e with
    a #3d4450 header row, and the selected row a blue gradient */
-._2rxrVvbku0AC8Qbequ4-z9 .DialogButton:not(.Primary) {
+.UWswVkYOJ1w- .DialogButton:not(.Primary) {
     background: rgba(255, 255, 255, 0.85) !important;
     color: var(--miku-text) !important;
     box-shadow: inset 0 0 0 1px var(--glass-line) !important;
     border-radius: 8px !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 .DialogButton:not(.Primary):hover {
+.UWswVkYOJ1w- .DialogButton:not(.Primary):hover {
     background: rgba(var(--miku-aqua-rgb), 0.55) !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 .DialogButton:not(.Primary) svg {
+.UWswVkYOJ1w- .DialogButton:not(.Primary) svg {
     color: var(--miku-teal-ink) !important;
 }
 
 /* SwitchTabButton.Selected / ToggleShowFilterDetailsButton.Selected (#67707b),
    SearchButton.SearchActive / NewSearchButton and ConnectButton (#1a9fff) */
-._2rxrVvbku0AC8Qbequ4-z9 :is(._1jEPp-_Fn1YtGfHenAZ7fT, ._30Bn7zCGRm9mu2m62-VXOF).L3t04yaV4NIy6qhVIquGp,
-._2rxrVvbku0AC8Qbequ4-z9 ._2KYMMVVayBKt9_rEg88mBZ:is(.B0KOfNkg7hq7nxHumDWOJ, ._3pbT219wBus5oyCafaW8dR),
-._2rxrVvbku0AC8Qbequ4-z9 ._21aBXrQ2uW4XxfgS8OM8Z-:not(.Disabled) {
+.UWswVkYOJ1w- :is(.iwaDetTK6-s-, .AUKTuaxeTrQ-)._2yT9ar5Sy9c-,
+.UWswVkYOJ1w- .HhjljnR34QI-:is(.xI-bEUffHfU-, .f84UtVcmnQI-),
+.UWswVkYOJ1w- .ns5-AIy-FWs-:not(.Disabled) {
     background: var(--miku-teal-fill) !important;
     color: #fff !important;
     box-shadow: none !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 :is(._1jEPp-_Fn1YtGfHenAZ7fT, ._30Bn7zCGRm9mu2m62-VXOF).L3t04yaV4NIy6qhVIquGp svg,
-._2rxrVvbku0AC8Qbequ4-z9 ._2KYMMVVayBKt9_rEg88mBZ:is(.B0KOfNkg7hq7nxHumDWOJ, ._3pbT219wBus5oyCafaW8dR) svg {
+.UWswVkYOJ1w- :is(.iwaDetTK6-s-, .AUKTuaxeTrQ-)._2yT9ar5Sy9c- svg,
+.UWswVkYOJ1w- .HhjljnR34QI-:is(.xI-bEUffHfU-, .f84UtVcmnQI-) svg {
     color: #fff !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._2_4_nZy-T2C3pHa81tGH76 /* ServerList */ {
+.UWswVkYOJ1w- .YNGT5LGjhuQ- /* ServerList */ {
     background: rgba(255, 255, 255, 0.72) !important;
     border: 1px solid var(--glass-line) !important;
     box-shadow: none !important;
@@ -985,40 +978,40 @@
     color: var(--miku-text) !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._2cIK-w-zexbpzoh8jWH-tn /* ServerListHeaderCtr */ {
+.UWswVkYOJ1w- .c51dWmppZ-I- /* ServerListHeaderCtr */ {
     background: rgba(var(--miku-aqua-rgb), 0.55) !important;
     font-weight: 600;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._3mCrTKGesl-jD-k-buQ13_ /* SelectColumnsButton */ {
+.UWswVkYOJ1w- .j2RRFJ7STSs- /* SelectColumnsButton */ {
     background: transparent !important;
     color: var(--miku-text-2) !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._3mCrTKGesl-jD-k-buQ13_:hover {
+.UWswVkYOJ1w- .j2RRFJ7STSs-:hover {
     background: rgba(var(--miku-aqua-rgb), 0.85) !important;
     color: var(--miku-teal-ink) !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._1XAm7DWwrTa6XnYYJ5kxAK /* ColumnResizer */ {
+.UWswVkYOJ1w- ._7oEc3G0rmPQ- /* ColumnResizer */ {
     background: transparent !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._1XAm7DWwrTa6XnYYJ5kxAK span {
+.UWswVkYOJ1w- ._7oEc3G0rmPQ- span {
     border-left-color: rgba(var(--miku-ink-rgb), 0.2) !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._3mOBJyckqa4Zt5FoB_dBhZ:hover /* ServerListHeaderSort */,
-._2rxrVvbku0AC8Qbequ4-z9 ._1PuPpIr-INhTmdxOBEIaoE.YqWIL4IWbXSsejmllz4iL /* CurrentSortCol */ {
+.UWswVkYOJ1w- .hQHyklmcCSc-:hover /* ServerListHeaderSort */,
+.UWswVkYOJ1w- .y4N85F9aTII-.TpMiSiUtQQM- /* CurrentSortCol */ {
     color: var(--miku-teal-ink) !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 .c8HfPY9sQZdSZtTna_qYB:hover /* ServerRow */ {
+.UWswVkYOJ1w- .JhS-p4HhQsI-:hover /* ServerRow */ {
     background: rgba(var(--miku-aqua-rgb), 0.4) !important;
 }
 
-._2rxrVvbku0AC8Qbequ4-z9 ._3vedM8he3cvXOGRug4HKZE /* SelectedRow */,
-._2rxrVvbku0AC8Qbequ4-z9 ._3vedM8he3cvXOGRug4HKZE:hover {
+.UWswVkYOJ1w- .v5IfLnw3i0M- /* SelectedRow */,
+.UWswVkYOJ1w- .v5IfLnw3i0M-:hover {
     background: rgba(var(--miku-aqua-rgb), 0.75) !important;
     color: var(--miku-text) !important;
 }
@@ -1029,85 +1022,85 @@
    はい / いいえ / 後で buttons are translucent Steam blue; in the dialog the
    two option panels and the text box are #434953 too. Used both on the game
    page (inside ReviewContainer, see steam.css) and in the dialog. */
-._2SAb6geDpe6toA1GaP0GjH /* RatingContainer */ {
+.kz0P-9LLVOU- /* RatingContainer */ {
     background: rgba(var(--miku-aqua-rgb), 0.3) !important;
     border-radius: 8px;
     color: var(--miku-text-2) !important;
 }
 
-._2SAb6geDpe6toA1GaP0GjH .qX4kNo6O0M-mYntdErKSJ /* Playtime */ {
+.kz0P-9LLVOU- .PdQnvZuz-so- /* Playtime */ {
     color: var(--miku-teal-ink) !important;
 }
 
-._2SAb6geDpe6toA1GaP0GjH .My1beniJXh9pXud8rxYLK /* RecommendGame */ {
+.kz0P-9LLVOU- .kbUgrLXElZY- /* RecommendGame */ {
     color: var(--miku-text) !important;
     font-weight: 600;
 }
 
-:is(._1kCN0pAntrcGCSmcc-vYdk /* ReviewThumbButton */, ._35_OgqfHHZfSzTYfv367K6 /* CompactThumbButton */) {
+:is(.EyKhYMC02pU- /* ReviewThumbButton */, .O64vJx8zoz0- /* CompactThumbButton */) {
     background: rgba(255, 255, 255, 0.85) !important;
     color: var(--miku-teal-ink) !important;
     box-shadow: inset 0 0 0 1px rgba(var(--miku-teal-rgb), 0.45);
     border-radius: 6px !important;
 }
 
-:is(._1kCN0pAntrcGCSmcc-vYdk, ._35_OgqfHHZfSzTYfv367K6):not(.Z3L6KGVxi4ZjGUzbYUjBC):hover,
-:is(._1kCN0pAntrcGCSmcc-vYdk, ._35_OgqfHHZfSzTYfv367K6).Z3L6KGVxi4ZjGUzbYUjBC /* Selected */ {
+:is(.EyKhYMC02pU-, .O64vJx8zoz0-):not(.XEyveC6uaY0-):hover,
+:is(.EyKhYMC02pU-, .O64vJx8zoz0-).XEyveC6uaY0- /* Selected */ {
     background: var(--miku-teal-fill) !important;
     color: #fff !important;
     text-shadow: var(--miku-text-shadow-on-accent);
     box-shadow: none;
 }
 
-._2Jkk-4RGWzhce22lSnA9Em /* ThumbIcon (#67c1f5) */,
-._14twsfFmb2daghAWWJgFRG /* DelayIcon */ {
+.zvviLWT1IXY- /* ThumbIcon (#67c1f5) */,
+.ZyhcgUkaBnU- /* DelayIcon */ {
     fill: var(--miku-teal-ink) !important;
 }
 
-:is(._1kCN0pAntrcGCSmcc-vYdk, ._35_OgqfHHZfSzTYfv367K6):hover ._2Jkk-4RGWzhce22lSnA9Em,
-._2Jkk-4RGWzhce22lSnA9Em.Z3L6KGVxi4ZjGUzbYUjBC {
+:is(.EyKhYMC02pU-, .O64vJx8zoz0-):hover .zvviLWT1IXY-,
+.zvviLWT1IXY-.XEyveC6uaY0- {
     fill: #fff !important;
 }
 
 /* Dialog: game name in Steam blue, white links */
-._10bN3WMeG0xP9KCqsxx7ea /* WriteReviewContainer */ ._27mfPohuGzwxwaotA5Pk9 /* Header */ {
+.gpFVbqKdYmU- /* WriteReviewContainer */ .M9YkSS6zvqk- /* Header */ {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
 }
 
-._10bN3WMeG0xP9KCqsxx7ea a {
+.gpFVbqKdYmU- a {
     color: var(--miku-teal-ink) !important;
 }
 
 /* サポートを受ける / レビューを書く panels and their blue buttons */
-.lNPFwADeWOcU-YOPlwMzV /* OptionsContainer */ {
+.lIQxXulPDAY- /* OptionsContainer */ {
     background: rgba(var(--miku-aqua-rgb), 0.3) !important;
     border-radius: 8px;
     color: var(--miku-text-2) !important;
 }
 
-.lNPFwADeWOcU-YOPlwMzV ._2aeAnRfwltWfd9Hb9M_1uE /* LeftContainer */ {
+.lIQxXulPDAY- .PrqLE6C-l2Y- /* LeftContainer */ {
     border-inline-end-color: var(--glass-line) !important;
 }
 
-.lNPFwADeWOcU-YOPlwMzV ._2gJ9F_Ox8xa-jD-JD0eNrB /* OptionButton */ {
+.lIQxXulPDAY- .OfNLOVIMD-E- /* OptionButton */ {
     background: var(--miku-teal-fill) !important;
     color: #fff !important;
     border-radius: 8px;
     text-shadow: var(--miku-text-shadow-on-accent);
 }
 
-.lNPFwADeWOcU-YOPlwMzV ._2gJ9F_Ox8xa-jD-JD0eNrB:hover {
+.lIQxXulPDAY- .OfNLOVIMD-E-:hover {
     background: var(--miku-teal-fill-hover) !important;
 }
 
-._392iEmqj65Eac9ealm4Pmi /* ReviewTextArea (#434953, light grey text) */ {
+.HNf2djEa-j8- /* ReviewTextArea (#434953, light grey text) */ {
     background: rgba(255, 255, 255, 0.85) !important;
     color: var(--miku-text) !important;
     border: 1px solid var(--glass-line) !important;
     border-radius: 6px;
 }
 
-._392iEmqj65Eac9ealm4Pmi:focus {
+.HNf2djEa-j8-:focus {
     border-color: rgba(var(--miku-teal-rgb), 0.6) !important;
 }
