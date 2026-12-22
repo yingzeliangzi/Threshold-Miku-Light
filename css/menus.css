@@ -64,6 +64,7 @@
     background: rgba(var(--miku-ink-rgb), 0.15) !important;
     height: 1px !important;
     min-height: 0 !important;
+    width: auto !important; /* Steam: 100%, which runs past the right margin */
     padding: 0 !important;
     margin: 4px 14px !important;
 }

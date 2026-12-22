@@ -1,17 +1,21 @@
-/* Threshold-Miku Light - Friends JS
-   Runs in the friends list, the chat windows, and the menus and dialogs
-   opened from them (every window whose body has friendsui-container).
+/* Threshold-Miku Light - Menus JS
+   Runs in every menu window (right-click menus on store / community pages,
+   the tray menu, the root menus) and, through the friends patch, in the
+   friends list, the chat windows and the menus opened from them.
 
-   Menus opened from the friends list fit their window.
+   Right-click menus fit their window.
 
-   A friend's right-click menu (and its 管理 / トレード中 submenus) is a
-   window of its own. Steam sizes that window to the menu once, as the menu
-   appears, which is usually before the skin's CSS has loaded. The skin's
-   roomier rows then no longer fit, and the bottom and right of the menu are
-   cut off. Steam measures the menu again (and resizes and re-places the
-   window, flipping it up near the bottom of the screen as usual) whenever
-   nodes inside it change, so when the menu's size stops matching its
-   window, add and remove an empty node in it. */
+   A right-click menu (and its submenus) is a window of its own. Steam sizes
+   that window to the menu once, as the menu appears, which is usually before
+   the skin's CSS has loaded. The skinned menu is a little larger, so its
+   right and bottom edges, with their rounded corners, are cut off. Steam
+   measures the menu again (and resizes and re-places the window, flipping it
+   up near the bottom of the screen as usual) whenever nodes inside it
+   change, so when the menu's size stops matching its window, add and remove
+   an empty node in it.
+
+   The root menus (Steam, View ...) are kept hidden and measured again each
+   time they open, so hidden windows are left alone. */
 
 (() => {
     if (window.__mikuMenuFit) return;
@@ -25,6 +29,7 @@
         if (!target) return;
 
         const nudge = (menu) => {
+            if (document.visibilityState !== 'visible') return;
             const r = menu.getBoundingClientRect();
             if (!r.width || !r.height) return;
             if (Math.abs(r.width - innerWidth) < 1.5 && Math.abs(r.height - innerHeight) < 1.5) return;

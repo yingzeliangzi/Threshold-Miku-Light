@@ -37,11 +37,12 @@
         {
             "MatchRegexString": ".friendsui-container",
             "TargetCss": "./css/friends.custom.css",
-            "TargetJs": "./js/friends.custom.js"
+            "TargetJs": "./js/menus.js"
         },
         {
             "MatchRegexString": "Menu$",
-            "TargetCss": "./css/menus.css"
+            "TargetCss": "./css/menus.css",
+            "TargetJs": "./js/menus.js"
         },
         {
             "MatchRegexString": "Supernav$",

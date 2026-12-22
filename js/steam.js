@@ -297,3 +297,64 @@ function mikuWindowDrag() {
     install();
     setInterval(install, 1000);
 })();
+
+/* Right-click menus get the skin's CSS before Steam measures them.
+
+   Every right-click menu is a new window, which Steam sizes to the menu once
+   the window's stylesheets and fonts are ready. The skin loader only adds its
+   CSS a moment after that: the menu flashes dark, then grows past its window
+   and loses its right and bottom corners. So the main window adds menus.css
+   as soon as Steam creates such a window, which makes Steam wait for it and
+   measure the skinned menu.
+
+   menus.js goes in as well, for menus that still change size afterwards (the
+   friends list's get more CSS from the loader). The loader adds both files
+   again later, which changes nothing; that is what covers menus opened while
+   there is no main window. */
+(() => {
+    if (window.__mikuMenuHost) return;
+
+    const install = () => {
+        const own = [...document.querySelectorAll('link[rel="stylesheet"]')]
+            .find((l) => /\/css\/steam\.css(\?|$)/.test(l.href));
+        let manager;
+        try {
+            manager = window.opener.g_PopupManager;
+        } catch (e) {
+            return false;
+        }
+        if (!own || !manager || !manager.AddPopupCreatedCallback) return false;
+        const css = new URL('menus.css', own.href).href;
+        const js = new URL('../js/menus.js', own.href).href;
+
+        const style = (popup) => {
+            try {
+                if (!/^contextmenu_/.test(popup.m_strName || '')) return;
+                const doc = popup.m_popup.document;
+                if (doc.getElementById('miku-menu-css')) return;
+                const link = doc.createElement('link');
+                link.id = 'miku-menu-css';
+                link.rel = 'stylesheet';
+                link.href = css;
+                const script = doc.createElement('script');
+                script.type = 'module';
+                script.src = js;
+                doc.head.append(link, script);
+            } catch (e) {
+                /* window already gone or API changed: the loader still adds the CSS */
+            }
+        };
+        const registration = manager.AddPopupCreatedCallback(style);
+        addEventListener('pagehide', () => {
+            if (registration && registration.Unregister) registration.Unregister();
+        });
+        return true;
+    };
+
+    window.__mikuMenuHost = true;
+    if (install()) return;
+    let tries = 0;
+    const retry = setInterval(() => {
+        if (install() || ++tries >= 60) clearInterval(retry);
+    }, 500);
+})();
