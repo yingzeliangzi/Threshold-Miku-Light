@@ -85,15 +85,76 @@
     --glass-medium: rgba(255, 255, 255, 0.40);
 }
 
-/* Global font - PingFang SC */
+/* Global font: PingFang SC where it is installed (macOS, or added by hand on
+   Windows), otherwise the bundled "Miku UI Sans": Inter for alphabets and
+   punctuation, Noto Sans for Chinese, Japanese, Korean, Thai and Arabic
+   (all SIL OFL, see fonts/OFL.txt). Together they cover every language Steam
+   ships. unicode-range splits the work, so a file loads only when its script
+   is on screen; the files are cut down to the characters in Steam's own
+   interface plus GB 2312, Shift JIS, common Big5 and KS X 1001. Rarer
+   characters come from the system fonts.
+   These are variable fonts: font-weight must match the weights they really
+   have (400-700), or bold text silently stays regular. The overrides give all
+   of them PingFang's line height, so rows are equally tall in any language. */
+/* Inter: Latin, Greek, Cyrillic, Vietnamese and punctuation */
 @font-face {
-    font-family: "PingFang SC";
-    src: url(fonts/PingFang\ SC.ttc) format('truetype');
-    font-weight: 100 900;
+    font-family: "Miku UI Sans";
+    src: url(fonts/Inter-Miku.woff2) format('woff2');
+    font-weight: 400 700;
+    ascent-override: 106%;
+    descent-override: 34%;
+    line-gap-override: 0%;
+    unicode-range: U+20-AC, U+AE-52F, U+1D00-200B, U+2010-2109, U+2113-2126, U+212A-2132,
+        U+213B-214D, U+2212, U+2C7C-2C7F, U+A69F;
+}
+
+/* Noto Sans Thai: Thai */
+@font-face {
+    font-family: "Miku UI Sans";
+    src: url(fonts/NotoSansThai-Miku.woff2) format('woff2');
+    font-weight: 400 700;
+    ascent-override: 106%;
+    descent-override: 34%;
+    line-gap-override: 0%;
+    unicode-range: U+E01-E5B;
+}
+
+/* Noto Sans Arabic: Arabic */
+@font-face {
+    font-family: "Miku UI Sans";
+    src: url(fonts/NotoSansArabic-Miku.woff2) format('woff2');
+    font-weight: 400 700;
+    ascent-override: 106%;
+    descent-override: 34%;
+    line-gap-override: 0%;
+    unicode-range: U+600-8FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/* Noto Sans KR: Korean */
+@font-face {
+    font-family: "Miku UI Sans";
+    src: url(fonts/NotoSansKR-Miku.woff2) format('woff2');
+    font-weight: 400 700;
+    ascent-override: 106%;
+    descent-override: 34%;
+    line-gap-override: 0%;
+    unicode-range: U+3131-318E, U+AC00-D79D;
+}
+
+/* Noto Sans SC: Chinese, Japanese and symbols */
+@font-face {
+    font-family: "Miku UI Sans";
+    src: url(fonts/NotoSansSC-Miku.woff2) format('woff2');
+    font-weight: 400 700;
+    ascent-override: 106%;
+    descent-override: 34%;
+    line-gap-override: 0%;
+    unicode-range: U+210A-210F, U+2127, U+2135, U+2160-2211, U+2213-2B07, U+2E80-312F,
+        U+31F0-33FF, U+4E00-9FA0, U+F900, U+FE30-FE6B, U+FF01-FFEE, U+1F170-1F251;
 }
 
 * {
-    font-family: "PingFang SC", "Segoe UI", "Microsoft YaHei", sans-serif !important;
+    font-family: "PingFang SC", "Miku UI Sans", "Segoe UI", "Microsoft YaHei", sans-serif !important;
     cursor: url('imgs/cursor.png') 0 0, auto !important;
 }
 

@@ -49,7 +49,7 @@
 - **フレンド & チャット**：Discord 風の丸いアバター + ステータスの点、白とティールの吹き出し、明るい絵文字ピッカー。
 - **設定・ダイアログ・メニュー**：明るい設定行、ティールのトグル、明るいドロップダウン。右クリック・通知・アカウントのメニューも明るい色です。
 - **ストア & コミュニティページ**：背景を透明にし、淡いティールのベール越しにイラストが見えます。
-- **細部**：PingFang SC フォント（みんな、PingFang ってきれいだと思わない？）、カスタムカーソル、細いティールのスクロールバー。
+- **細部**：PC に PingFang SC が入っていれば PingFang SC（みんな、PingFang ってきれいだと思わない？）、なければ同梱の Inter + Noto Sans で表示（Steam が対応するすべての言語をカバー）。カスタムカーソル、細いティールのスクロールバー。
 
 **カスタマイズ**：色はすべて `global.css` の `:root` にある変数です（[colorany.com の Miku カラーパレット](https://colorany.com/color-palettes/miku-color-palettes/) を参考にしています）。背景画像は `imgs/` にあります：`mainBG.jpg`（ライブラリとサインイン）、`downloadBG.jpg`、`friendsBG.jpg`、`chatBG.jpg`、`settingsBG.jpg`。同じ名前の画像に差し替えるだけです。
 
@@ -77,3 +77,4 @@ python steamclass.py snapshot          # 次のアップデートに備えて新
 - インスピレーション：[Threshold-Miku by Jack-Myth](https://github.com/Jack-Myth/Threshold-Miku)（Steam が Chromium ベースに変わる前にずっと使っていたスキン。約 3 年ぶりに、ここに再現しました）
 - ベース：[blueArchiveSteamSkin by EugeneXXXie](https://github.com/EugeneXXXie/blueArchiveSteamSkin)
 - フレンドリストのアバター：Discord 風の丸いアバターとステータスの点は [Steam Friends / Chat Skin by LaserFlash](https://github.com/LaserFlash/steam-chat-skin) を参考にしています（現在の Steam の UI と初音ミクの配色に合わせて作り直しており、コードはコピーしていません）
+- フォント：[Inter](https://github.com/rsms/inter) と [Noto Sans](https://github.com/notofonts)。スキンに必要な文字だけに絞ったもので、[SIL Open Font License](fonts/OFL.txt) に従います

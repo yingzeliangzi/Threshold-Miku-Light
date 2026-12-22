@@ -49,7 +49,7 @@
 - **好友 & 聊天**：Discord 风格的圆形头像 + 状态圆点，白色 / 青色聊天气泡，浅色表情选择器。
 - **设置、对话框 & 菜单**：浅色设置行、青色开关、浅色下拉列表，右键菜单、通知菜单、账户菜单也都是浅色。
 - **商店 & 社区页面**：背景透明，透过一层淡淡的青色薄纱看到插画。
-- **细节**：PingFang SC 字体（你们不觉得苹方很好看吗）、自定义鼠标指针、细长的青色滚动条。
+- **细节**：电脑上装了苹方（PingFang SC）时使用苹方（你们不觉得苹方很好看吗），否则使用自带的 Inter + Noto Sans，覆盖 Steam 提供的所有语言；自定义鼠标指针、细长的青色滚动条。
 
 **自定义**：所有颜色都是 `global.css` 里 `:root` 的变量（参考了 [colorany.com 的 Miku 配色](https://colorany.com/color-palettes/miku-color-palettes/)）。背景图在 `imgs/` 里：`mainBG.jpg`（游戏库和登录窗口）、`downloadBG.jpg`、`friendsBG.jpg`、`chatBG.jpg`、`settingsBG.jpg`，换成同名的图片即可。
 
@@ -77,3 +77,4 @@ python steamclass.py snapshot          # 记录新状态，供下次更新使用
 - 灵感来源：[Threshold-Miku by Jack-Myth](https://github.com/Jack-Myth/Threshold-Miku) (在Steam更改为Chromium内核之前一直在使用的皮肤，时隔接近3年，特此还原)
 - 框架来源：[blueArchiveSteamSkin by EugeneXXXie](https://github.com/EugeneXXXie/blueArchiveSteamSkin)
 - 好友列表头像：Discord 风格的圆形头像和状态圆点参考了 [Steam Friends / Chat Skin by LaserFlash](https://github.com/LaserFlash/steam-chat-skin)（按当前 Steam 界面和初音配色重新实现，未复制代码）
+- 字体：[Inter](https://github.com/rsms/inter) 和 [Noto Sans](https://github.com/notofonts)，只保留皮肤需要的字符，遵循 [SIL 开源字体许可证](fonts/OFL.txt)

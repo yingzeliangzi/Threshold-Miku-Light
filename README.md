@@ -49,7 +49,7 @@ The scripts (Inject JavaScript) do three small things: show the background on th
 - **Friends & chat**: Discord-style round avatars with status dots, white and teal message bubbles, a light emoji picker.
 - **Settings, dialogs & menus**: light setting rows, teal toggles, light dropdowns, and light right-click, notification and account menus.
 - **Store & community pages**: transparent, with the artwork showing through a soft teal veil.
-- **Details**: PingFang SC font (don't you all think it looks great?), a custom cursor, thin teal scrollbars.
+- **Details**: the PingFang SC font if it is installed on your PC (don't you all think it looks great?), otherwise the bundled Inter + Noto Sans, which cover every language Steam offers; a custom cursor, thin teal scrollbars.
 
 **Customising**: every colour is a variable in `:root` of `global.css` (based on the [Miku palettes on colorany.com](https://colorany.com/color-palettes/miku-color-palettes/)). The backgrounds are in `imgs/`: `mainBG.jpg` (library and sign-in), `downloadBG.jpg`, `friendsBG.jpg`, `chatBG.jpg` and `settingsBG.jpg`; replace them with your own images of the same name.
 
@@ -77,3 +77,4 @@ If `check` reports missing classes, open the related pages in Steam first (Steam
 - Inspired by: [Threshold-Miku by Jack-Myth](https://github.com/Jack-Myth/Threshold-Miku) (the skin I always used before Steam switched to its Chromium-based UI; nearly 3 years later, here it is, recreated)
 - Based on: [blueArchiveSteamSkin by EugeneXXXie](https://github.com/EugeneXXXie/blueArchiveSteamSkin)
 - Friends list avatars: the Discord-style round avatars and status dots are inspired by [Steam Friends / Chat Skin by LaserFlash](https://github.com/LaserFlash/steam-chat-skin) (re-implemented here for the current Steam UI and the Miku colours; no code copied)
+- Fonts: [Inter](https://github.com/rsms/inter) and [Noto Sans](https://github.com/notofonts), trimmed to the characters the skin needs, under the [SIL Open Font License](fonts/OFL.txt)
