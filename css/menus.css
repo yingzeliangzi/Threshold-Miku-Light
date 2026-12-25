@@ -160,9 +160,3 @@
 ._36OzmTZ5Kwo- {
     color: var(--miku-teal-ink) !important;
 }
-
-/* --- Add non-Steam game dialog list (AddNonSteamGameDialogContent > GameList) --- */
-.KxUGCcjKvz4- .uOtlrDj-4uM- {
-    background: rgba(255, 255, 255, 0.85);
-    color: var(--miku-text);
-}

@@ -155,7 +155,10 @@
 
 * {
     font-family: "PingFang SC", "Miku UI Sans", "Segoe UI", "Microsoft YaHei", sans-serif !important;
-    cursor: url('imgs/cursor.png') 0 0, auto !important;
+    /* imgs/cursor.png, embedded on purpose: loaded as a file, the picture could
+       arrive while a new window was being laid out, which crashed Steam's UI
+       (the overlay's Notes window, almost every time) */
+    cursor: url("data:image/png;base64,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") 0 0, auto !important;
 }
 
 /* Sakura-pink text selection */
@@ -192,6 +195,38 @@
 
 .SPBgilcrPoU-:focus-visible {
     outline-color: var(--miku-teal) !important;
+}
+
+/* Dropdown lists of the same kit (ListBox > ListBoxOption) */
+._3jpwJsAoUYI- {
+    background: #f8fcfd !important;
+    border: 1px solid rgba(var(--miku-ink-rgb), 0.22);
+    border-radius: 8px !important;
+    filter: drop-shadow(0 4px 12px rgba(var(--miku-deep-rgb), 0.2)) !important;
+}
+
+._1ogKYNGwSuc- {
+    background: transparent !important;
+    color: var(--miku-text) !important;
+}
+
+._1ogKYNGwSuc-[data-selected="true"] {
+    background: rgba(var(--miku-aqua-rgb), 0.45) !important;
+}
+
+._1ogKYNGwSuc-[data-focused="true"] {
+    background: var(--miku-teal-fill) !important;
+    color: #fff !important;
+}
+
+._1ogKYNGwSuc-[aria-disabled="true"] {
+    background: transparent !important;
+    color: var(--miku-text-3) !important;
+}
+
+/* Arrow of Steam's classic dropdowns: #189cff */
+.DialogDropDown_Arrow .SVGIcon_DownArrowContextMenu {
+    fill: var(--miku-teal-ink) !important;
 }
 
 /* Thin rounded scrollbars everywhere */

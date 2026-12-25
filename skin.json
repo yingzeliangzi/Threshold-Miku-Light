@@ -20,6 +20,12 @@
     "UseDefaultPatches": false,
     "Patches": [
         {
+            "MatchRegexString": ".kBIL-0iNhLM-"
+        },
+        {
+            "MatchRegexString": "^QuickAccess_uid"
+        },
+        {
             "MatchRegexString": "https://(?<=^https://)([A-Za-z0-9-]+\\.)*steampowered\\.com(?=/|$)",
             "TargetCss": "./css/webkit.css",
             "TargetJs": "./js/webkit.js"

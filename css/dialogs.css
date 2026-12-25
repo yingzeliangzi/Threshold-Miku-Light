@@ -1104,3 +1104,371 @@
 .HNf2djEa-j8-:focus {
     border-color: rgba(var(--miku-teal-rgb), 0.6) !important;
 }
+
+/* =====================================================================
+   Rarely seen dialogs and controls
+   Found with tools/cssprobe.mjs, which checks every dark rule in Steam's CSS
+   against the skin: launch options, EULA, content report, hardware survey,
+   system report, download exceptions, backup, activity feed editor, chat
+   uploads and mentions, cloud conflict ... Grouped by what the element is.
+   ===================================================================== */
+
+/* Panels and small dialogs of their own (Steam: #25282e, #2a2e38, #0e141b) */
+._3ZGAogR97jc- /* LaunchOptionDialog */,
+._9IDsFDeACa0- /* MultiSelectActionDialogContainer */,
+.sziWSva-HHs- /* DialogCarrot */,
+.rQI6dgbsOYs- /* ModalBox */,
+.igzPFeZk-3g- /* DialogContainer */,
+._0EjUziw6Qzs- /* ExplanationDialog */,
+.qZZ16FPt9vM- /* WhatsNewSettingsContainer */,
+.CTubiAgon4c- /* mentionDialog */,
+.JrVBIXOJ-Cs- /* ReorderableListDialog */,
+.lcuTEjXO8Io- /* UploadPreviewContainer */,
+.PIibQBztc3I- /* FileUploadProgressContainer */,
+.zBdMjSvgJP0- /* PopoutSubMenuItems */,
+.XmRaTX9nRio- /* PagedSettingsDialog */,
+.wX5zd8908TY- /* PagedSettingDialog_ContentColumn */ {
+    background: #f8fcfd !important;
+    color: var(--miku-text) !important;
+}
+
+/* Boxes that hold a list or a long text (#23262e, #0e141b) */
+.zyhbxDURg58- /* ListContainer */,
+.Cxjk3z4uCds- /* InvitesList */,
+._5fd3cqsSm9k- /* EULAContent */,
+.E-VnYMf44ys- /* HardwareSurveySections */,
+.rA50GpNmQL0- /* TextContainer */,
+.Ix43I9Uh-sM- /* TextContainer */,
+.VK6pd4FTLLY- /* AppsListCtn */,
+._72porbZKtgs- /* BackupAppsLocation */,
+.GWL9u6OgdCQ- /* SSAContainer */,
+.R3vWHNGFt0E- /* Body */,
+._7VxhS0Xvkcw- /* RecentlyCompletedItem */,
+.b13AXH0MqyI- /* LibraryHomeMajorUpdates */,
+.bJnp2JbJE5I- /* PagedSettingsDialog_PageListColumn */ {
+    background: rgba(255, 255, 255, 0.72) !important;
+    border-color: var(--glass-line) !important;
+    color: var(--miku-text) !important;
+}
+
+/* Text fields */
+.dxGTbbVwLp4- /* StatusInputTextArea */,
+.G2MvMU1rH-E- /* OptionalNameInput */,
+._31h-2bjAFrs- /* CaptionTextArea */,
+._7gofsR-SF5w- /* SummaryTextArea */,
+.IVnkQeCIcPM- /* TextInput */,
+.iRE9amObCO0- /* InputBox */,
+.AMoySm2hvcQ- /* SegmentedCharacterInput */,
+.SoYZJobaqlk- /* SegmentedCharacterInput */ {
+    background: rgba(255, 255, 255, 0.92) !important;
+    border: 1px solid var(--glass-line) !important;
+    color: var(--miku-text) !important;
+}
+
+/* Secondary buttons, list rows, key caps (#3d4450) */
+.OZPm0WvYsbY- /* CancelButton */,
+.R8AL9Xu8ja0- /* CancelButton */,
+.oQH8neVZguc- /* ShareButton */,
+._15Sacy-zxH8- /* ExceptionButton */,
+.qUcdP5G2N7c- /* FormattingButton */,
+._7WOoBmFX-uw- /* HidePageListButton */,
+.zt0l3PnZsMI- /* ReturnToPageListButton */,
+._3fENdv-iJbw- /* RefreshQuitButton */,
+.ScpMTgjxCv0- /* Button */,
+.orHQuifzZa4- /* FilterStoreTag */,
+.Nf7kk9E11os- /* KeyCap */,
+.SNlUpnRr14o- /* Dropdown */,
+._4dq-j-0CUvg- /* BlockListItem */,
+.G4ycl6iKjew- /* ListItem */,
+.p8-h5e1wZ-E- /* ToggleRow */,
+._2B1-NsNzm7s- /* FileUploadCancel */,
+.sJu3jJpf1YM- /* RadioButton */ {
+    background: rgba(255, 255, 255, 0.86) !important;
+    box-shadow: inset 0 0 0 1px var(--glass-line) !important;
+    color: var(--miku-text) !important;
+}
+
+._4dq-j-0CUvg-:hover /* BlockListItem */,
+.G4ycl6iKjew-:hover /* ListItem */,
+.OZPm0WvYsbY-:hover /* CancelButton */,
+.R8AL9Xu8ja0-:hover /* CancelButton */,
+.oQH8neVZguc-:hover /* ShareButton */,
+._15Sacy-zxH8-:hover /* ExceptionButton */,
+.qUcdP5G2N7c-:hover /* FormattingButton */,
+._7WOoBmFX-uw-:hover /* HidePageListButton */,
+.zt0l3PnZsMI-:hover /* ReturnToPageListButton */,
+._3fENdv-iJbw-:hover /* RefreshQuitButton */,
+.ScpMTgjxCv0-:hover /* Button */,
+.orHQuifzZa4-:hover /* FilterStoreTag */,
+.p8-h5e1wZ-E-:hover /* ToggleRow */,
+.USe2LI8Ak-o-:hover /* InfoIconContainer */,
+.IfTBwQZ8KjA-:hover /* CloseButtonContainer */,
+.GsXWYArwpeQ-:hover /* NavigationButton */,
+.a7HNq2bJ93I-:hover /* GameRow */,
+.lKEFAr8Gjoc-:hover /* AppBody */,
+.jK2Rb8gh58E-:hover /* SuspiciousSenderNotice */,
+._4Y5F2iyNmd4-.xFTxNDMXZvw- /* suggestOption */ {
+    background: var(--miku-teal-wash-strong) !important;
+    color: var(--miku-text) !important;
+}
+
+/* Table headers and captions */
+.OCC-95SZM1g- /* MenuHeader */,
+.js9L--AlcBg- /* Header */,
+.MB3autfv7N4- /* KeyName */,
+.J3td3YPloCo- /* KeyValue */,
+.r2w4HVFJ6y8- /* BottomSection */ {
+    background: rgba(var(--miku-aqua-rgb), 0.4) !important;
+    color: var(--miku-text) !important;
+}
+
+.LXlekmY488E- /* SettingsDivider */,
+.v5aXar-Jig0- /* Separator */ {
+    background: var(--glass-line) !important;
+}
+
+/* Warning boxes: brown, olive and navy glows with light text */
+:is(.cdmMJ054PXw-, .kG60tdJpyyc-) /* WarningBox */ {
+    color: var(--miku-text) !important;
+}
+
+:is(.cdmMJ054PXw-.I0rERl2cwoI-, .kG60tdJpyyc-.magKcT1lG-o-) /* Error */,
+.v4-xRf0pGs4- /* ChatNoticeBody */ {
+    background: #fdecea !important;
+    border-color: rgba(190, 50, 40, 0.35) !important;
+    color: var(--miku-text) !important;
+}
+
+:is(.cdmMJ054PXw-.p8Spwhzn-VM-, .kG60tdJpyyc-.tZt2e-7lY-E-) /* Warning */ {
+    background: #fff5dc !important;
+    border-color: rgba(168, 106, 0, 0.35) !important;
+}
+
+:is(.cdmMJ054PXw-.oZrYbNJyqeQ-, .kG60tdJpyyc-.KfIB-gC6M4M-) /* Info */ {
+    background: rgba(var(--miku-aqua-rgb), 0.35) !important;
+    border-color: rgba(var(--miku-teal-rgb), 0.4) !important;
+}
+
+/* Low disk space line under a download or an install */
+._0W86cg8TMuA- {
+    background: #fdecea !important;
+    color: #8e2a20 !important;
+}
+
+/* Chat: /pre and /code blocks, quotes */
+:is(.RFox7pgHGBM-, ._1D1P3koA0qE-, .JbjkmFd5tF8-) {
+    background: rgba(var(--miku-aqua-rgb), 0.28) !important;
+    color: var(--miku-text) !important;
+}
+
+/* Friend code in the add-a-friend page: white on black */
+.ArDTHLrK0c4- {
+    background: rgba(255, 255, 255, 0.9) !important;
+    box-shadow: inset 0 0 0 1px var(--glass-line);
+    color: var(--miku-teal-ink) !important;
+}
+
+/* Their titles and names (white in Steam) */
+.EuXRWFfTTiU- /* Header */,
+.sM2XyMpzlQg- /* LowDiskSpaceDescription */,
+.UYGeaWA4tHk- /* SettingsLink */,
+.l-4RdCl2Mzg- /* ExplanationSharedGroup */,
+.rV85V2Yv93c- /* Title */,
+.YZk6C5Gqt4o- /* AppUpdateOverrideManagement */,
+.en80BbYozgw- /* AppRow */,
+.fvQMzWsdSWQ- /* AppNameHeader */,
+.wbFXqUtk850- /* GameName */,
+.U0DA8ukfbGQ- /* Title */,
+.nA7kMeMKFL8- /* Description */,
+.O6w-hbeOx20- /* AppName */,
+.tcq6sOJzyso- /* Title */,
+.TNM7QqYGCus- /* Label */,
+._6lwXtlVHUFI- /* Timestamp */,
+._8QStwzNs6GA- /* ActivateProductHeading */,
+.W-Zhz4c4mcM- /* CodeInput */,
+.zkS6pXIkv1Q- /* InfoExampleHeader */,
+._0ck0b-LGBhI- /* DetailsButton */,
+.Z2ScAjupVyk- /* ExplanationTitle */,
+.HbMISTx-iFQ- /* BlockListReason */,
+.EMiySXP6K2M- /* Prompt */,
+.KQdWHvm1kCY- /* Input */ {
+    color: var(--miku-text) !important;
+}
+
+/* Their descriptions and labels (#dcdedf, #b8bcbf) */
+.XBT8CLLXZ3Y-.anezF0RNV1Y- /* GROptionLabel */,
+.tYwGh4DSyv0- /* OptionIconInfinite */,
+.z6sizSkCz-U- /* OptionIconNoRecord */,
+.X3vbS9P-6P8- /* InfinityIcon */,
+.N5t1eyVVJ7Y- /* NoSmokingIcon */,
+.u5oljNIcRyA- /* DiskSpace */,
+._53pVaRvdCZw- /* BackgroundInstructions */,
+.TR5h5rFlGRc- span /* GameIconAndName */,
+.Ho4rYzippgw- /* AddPerGameRow */,
+.ELL-aMGmpMg- /* ExplainerText */,
+.SH8kWSMw-ms- /* ExplainerSubtext */,
+._9b-C4-jdNuQ- /* VisibilityField */,
+.TlIkt3DOVVQ- /* Title */,
+.J-PRD2DM9-I- /* Description */,
+.DFP75wmLfuE- /* CurrentSetting */,
+.PhwM-M1Vnb0- /* AppName */,
+.x5RCvDpIEl8- /* ListHeader */,
+.lW4kCjxd4kA- /* SeeProperties */,
+.dRkUXmvGQVE- /* MenuSecondary */,
+.KUevNICQUUg- /* Bytes */,
+.Zr-jQ-3-jZs- /* DialogBodyText */,
+.tht4-l-WEH8- /* AppName */,
+.WoLprBvCjnE- /* ExePath */,
+.qSOxuv3w7RY- /* Caption */,
+.GBNR7sivF3U- /* NextUpdateLink */,
+.U0F5QDkV7IA- /* ExplanationBody */,
+.Ev8urXxne8I- /* BlockListDesc */,
+.SyxABknRilk- /* ReorderArrow */,
+.u-B9GyQozrk- /* ReorderableListItemLabel */,
+.Vs9AfVzO76g- /* HardwareSurveySection */,
+.QmaNeg5jX08- /* Label */,
+._2z011FprYp4- /* PagedSettingsDialog_PageListItem */,
+.svsCkz6ZZSw- /* mentionSearchMatch */,
+.O9BWEAwGdk4- /* EulaDialogContent */,
+.jCSQoDIvbNc- /* DialogBodyText */,
+.OPxY-FOJaBY- /* Description2 */,
+.Bsxl8IYhsBo- /* Text */,
+._16cCO2VPXRc- /* Text */ {
+    color: var(--miku-text-2) !important;
+}
+
+/* Links and codes */
+._4KUa017-I4A- /* BrightButton */,
+.l-4RdCl2Mzg- a /* ExplanationSharedGroup */,
+._8BPCcL74X9k- a /* ExplanationLinkCtn */,
+.L6sbJ6R2fWQ- /* PersonaName */,
+.C2IgEmJq2Bg-._5P6-i7UE8v0- /* EventType */,
+.C2IgEmJq2Bg-._0UIEYIMjjT0- /* EventType */,
+.C2IgEmJq2Bg-.gOOQ2i225bU- /* EventType */,
+.CBTZKCjg0JA- /* Code */ {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* Notes that ask for care (light yellow) */
+.pnI--tI45sc- /* SuspiciousSenderAction */,
+.jlZGN67o7sM- /* SkippedItemText */,
+.SH8kWSMw-ms-._9zgBqiLrUzo- /* ExplainerSubtext */ {
+    color: #8f5a00 !important;
+}
+
+/* Add non-Steam game: the list (GameList) and its frame */
+.KxUGCcjKvz4- .uOtlrDj-4uM- {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border-color: var(--glass-line) !important;
+    box-shadow: none !important;
+    color: var(--miku-text) !important;
+}
+
+.KxUGCcjKvz4- .js9L--AlcBg- {
+    border-color: var(--glass-line) !important;
+}
+
+/* Settings > Game Recording: the dot of the chosen mode (ActivePip) */
+.lTCTwzSuWec- .geY4Y2WGjNE-.o-AemyQqSJI- {
+    background-color: var(--miku-teal) !important;
+    border-color: #fff !important;
+}
+
+/* Older switch (Toggle > ToggleRail / ToggleSwitch) */
+.TGphxcMOj6Q- {
+    background: rgba(var(--miku-ink-rgb), 0.22) !important;
+}
+
+._9dCz1-niBHE-.uWmbIq7PHJs- {
+    background: #fff !important;
+}
+
+/* Main action of a dialog that Steam paints blue: play (LaunchOptionDialog)
+   and "update now" (LibraryHomeMajorUpdates) */
+._3ZGAogR97jc- .KVtgQIySK-g- .WheQEuSrcjw- /* PlayButton */,
+.o-UXPR8XUoM- /* UpdateButton */ {
+    background: var(--miku-teal-fill) !important;
+    color: #fff !important;
+}
+
+._3ZGAogR97jc- .KVtgQIySK-g- .WheQEuSrcjw-:hover,
+.o-UXPR8XUoM-:hover {
+    background: var(--miku-teal-fill-hover) !important;
+}
+
+/* The licence agreement could not be loaded (EULAError) */
+.YK7gl0xZJws- {
+    background: rgba(255, 255, 255, 0.85) !important;
+    color: var(--miku-text) !important;
+}
+
+/* Dark frames: reorder list (ReorderableListDialog), artwork (ModalBox) */
+.JrVBIXOJ-Cs- {
+    border-color: var(--glass-line) !important;
+}
+
+.rQI6dgbsOYs- {
+    box-shadow: inset 0 0 0 1px var(--glass-line) !important;
+}
+
+/* Steam's newer design system, used by the achievements page and the
+   overlay's achievements window: every colour comes from numbered variables
+   (greyneutral / dull 1 = darkest ... 12 = lightest, text-body-*, accent-*).
+   Turning that scale around here turns everything built with it light,
+   including parts that only show for some games or friends. */
+._0QXPdJFkA68- /* AchievementsPage */,
+.a924d-UhvAk-.Achievements:not(.rfZwTCnSRyg-) {
+    --color-greyneutral-1: #d3e2e7;
+    --color-greyneutral-2: #ffffff;
+    --color-greyneutral-3: #fafdfd;
+    --color-greyneutral-4: #f4fafb;
+    --color-greyneutral-5: #ecf5f7;
+    --color-greyneutral-6: #e4f0f3;
+    --color-greyneutral-7: #d6e5ea;
+    --color-greyneutral-8: #b9ccd3;
+    --color-greyneutral-9: #96abb5;
+    --color-greyneutral-10: #728893;
+    --color-greyneutral-11: var(--miku-text-3);
+    --color-greyneutral-12: var(--miku-text-2);
+    --color-dull-1: var(--color-greyneutral-1);
+    --color-dull-2: var(--color-greyneutral-2);
+    --color-dull-3: var(--color-greyneutral-3);
+    --color-dull-4: var(--color-greyneutral-4);
+    --color-dull-5: var(--color-greyneutral-5);
+    --color-dull-6: var(--color-greyneutral-6);
+    --color-dull-7: var(--color-greyneutral-7);
+    --color-dull-8: var(--color-greyneutral-8);
+    --color-dull-9: var(--color-greyneutral-9);
+    --color-dull-10: var(--color-greyneutral-10);
+    --color-dull-11: var(--color-greyneutral-11);
+    --color-dull-12: var(--color-greyneutral-12);
+    --color-text-body-title: var(--miku-text);
+    --color-text-body-subtitle: var(--miku-text-2);
+    --color-text-body-body: var(--miku-text-2);
+    --color-text-body-description: var(--miku-text-3);
+    --color-text-body-note: var(--miku-text-3);
+    --color-text-light-title: var(--miku-text);
+    --color-text-light-subtitle: var(--miku-text-2);
+    --color-text-light-body: var(--miku-text-2);
+    --color-text-light-description: var(--miku-text-3);
+    --color-text-light-note: var(--miku-text-3);
+    --color-accent-8: var(--miku-teal);
+    --color-blue-8: var(--miku-teal);
+    --text-muted-color: var(--miku-text-3);
+}
+
+/* Sliders */
+.DialogSlider_Slider.DialogSlider_Slider {
+    background: rgba(var(--miku-teal-rgb), 0.22);
+    border-color: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 0 0 1px var(--glass-line);
+}
+
+.DialogSlider_Slider .DialogSlider_Value {
+    background: var(--miku-teal-fill);
+}
+
+.DialogSlider_Slider .DialogSlider_Grabber {
+    background: #fff;
+    box-shadow: 0 0 0 2px var(--miku-teal-deep), 0 1px 4px rgba(var(--miku-deep-rgb), 0.4);
+}

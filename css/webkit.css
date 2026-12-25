@@ -11,8 +11,11 @@
    ===================================================================== */
 
 :root {
-    /* Strength of the veil over the artwork: 0 = none, 1 = solid */
+    /* Strength of the veil over the artwork: 0 = none, 1 = solid. It is
+       stronger behind the column the page's text sits in: Steam's small grey
+       text is made for navy and gets lost on a lighter veil. */
     --miku-web-veil: 0.6;
+    --miku-web-veil-text: 0.86;
 }
 
 html,
@@ -28,7 +31,11 @@ html::before {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background: rgba(var(--miku-deep-rgb), var(--miku-web-veil));
+    background: linear-gradient(90deg,
+        rgba(var(--miku-deep-rgb), var(--miku-web-veil)) max(0px, 50% - 760px),
+        rgba(var(--miku-deep-rgb), var(--miku-web-veil-text)) max(0px, 50% - 620px),
+        rgba(var(--miku-deep-rgb), var(--miku-web-veil-text)) min(100%, 50% + 620px),
+        rgba(var(--miku-deep-rgb), var(--miku-web-veil)) min(100%, 50% + 760px));
 }
 
 /* Page wrappers that repaint Steam's navy (store and community) */
@@ -62,4 +69,83 @@ body.v6 .page_content_ctn.dark,
    gradient that turned pale (and its grey text faint) over the artwork */
 .game_area_play_stats {
     background: linear-gradient(135deg, rgba(var(--miku-deep-rgb), 0.6) 0%, rgba(var(--miku-deep-rgb), 0.4) 100%) !important;
+}
+
+/* Store: the "buy" boxes are a pale film that lightens the veil under their
+   grey and light-blue text; same glass as the review block above */
+.game_area_purchase_game,
+.game_area_purchase_game.bundle {
+    background: linear-gradient(135deg, rgba(var(--miku-deep-rgb), 0.6) 0%, rgba(var(--miku-deep-rgb), 0.4) 100%) !important;
+}
+
+.game_area_already_owned .already_in_library {
+    color: #d9f27c !important;
+}
+
+/* Small grey and grey-blue text that Steam made for navy */
+.breadcrumbs,
+.breadcrumbs a,
+.breadcrumbs .blockbg,
+.breadcrumbs .blockbg a,
+.glance_tags_label,
+.vr_required,
+.searchbar .sortbox .label,
+.search_result_row .search_released,
+.details_specs_ctn i,
+.language_list i,
+.tab_item .tab_item_details,
+.curator_list_title,
+.h1subtext,
+.community_home_subtitle,
+.community_home_sort_options,
+.community_home_sort_buttons,
+.apphub_GetMoreContentWait,
+.apphub_SectionFilterLabel,
+.apphub_CardContentMoreLink,
+.apphub_CardContentMoreLink a,
+.apphub_more_friends_who_play,
+.forum_pagesize_options,
+.forum_paging_summary,
+.commentthread_pagelinks,
+.commentthread_pagination_link,
+.forum_paging_pagelink.active,
+.rightcol_minor_text,
+.rightbox_content_header,
+.rightbox_list_header .forum_list_name,
+.rightbox_list_header .forum_list_postcount,
+.discussions_forumlist_header,
+.recent_game_discussion_count,
+.nickname_block,
+.nickname_name,
+.player_nickname_hint,
+.blotter_gamepurchase_details,
+.blotter_voters_names,
+.dynamiclink_author,
+.dynamiclink_authorname,
+.profile_paging,
+.profile_paging .page_current,
+.profile_badges_sortoptions,
+.profile_small_header_arrow,
+.badge_empty_name,
+.state_block,
+.friends_nav h4,
+.friends_nav .count,
+#mainContents > .subtitle,
+#mainContents > .subtitle a,
+#mainContents .mainSectionHeader,
+.workshop_apps_paging_pagelink.active,
+.l3tXfL5lEk0- /* cart: breadcrumb */,
+._8IaR06zcRE4- /* cart: add */,
+.BFDdk5e7x8k- /* cart: remove */ {
+    color: #b3c7d0 !important;
+}
+
+/* Darker blues used as text */
+.new_items_num,
+.new_items_num .new_items_text,
+.profile_badges_header_title,
+.help_intro_text,
+.help_section_text,
+.discussions_view_more_link a {
+    color: #8fd0f0 !important;
 }

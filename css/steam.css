@@ -364,6 +364,55 @@ body.Dkzap317Nac- /* v6 */ {
     --library-filter-checkbox-icon-color: var(--miku-teal-ink) !important;
 }
 
+/* A game downloading in the list: "– 36% (5.7 MB/秒)", light blue in Steam */
+.-RwMs73Mz64- .UKRxXJKPRQ4- .MIRPCLiqTN4- /* DownloadProgress */ {
+    color: var(--miku-blue-ink) !important; /* like the name next to it */
+}
+
+.-RwMs73Mz64- .UKRxXJKPRQ4- .SJL91Yc0gOo- /* DownloadDash */ {
+    color: var(--miku-text-3) !important;
+}
+
+/* Same in the bottom bar ("アップデート中 36%") */
+.kQa4r1iuV-g- .QrVkgXNtTlA- {
+    color: var(--miku-text-3) !important;
+}
+
+/* LibraryWindowDivider: the near-black line between the list and the page;
+   it can be dragged to resize the list */
+.O6-bj2KvXcU- {
+    background-color: rgba(var(--miku-teal-rgb), 0.35) !important;
+}
+
+.O6-bj2KvXcU-._5MjQ6JiK-t4-:hover,
+.sDmc15GVHK8- .O6-bj2KvXcU- {
+    background-color: var(--miku-teal) !important;
+}
+
+/* NewCollectionTarget: where a dragged game is dropped to make a collection */
+.OnJ8dHEJeWk- ._9rCY2CyCwyo- {
+    background-color: rgba(240, 250, 250, 0.96) !important;
+    border: 2px dashed var(--miku-teal) !important;
+    box-shadow: 0 6px 24px rgba(var(--miku-deep-rgb), 0.25) !important;
+    color: var(--miku-text) !important;
+}
+
+/* Sort and filter dropdowns on shelves and collections: slate on hover,
+   black on white with keyboard focus */
+._0SOMaIEiKzM-:is(:hover, :active, :focus) {
+    background: var(--miku-teal-wash-strong) !important;
+    color: var(--miku-text) !important;
+}
+
+/* UninstalledBar: download progress over a cover */
+._71oBCSOkIlM- {
+    background: rgba(255, 255, 255, 0.8) !important;
+}
+
+._71oBCSOkIlM- .WAOltWYmr6g- {
+    background-color: var(--miku-teal) !important;
+}
+
 /* "ライブラリを同期中…" status under the filters while the library syncs:
    Steam's #8b929a is too faint on the glass */
 ._-2x4XVenlVs- .EIkvoLfM4Pc- {
@@ -801,6 +850,10 @@ body.Dkzap317Nac- /* v6 */ {
 
 .-hiWGIFEsJs-.ylRSLFomuFU- .HAmKIz4fv-I- /* StreamingSelector */ {
     background: #127180 !important;
+}
+
+.-hiWGIFEsJs-:not(.ylRSLFomuFU-) .HAmKIz4fv-I- /* the same arrow on Install, #235ecf */ {
+    background: #11617a !important;
 }
 
 /* PlayButton without .Green = install / update state (Steam blue). A bluer
@@ -1246,6 +1299,110 @@ body.Dkzap317Nac- /* v6 */ {
     color: var(--miku-text) !important;
 }
 
+/* Upcoming events: type, date and "リマインダーを設定" sit in a grey box
+   (EventTypeAndTimeRow.WithReminder, #1e2126 at 50%) */
+.vO1QeI3w9Dk- .W178nE7W-R0-.EL3MaVqCn0g- {
+    background: rgba(255, 255, 255, 0.72) !important;
+    border: 1px solid var(--glass-line);
+    border-radius: 10px;
+    padding: 6px 6px 6px 12px;
+}
+
+.vO1QeI3w9Dk- .W178nE7W-R0- .fY9hFy-ZiKw- /* TimeandPostedBy */ {
+    color: var(--miku-text-3) !important;
+}
+
+/* Reminder button (ReminderCheckBox): blue gradient in Steam. TextMode is the
+   button with words, IconMode a bell that turns into the button on hover.
+   While its menu is open the button is drawn again inside ReminderDialog. */
+.LQdMT5i8LTs-.Rudc0MPiyKA-,
+.LQdMT5i8LTs-.Es2eMo59RY8-:hover,
+._8D33ZtA7ymg- .LQdMT5i8LTs- {
+    background: var(--miku-teal-fill) !important;
+    border-radius: 7px !important;
+    overflow: hidden;
+}
+
+.LQdMT5i8LTs-:is(.Rudc0MPiyKA-, .Es2eMo59RY8-):hover,
+._8D33ZtA7ymg- .LQdMT5i8LTs-:hover {
+    box-shadow: 0 2px 10px rgba(var(--miku-deep-rgb), 0.25) !important;
+}
+
+.LQdMT5i8LTs-.Es2eMo59RY8- svg {
+    fill: var(--miku-teal-ink) !important;
+}
+
+/* its parts: ReminderDefault (label), ReminderOptions / ReminderOpennedOptions
+   (arrow), ReminderCheck (tick once a reminder is set) */
+.LQdMT5i8LTs- .QcOIba5EbY0- {
+    border-inline-end-color: rgba(255, 255, 255, 0.4) !important;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(var(--miku-deep-rgb), 0.35);
+}
+
+.LQdMT5i8LTs- :is(.KtGRAufC8Rg-, .cVnNrHICBDo-) {
+    border-inline-start-color: transparent !important;
+}
+
+.LQdMT5i8LTs-:hover :is(.QcOIba5EbY0-, .KtGRAufC8Rg-, .ReSb0YgtGMU-, .cVnNrHICBDo-) {
+    background-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+/* Reminder menu (ReminderDialog > ReminderBackground): #2f2f33 panel with
+   #444850 rows; the wrapper is a context menu and must not paint its own box */
+._8D33ZtA7ymg-.JFSzUCtMXFw- {
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+.Kd1BYtvJHJU- {
+    background: #f8fcfd !important;
+    border: 1px solid rgba(var(--miku-ink-rgb), 0.22);
+    border-radius: 10px !important;
+    box-shadow: 0 6px 24px rgba(var(--miku-deep-rgb), 0.18) !important;
+}
+
+.NOqR9p4DLhY- /* ReminderOptionsHeader */ {
+    color: var(--miku-text-3) !important;
+}
+
+.N7OtL5zwQl8- /* ReminderOption: a tick box row, or a calendar link */ {
+    background: rgba(var(--miku-aqua-rgb), 0.32) !important;
+    border-radius: 6px;
+    color: var(--miku-text) !important;
+}
+
+a.N7OtL5zwQl8-,
+.N7OtL5zwQl8- a {
+    color: var(--miku-teal-ink) !important;
+}
+
+.N7OtL5zwQl8-:not(.jtgpkfFhOJ8-):hover {
+    background: var(--miku-teal-wash-strong) !important;
+}
+
+.N7OtL5zwQl8-.jtgpkfFhOJ8- /* Unverified: no phone or e-mail to notify */ {
+    color: var(--miku-text-3) !important;
+}
+
+.N7OtL5zwQl8- .DialogToggle_Label {
+    color: inherit !important;
+}
+
+.Kd1BYtvJHJU- ._2k21hP0BCtQ- /* ReminderSettings */ {
+    border-top-color: var(--glass-line) !important;
+}
+
+.Kd1BYtvJHJU- ._4Keow8M9104- /* ReminderNotes: #e1c48a */ {
+    color: #8f5a00 !important;
+}
+
+.QivD6fzvu-Q- /* FullStartTime: #a4d5ff on black at 30% */ {
+    background-color: rgba(var(--miku-aqua-rgb), 0.35) !important;
+    color: var(--miku-teal-ink) !important;
+}
+
 /* EventDetailsBody (the article text, any BBCode inside) */
 .vO1QeI3w9Dk- .aFhUTUuEGZ4- {
     color: var(--miku-text) !important;
@@ -1304,6 +1461,158 @@ body.Dkzap317Nac- /* v6 */ {
     border-radius: 12px 12px 0 0;
 }
 
+/* Dialogs shown inside the main window: Steam draws a square black shadow and
+   a line along the top around them, which stick out at the rounded corners */
+.FullModalOverlay .ModalPosition_Content {
+    border-radius: 12px;
+    box-shadow: none !important;
+}
+
+.FullModalOverlay .ModalPosition_TopBar {
+    display: none !important;
+}
+
+/* Downloads: "パッチノート" link */
+.ZisHgE4PLYc-,
+.ZisHgE4PLYc- .HbWiruX3Cmw- {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* Downloads: tint over the art of a game that is downloading (#0056d6) */
+.KhQlqRhygx0- {
+    background: linear-gradient(90deg, transparent 15%, rgba(var(--miku-teal-rgb), 0.6) 90%) !important;
+}
+
+/* "Try the demo" card on a game page: white title on the light card */
+.DbB4rbriJos- .J8ztTKwq3CE- .zoEfwsUDm0I- {
+    color: var(--miku-text) !important;
+}
+
+/* --- Achievements page (library/app/.../achievements) ---
+   Its colours come from numbered variables, turned around in dialogs.css
+   (shared with the overlay's achievements window). */
+._0QXPdJFkA68- /* AchievementsPage */ {
+    background-color: #f4fafb !important;
+    color: var(--miku-text-2) !important;
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 32px rgba(var(--miku-deep-rgb), 0.18) !important;
+}
+
+/* Background > Blur: the game's art behind the top, darkened by Steam */
+._0QXPdJFkA68- .NYhhgdwnhZQ- {
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.55), #f4fafb) !important;
+    backdrop-filter: blur(20px) saturate(1.1) !important;
+}
+
+/* "1個中1個の実績を獲得済み" card: purple / blue glow on navy */
+._0QXPdJFkA68- .q4Z2slQyh-4- {
+    background: rgba(255, 255, 255, 0.62) !important;
+    border: 1px solid var(--glass-line);
+    border-radius: 10px;
+}
+
+/* Friends bar ("... 人のフレンドがこのゲームをプレイしています") */
+.K09F10Jw1wQ- {
+    background: rgba(var(--miku-aqua-rgb), 0.28) !important;
+    border-radius: 10px;
+}
+
+/* its medal, and the sparks around it when every achievement is unlocked */
+._0QXPdJFkA68- .yoUvp5GQFfU-,
+._0QXPdJFkA68- .DCmcOlBUfIY- svg [fill="#1A9FFF" i] {
+    fill: var(--miku-teal-ink) !important;
+}
+
+._0QXPdJFkA68- .DCmcOlBUfIY- svg stop {
+    stop-color: var(--miku-teal-ink) !important;
+}
+
+/* --- Soundtrack page (SoundtrackPanel) ---
+   Near-black page with the album art blurred over it and white text */
+.craqEUaUcW4- {
+    background: rgba(255, 255, 255, 0.72) !important;
+}
+
+.craqEUaUcW4- .C0kCfL1rSr0- /* BackgroundBlurArt */ {
+    opacity: 0.22 !important;
+}
+
+.craqEUaUcW4- .s4KB0-MlU8s- /* AlbumName */ {
+    color: var(--miku-text) !important;
+}
+
+.craqEUaUcW4- :is(.oKS-bhorpCM- /* ArtistName */, .FLds6efL3I4-, .y9H1yXmewuY-, .bOhLFlLaDUI- /* AlbumStats */) {
+    color: var(--miku-text-2) !important;
+}
+
+.craqEUaUcW4- .U6y70iUTLHc- /* ParentAppName */ {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* RightColumn: the track list */
+.craqEUaUcW4- .jik-ma2IKOk- {
+    background: rgba(255, 255, 255, 0.55) !important;
+    backdrop-filter: blur(14px) !important;
+    border: 1px solid var(--glass-line) !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+}
+
+.craqEUaUcW4- .M8PWYth4yBk- /* Disc */ {
+    background: rgba(var(--miku-aqua-rgb), 0.45) !important;
+    color: var(--miku-text) !important;
+}
+
+.craqEUaUcW4- .VdfBbQFoRWg- /* TrackListing */ {
+    color: var(--miku-text) !important;
+}
+
+.craqEUaUcW4- .VdfBbQFoRWg- :is(._69cpKTQC-go- /* TrackNumber */, ._958FP11CPm0- /* TrackLength */) {
+    color: var(--miku-text-3) !important;
+}
+
+.craqEUaUcW4- .VdfBbQFoRWg-:hover {
+    background-color: rgba(var(--miku-aqua-rgb), 0.45) !important;
+}
+
+.craqEUaUcW4- .VdfBbQFoRWg-.-of8UgIAp3Y- /* Playing */ {
+    background: var(--miku-teal-fill) !important;
+}
+
+.craqEUaUcW4- .VdfBbQFoRWg-.-of8UgIAp3Y-,
+.craqEUaUcW4- .VdfBbQFoRWg-.-of8UgIAp3Y- * {
+    color: #fff !important;
+}
+
+.craqEUaUcW4- .ALPA-Coan-k- /* DesktopControls (player) */ {
+    background: rgba(255, 255, 255, 0.72) !important;
+    border: 1px solid var(--glass-line);
+    border-radius: 10px;
+}
+
+.craqEUaUcW4- .hVeXLnae0zI- /* CurrentTrackContainer */,
+.craqEUaUcW4- .hVeXLnae0zI- svg {
+    color: var(--miku-text-2) !important;
+}
+
+/* Album art opened large (ModalBox / ArtworkContainer) */
+.I355rTI5QnM- {
+    background: #f4fafb !important;
+    box-shadow: inset 0 0 0 1px var(--glass-line) !important;
+}
+
+.kOXqTCsUZF8- {
+    background-color: rgba(var(--miku-aqua-rgb), 0.3) !important;
+    box-shadow: none !important;
+}
+
+/* Non-Steam game page: the "added from outside Steam" note, white at 50% */
+.Mt-q5bmB8q4- {
+    color: var(--miku-text-2) !important;
+    border-color: rgba(var(--miku-teal-rgb), 0.45) !important;
+}
+
 /* Store widget inside an article (StoreSaleWidgetContainer): dark gradient
    with grey text in Steam; light glass card here. The discount box keeps
    Steam's green so sales still read as sales. */
@@ -1349,23 +1658,23 @@ body.Dkzap317Nac- /* v6 */ {
 }
 
 /* ControlSectionRightSide: CloseButton / ScrollButton (up, down, game art) */
-:is(.TlGGn2-aFiY-, .QHtC9T0nSOI-) {
+:is(.TlGGn2-aFiY-, .QHtC9T0nSOI-, .gXgENsjUNSk-) {
     background: rgba(255, 255, 255, 0.92) !important;
     border-color: var(--glass-line) !important;
     color: var(--miku-text-2) !important;
     box-shadow: 0 2px 8px rgba(var(--miku-deep-rgb), 0.15);
 }
 
-:is(.TlGGn2-aFiY-, .QHtC9T0nSOI-):hover {
+:is(.TlGGn2-aFiY-, .QHtC9T0nSOI-, .gXgENsjUNSk-):hover {
     background: var(--miku-teal-fill) !important;
     color: #fff !important;
 }
 
-:is(.TlGGn2-aFiY-, .QHtC9T0nSOI-) svg :is(line, polygon, path, polyline) {
+:is(.TlGGn2-aFiY-, .QHtC9T0nSOI-, .gXgENsjUNSk-) svg :is(line, polygon, path, polyline) {
     stroke: currentColor !important;
 }
 
-:is(.TlGGn2-aFiY-, .QHtC9T0nSOI-) svg :is(polygon, path):not([fill="none"]) {
+:is(.TlGGn2-aFiY-, .QHtC9T0nSOI-, .gXgENsjUNSk-) svg :is(polygon, path):not([fill="none"]) {
     fill: currentColor !important;
 }
 

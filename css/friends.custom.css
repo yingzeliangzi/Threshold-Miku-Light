@@ -1057,3 +1057,10 @@ html.client_chat_frame body.ModalDialogBody {
 .title-area-highlight {
     opacity: 0;
 }
+
+/* Line along the top of the friends list or a chat window that has the
+   focus: teal to navy in Steam */
+.title-area-highlight,
+.singleWindowFocusBar {
+    background: linear-gradient(to right, var(--miku-teal), rgb(var(--miku-aqua-rgb))) !important;
+}

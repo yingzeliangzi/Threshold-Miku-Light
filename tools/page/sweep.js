@@ -1,10 +1,11 @@
 // Readability sweep that only reads the DOM (no screenshot), so it also works on hidden windows.
-// Returns { dark: [...], text: [...] }:
+// Returns { dark: [...], text: [...], blue: [...] }:
 //   dark  elements that paint a dark background themselves (not images / artwork)
 //   text  text whose contrast with the background it actually sits on is below 3:1;
 //         that background is worked out by blending the ancestors' background colours over
 //         the skin's light base. "art": true means artwork (a background-image) is behind it,
 //         so the real backdrop may differ.
+//   blue  Steam's own accent blue (#1a9fff, #225dce ...) left on a background, a gradient, text or an icon
 (() => {
   // hidden windows don't run animation frames, so a running transition would freeze on its start value
   const noAnim = document.createElement('style');
@@ -20,12 +21,23 @@
   const SKIP = new Set(['IMG', 'VIDEO', 'CANVAS', 'svg', 'path', 'IFRAME', 'image', 'SCRIPT', 'STYLE']);
   const shown = (e) => { for (let n = e; n && n.nodeType === 1; n = n.parentElement) { const cs = getComputedStyle(n); if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) < 0.05) return false; } return true; };
   const chain = (e) => { const out = []; for (let n = e; n && n.nodeType === 1 && out.length < 4; n = n.parentElement) { const c = typeof n.className === 'string' ? n.className.trim().split(/\s+/).filter(Boolean).slice(0, 3).join('.') : ''; out.push(n.tagName.toLowerCase() + (c ? '.' + c : '')); } return out; };
-  const dark = [], text = [], seenD = new Set(), seenT = new Set();
+  const isBlue = (c) => { if (!c || c[3] < 0.35) return false; const [r, g, b] = c, mx = Math.max(r, g, b), mn = Math.min(r, g, b); if (mx !== b || mx < 110 || (mx - mn) / mx < 0.5) return false; const h = 240 + 60 * (r - g) / (mx - mn); return h > 196 && h < 232; };
+  const dark = [], text = [], blue = [], seenD = new Set(), seenT = new Set(), seenB = new Set();
   for (const e of document.querySelectorAll('body *')) {
     if (SKIP.has(e.tagName)) continue;
     const r = e.getBoundingClientRect();
     if (r.width < 2 || r.height < 2) continue;
     const cs = getComputedStyle(e);
+    // --- Steam blue
+    if (e.tagName !== 'svg' && !e.closest('svg')) {
+      const hasText = [...e.childNodes].some((n) => n.nodeType === 3 && n.nodeValue.trim());
+      const icon = e.querySelector(':scope > svg'), ics = icon && getComputedStyle(icon);
+      const what = isBlue(parse(cs.backgroundColor)) && 'background ' + cs.backgroundColor
+        || !cs.backgroundImage.includes('url(') && [...cs.backgroundImage.matchAll(/rgba?\([^)]+\)/g)].some((m) => isBlue(parse(m[0]))) && 'gradient ' + cs.backgroundImage.slice(0, 80)
+        || hasText && isBlue(parse(cs.color)) && 'text ' + cs.color
+        || ics && (isBlue(parse(ics.fill)) || isBlue(parse(ics.color)) && ics.fill === ics.color) && 'icon ' + ics.fill;
+      if (what && shown(e)) { const key = chain(e).slice(0, 2).join('<'); if (!seenB.has(key)) { seenB.add(key); blue.push({ what, chain: chain(e), t: (e.innerText || '').trim().slice(0, 40) }); } }
+    }
     // --- dark backgrounds
     if (r.width >= 24 && r.height >= 12 && !cs.backgroundImage.includes('url(')) {
       const bc = parse(cs.backgroundColor);
@@ -66,5 +78,5 @@
   }
   noAnim.remove();
   text.sort((a, b) => a.cr - b.cr);
-  return JSON.stringify({ title: document.title, dark, text });
+  return JSON.stringify({ title: document.title, dark, text, blue });
 })();

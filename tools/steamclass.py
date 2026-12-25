@@ -15,6 +15,10 @@ the last webpack commit) against the new CSS rule by rule: same selector
 shape, same declarations once colours, gradients and media queries are
 normalised. Then each leftover module was matched within its own rules.
 Vite hashes stay the same from build to build, so this should rarely be needed.
+names.json keeps the readable names that switch would have lost.
+
+To look for parts of Steam the skin misses: crawl.mjs (walks through the pages)
+and cssprobe.mjs (checks every dark or light rule in Steam's CSS).
 
   python steamclass.py export              read the class table from steamui/ -> classmap.json
   python steamclass.py hash <hash> ...     hashed class -> readable name(s)
@@ -42,7 +46,10 @@ SKIN = TOOLS.parent
 STEAMUI = SKIN.parent.parent
 MAP_FILE = TOOLS / 'classmap.json'
 SNAP_FILE = TOOLS / 'selectors.snapshot.json'
+NAMES_FILE = TOOLS / 'names.json'  # readable names saved from the last webpack build, for cssprobe.mjs too
+# webkit.css styles the store's web pages; their classes are not in the client
 SKIN_FILES = sorted([*SKIN.glob('*.css'), *(SKIN / 'css').glob('*.css'), *(SKIN / 'js').glob('*.js')])
+SKIN_FILES = [f for f in SKIN_FILES if f.name != 'webkit.css']
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -145,9 +152,10 @@ def cmd_export():
 def cmd_hash(args):
     d = load_map()
     m, valid = d['map'], set(d.get('valid', []))
+    names = json.loads(NAMES_FILE.read_text(encoding='utf-8')) if NAMES_FILE.exists() else {}
     for h in args:
         h = h.lstrip('.')
-        print(f'{h}  ->  {readable(m[h]) if h in m else "(exists, name not kept)" if h in valid else "(not in current Steam)"}')
+        print(f'{h}  ->  {readable(m[h]) if h in m else names[h].split(".", 1)[1] if h in names else "(exists, name not kept)" if h in valid else "(not in current Steam)"}')
 
 
 def cmd_name(args):

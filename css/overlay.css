@@ -1,0 +1,234 @@
+/* =====================================================================
+   Threshold-Miku Light - In-game overlay (Shift+Tab)
+   (loaded through libraryroot.custom.css)
+
+   The overlay's windows (game overview, achievements, notes, clock, guides,
+   discussions, browser, screenshots) are popups of their own, painted with
+   one dark gradient by their frame.
+
+   A window pinned on top of the game (.rfZwTCnSRyg-) is see-through and
+   keeps Steam's light text, which has to stay readable over the game.
+   Big Picture's windows (.kBIL-0iNhLM-, e.g. the controller settings) are
+   left alone.
+   ===================================================================== */
+
+/* Window frame */
+body:not(.kBIL-0iNhLM-) .a924d-UhvAk-:not(.rfZwTCnSRyg-):not(.OverlayTimeline) {
+    background: linear-gradient(160deg, #f6fcfc 0%, #e3f3f3 100%) !important;
+    color: var(--miku-text-2);
+}
+
+/* A pinned window lets the game show through; settings.css gives every popup
+   a light base, which hid the game and the window's own white text */
+body.ModalDialogBody:has(.a924d-UhvAk-.rfZwTCnSRyg-) {
+    background: transparent !important;
+}
+
+/* Rounded corners and a thin edge, so overlapping windows stay apart. Only
+   the overlay's own windows (body ._68Ebf3RFJvI-): they are see-through, the
+   popups on the desktop are not. A shadow would be cut off at the window. */
+body.ModalDialogBody._68Ebf3RFJvI- {
+    background: transparent !important;
+}
+
+body._68Ebf3RFJvI- .a924d-UhvAk-:not(.rfZwTCnSRyg-) {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+body._68Ebf3RFJvI- .a924d-UhvAk-:not(.rfZwTCnSRyg-)::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    border: 1px solid rgba(var(--miku-ink-rgb), 0.55);
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+/* Title bar: title, pin, collapse and close */
+body:not(.kBIL-0iNhLM-) .a924d-UhvAk-:not(.rfZwTCnSRyg-) .title-area-children,
+body:not(.kBIL-0iNhLM-) .a924d-UhvAk-:not(.rfZwTCnSRyg-) .NqV-KkxW8Ao-,
+body:not(.kBIL-0iNhLM-) .a924d-UhvAk-:not(.rfZwTCnSRyg-) .aSROiKdGURI- {
+    color: var(--miku-text-2) !important;
+}
+
+body:not(.kBIL-0iNhLM-) .a924d-UhvAk-:not(.rfZwTCnSRyg-) .NqV-KkxW8Ao-:hover,
+body:not(.kBIL-0iNhLM-) .a924d-UhvAk-:not(.rfZwTCnSRyg-) .aSROiKdGURI-:hover,
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .NqV-KkxW8Ao-.TgE3m4gogBk- /* pinned */,
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .aSROiKdGURI-.cw8phjbPO54- {
+    color: var(--miku-teal-ink) !important;
+}
+
+/* loading picture: white, made for the dark frame */
+body:not(.kBIL-0iNhLM-) .a924d-UhvAk-:not(.rfZwTCnSRyg-) img[src*="steam_spinner"] {
+    filter: brightness(0) opacity(0.55);
+}
+
+/* --- Game overview --- */
+.gGxAFAL943k- {
+    background: transparent !important;
+}
+
+.gGxAFAL943k- .GhFGkgaEZdo-.G28rtP0h9HA-,
+.gGxAFAL943k- .GhFGkgaEZdo- .mT4rRfrfQTk- ._1-Dji8tfGNw-,
+.gGxAFAL943k- .GhFGkgaEZdo- .QTxTAm36yDM- ._7JkGPewD5IA-,
+.gGxAFAL943k- .GhFGkgaEZdo- .piF5EhxYFa4-,
+.gGxAFAL943k- .GhFGkgaEZdo- .zA0Ma75PVe8- {
+    background-color: rgba(255, 255, 255, 0.82) !important;
+    color: var(--miku-text) !important;
+}
+
+.gGxAFAL943k- .GhFGkgaEZdo- .mT4rRfrfQTk- ._1-Dji8tfGNw-:hover,
+.gGxAFAL943k- .GhFGkgaEZdo- .QTxTAm36yDM- ._7JkGPewD5IA-:hover,
+.gGxAFAL943k- .GhFGkgaEZdo- .piF5EhxYFa4-:hover,
+.gGxAFAL943k- .GhFGkgaEZdo- .zA0Ma75PVe8-:hover {
+    background-color: var(--miku-teal-wash) !important;
+}
+
+.GameOverview .NNz4ERMAOQY- /* window title */ {
+    color: var(--miku-text) !important;
+}
+
+/* section headers */
+.gGxAFAL943k- .eCdQEGAxYXk- .eVU6BzDEKM4-,
+.gGxAFAL943k- .GhFGkgaEZdo- .eVU6BzDEKM4- {
+    background-color: var(--miku-teal-wash) !important;
+    color: var(--miku-teal-ink) !important;
+}
+
+.gGxAFAL943k- .GhFGkgaEZdo- .eVU6BzDEKM4- svg {
+    color: var(--miku-teal-ink) !important;
+}
+
+.gGxAFAL943k- .GhFGkgaEZdo- .VA5wiziiaPw-,
+.gGxAFAL943k- .GhFGkgaEZdo- .QTxTAm36yDM- .MrpOfa-VFBI-,
+.gGxAFAL943k- .GhFGkgaEZdo- .QTxTAm36yDM- ._2OfsOk14b-E- {
+    color: var(--miku-text) !important;
+}
+
+.gGxAFAL943k- .GhFGkgaEZdo- .QTxTAm36yDM- .yierbQ6Y0bU- {
+    color: var(--miku-text-2) !important;
+}
+
+/* --- Notes (also the notes window opened from the library) --- */
+.kkukKS4eyUo- /* EditorInput */ {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border: 1px solid var(--glass-line);
+    border-radius: 8px;
+    box-shadow: none !important;
+    color: var(--miku-text) !important;
+}
+
+.kkukKS4eyUo- a,
+.kkukKS4eyUo- a:hover {
+    color: var(--miku-teal-ink) !important;
+    border-bottom-color: rgba(var(--miku-teal-rgb), 0.6) !important;
+}
+
+/* pinned: see-through, as Steam has it */
+.a924d-UhvAk-.rfZwTCnSRyg- .kkukKS4eyUo- {
+    background: #111 !important;
+    border-color: transparent;
+    color: #c1c6cf !important;
+}
+
+/* formatting toolbar: Steam draws most of its icons in fixed white */
+.uovoG-49-aA- .SVGIcon_Button,
+.uovoG-49-aA- .SVGIcon_Button [fill="#fff" i] {
+    fill: currentColor !important;
+}
+
+.a924d-UhvAk-.rfZwTCnSRyg- .DialogContent._DialogLayout.rLxoT9L8pa8- {
+    background: transparent !important;
+}
+
+/* --- Clock, stopwatch and timer --- */
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .S-ML1xJ2g6g- ._6zj1EJeADnw-:not(.mHUNUyJB78w-) {
+    color: var(--miku-text-2) !important;
+    text-shadow: none !important;
+}
+
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .J-N2NNaEaW4- .FYhqS8sKQ-8- /* text size */ {
+    color: var(--miku-text-2) !important;
+}
+
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .J-N2NNaEaW4- .jzi64FxrSgs-,
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .Y7fhFin9vbI- .mq5Mgw0-NfI- {
+    color: var(--miku-text) !important;
+}
+
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .Y7fhFin9vbI- .mq5Mgw0-NfI- .cdsFfO76NAU-:not(._6vujomBzcBQ-) {
+    background-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .Y7fhFin9vbI- .J9eok4bFebo- .DialogButton {
+    color: var(--miku-text) !important;
+}
+
+.a924d-UhvAk-:not(.rfZwTCnSRyg-) .Y7fhFin9vbI- .J9eok4bFebo- .v03ibNX7nVI- {
+    background: var(--miku-teal-fill) !important;
+    color: #fff !important;
+}
+
+/* --- Browser, guides, discussions: tabs and address bar --- */
+.bJe5vGhEE30- .odVrw6MEuR0- /* BrowserTab */ {
+    background-color: rgba(255, 255, 255, 0.55) !important;
+    border-color: var(--glass-line) !important;
+}
+
+.bJe5vGhEE30- .odVrw6MEuR0-:hover {
+    background-color: var(--miku-teal-wash) !important;
+}
+
+.bJe5vGhEE30- .odVrw6MEuR0-.QuIYZbR9gWI- /* Active */ {
+    background-color: #fff !important;
+}
+
+.bJe5vGhEE30- .odVrw6MEuR0-,
+.bJe5vGhEE30- .odVrw6MEuR0- .-DBOCmzCljk- /* TabTitle */ {
+    color: var(--miku-text) !important;
+}
+
+._2Yu5V-q6G-I- /* URLBar */ {
+    background: rgba(255, 255, 255, 0.72) !important;
+    color: var(--miku-text-2) !important;
+}
+
+._2Yu5V-q6G-I- .HHoawg0Vg0w-:not(.fq7fbqxBl-Q-),
+._2Yu5V-q6G-I- .Yk5zcQezO90- ._950jsipmLZs-:not(.fq7fbqxBl-Q-),
+._2Yu5V-q6G-I- .YXmLEa-EW6U-:not(.ILN1PeHz4vU-):not(.f34X7-henoo-) {
+    color: var(--miku-text-2) !important;
+}
+
+._2Yu5V-q6G-I- .YXmLEa-EW6U-:hover,
+._2Yu5V-q6G-I- .Yk5zcQezO90-:hover {
+    background: var(--miku-teal-wash) !important;
+}
+
+._2Yu5V-q6G-I- .YXmLEa-EW6U-.ILN1PeHz4vU- /* disabled */ {
+    color: rgba(var(--miku-ink-rgb), 0.35) !important;
+}
+
+._2Yu5V-q6G-I- .YXmLEa-EW6U-.f34X7-henoo- /* active */ {
+    background: var(--miku-teal-fill) !important;
+    color: #fff !important;
+}
+
+._2Yu5V-q6G-I- .Yk5zcQezO90-::after {
+    background: var(--glass-line) !important;
+}
+
+._2Yu5V-q6G-I- ._950jsipmLZs- .DialogInput {
+    background: rgba(255, 255, 255, 0.9) !important;
+    color: var(--miku-text) !important;
+    box-shadow: 0 0 0 1px var(--glass-line) !important;
+}
+
+/* behind the web page: store and community pages are see-through and lay a
+   deep-teal veil for their light text (webkit.css), so the same artwork as
+   in the main window shows through */
+.a924d-UhvAk- .yIBcwRgPTrE-,
+.a924d-UhvAk- .LanyBQH04cg- {
+    background: rgb(var(--miku-deep-rgb)) url(../imgs/mainBG.jpg) no-repeat center center / cover !important;
+}
