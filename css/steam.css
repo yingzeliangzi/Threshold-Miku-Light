@@ -130,7 +130,13 @@ body.Dkzap317Nac- /* v6 */ {
 ._9i6wly5eFP8-._1CKlUMeUypQ- ._7Ncqx72nJZs- {
     color: var(--miku-teal-ink) !important;
     font-weight: 600;
-    border-bottom: 3px solid var(--miku-teal);
+    text-shadow: none !important;
+}
+
+/* the line under it (Steam's own, blue by default); Steam's rule has one more
+   class (:not(.Disabled)) */
+._9i6wly5eFP8-._1CKlUMeUypQ- ._7Ncqx72nJZs-._7Ncqx72nJZs-::after {
+    background: var(--miku-teal-deep);
 }
 
 /* SuperNav back / forward arrows */
@@ -447,6 +453,12 @@ body.Dkzap317Nac- /* v6 */ {
 /* AdvancedSearchButton (filter icon next to search) */
 .IDNIJdmY7hk- {
     color: var(--miku-text-2) !important;
+}
+
+/* ... and its box while a search is typed in, when filters cannot be used */
+.jMO7czlJARs- .CZ3RkTDychM-.oR82wsgRuD0- /* Disabled */ {
+    --library-advancedsearch-icon-hover-fill: rgba(var(--miku-ink-rgb), 0.4);
+    background-color: rgba(255, 255, 255, 0.55) !important;
 }
 
 /* --- Section header (collection name rows, e.g. お気に入り) ---
@@ -1592,6 +1604,7 @@ a.N7OtL5zwQl8-,
 }
 
 .craqEUaUcW4- .hVeXLnae0zI- /* CurrentTrackContainer */,
+.craqEUaUcW4- .hVeXLnae0zI- .i-c0h9S4-9w- /* the track's name */,
 .craqEUaUcW4- .hVeXLnae0zI- svg {
     color: var(--miku-text-2) !important;
 }
@@ -2728,6 +2741,7 @@ a.N7OtL5zwQl8-,
 }
 
 .x5WmLt5lMmo- /* SectionItemStatus */,
+._1AOe7sZG5s0- /* ProgressDetails */,
 ._1AOe7sZG5s0- ._2sWT7TJmLKQ- /* ProgressDetails > Value */ {
     color: var(--miku-text-2) !important;
 }
@@ -2780,4 +2794,21 @@ a.N7OtL5zwQl8-,
 .h6ztqgqtW-M- .zxdpjCqJYFQ- {
     color: #ffffff !important;
     font-weight: 600;
+}
+
+/* White icons that vanished on the light base: the plus of "create a new
+   collection" (BigPlus), and the feature list of a game page (Icon: single /
+   multiplayer, cloud, controller ...; some are pictures) */
+.wtOWS2NgsTY-._74Mly2HX940- .FlcH9NDFhPw- {
+    color: var(--miku-teal-ink) !important;
+}
+
+.HYKd6K0MQpQ- ._2QEuHNVPcnQ- {
+    color: var(--miku-text-2) !important;
+    opacity: 0.75 !important;
+}
+
+.HYKd6K0MQpQ- img._2QEuHNVPcnQ- {
+    filter: brightness(0);
+    opacity: 0.6 !important;
 }

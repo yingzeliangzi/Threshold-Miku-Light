@@ -38,7 +38,7 @@ The screenshots use the Japanese Steam client; the skin works with any Steam lan
    **Millennium**: choose **Threshold-Miku-Light**.
 3. Fully quit Steam (Steam → Exit) and start it again.
 
-The scripts (Inject JavaScript) do three small things: show the background on the first store / community page you open, keep the skin's cursor over window title bars (the skin moves the window itself), and size right-click menu windows to fit. Everything else is CSS.
+The scripts (Inject JavaScript) do four small things: show the background on the first store / community page you open, keep the skin's cursor over window title bars (the skin moves the window itself), size right-click menu windows to fit, and add a working "back to top" button to community posts that open over a page. Everything else is CSS.
 
 ---
 
@@ -57,18 +57,18 @@ The scripts (Inject JavaScript) do three small things: show the background on th
 
 ## After a Steam update
 
-Steam's class names are hashes such as `_3x1HklzyDs4TEjACrRO2tB` and can change with big updates. The tools in `tools/` read Steam's own "readable name → hash" table through its debugging port and move the skin to the new names.
+Steam's class names are hashes such as `sLdtmSh8EWA-` and can change with big updates. The tools in `tools/` read the class names from Steam's own files, move the skin to the new ones and look for parts the skin misses.
 
 Setup: create an empty file `.cef-enable-remote-debugging` in the `Steam\` folder and restart Steam, then install [Node.js](https://nodejs.org/) 22+ and Python 3. In `tools/`:
 
 ```bash
-python steamclass.py export            # read the class table from the running Steam
+python steamclass.py export            # read the class table from Steam's files
 python steamclass.py check             # list classes in the skin that no longer exist
 python steamclass.py migrate --write   # rename them to the new hashes (leave out --write to preview)
 python steamclass.py snapshot          # save the new state for the next update
 ```
 
-If `check` reports missing classes, open the related pages in Steam first (Steam loads its UI on demand), then `export` again. `uicheck.py` and `cssaudit.py` find dark areas and hard-to-read text; each script lists its commands at the top.
+`uicheck.py`, `crawl.mjs` and `cssprobe.mjs` find dark areas and hard-to-read text: `crawl.mjs` walks through Steam's pages, `cssprobe.mjs` checks Steam's CSS rules without opening them. Each script lists its commands at the top.
 
 ---
 

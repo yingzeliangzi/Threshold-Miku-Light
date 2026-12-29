@@ -38,7 +38,7 @@
    **Millennium**：选择 **Threshold-Miku-Light**。
 3. 完全退出 Steam（Steam → 退出）后重新打开。
 
-脚本（注入Javascript）只做三件小事：让第一次打开的商店 / 社区页面也显示背景；让窗口标题栏上也显示皮肤的指针（由皮肤自己移动窗口）；让右键菜单的窗口大小贴合菜单。其余全部是 CSS。
+脚本（注入Javascript）只做四件小事：让第一次打开的商店 / 社区页面也显示背景；让窗口标题栏上也显示皮肤的指针（由皮肤自己移动窗口）；让右键菜单的窗口大小贴合菜单；给盖在页面上打开的社区内容加一个能点的“回到顶部”按钮。其余全部是 CSS。
 
 ---
 
@@ -57,18 +57,18 @@
 
 ## Steam 更新后
 
-Steam 的 class 名是 `_3x1HklzyDs4TEjACrRO2tB` 这样的乱码，大更新后可能会变。`tools/` 里的工具通过 Steam 的调试端口读出它自带的「可读名 → 乱码」对照表，把皮肤迁移到新名字。
+Steam 的 class 名是 `sLdtmSh8EWA-` 这样的乱码，大更新后可能会变。`tools/` 里的工具从 Steam 自己的文件里读出 class 名，把皮肤迁移到新名字，并查找皮肤没有覆盖到的地方。
 
 准备：在 `Steam\` 目录下新建一个空文件 `.cef-enable-remote-debugging` 并重启 Steam，再安装 [Node.js](https://nodejs.org/) 22+ 和 Python 3。在 `tools/` 下运行：
 
 ```bash
-python steamclass.py export            # 从运行中的 Steam 导出对照表
+python steamclass.py export            # 从 Steam 的文件里读出 class 列表
 python steamclass.py check             # 列出皮肤里已失效的 class
 python steamclass.py migrate --write   # 改成新的乱码（去掉 --write 只预览）
 python steamclass.py snapshot          # 记录新状态，供下次更新使用
 ```
 
-如果 `check` 报告 class 缺失，先在 Steam 里打开相关页面（Steam 按需加载界面），再重新 `export`。`uicheck.py` 和 `cssaudit.py` 用来找深色区域和看不清的文字，每个脚本开头都列出了它的命令。
+`uicheck.py`、`crawl.mjs` 和 `cssprobe.mjs` 用来找深色区域和看不清的文字：`crawl.mjs` 逐页打开 Steam 检查，`cssprobe.mjs` 不用打开页面，直接检查 Steam 的 CSS 规则。每个脚本开头都列出了它的命令。
 
 ---
 

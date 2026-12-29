@@ -1,0 +1,79 @@
+/* =====================================================================
+   Threshold-Miku Light - Music player
+   (soundtrack pages, the player that opens from the title bar while music
+   is playing, the overlay). dialogs.css and menus.css import this file;
+   both import global.css, which has the colours.
+   ===================================================================== */
+
+/* Music player buttons (IconButton): shuffle, previous, play, next, repeat,
+   volume. Steam draws their icons in white, through two variables. */
+button.GfSeFdoQN7U-.DialogButton {
+    --library-soundtrack-iconbutton-stroke: none;
+    --library-soundtrack-iconbutton-fill: var(--miku-text-3);
+    background: transparent !important;
+    border-color: transparent !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+button.GfSeFdoQN7U-.bLUpcMlenis-.DialogButton /* Active */ {
+    --library-soundtrack-iconbutton-fill: var(--miku-text);
+}
+
+button.GfSeFdoQN7U-.DialogButton:not(.Disabled):hover {
+    --library-soundtrack-iconbutton-stroke: none;
+    --library-soundtrack-iconbutton-fill: var(--miku-teal-ink);
+    background: var(--miku-teal-wash) !important;
+}
+
+button.GfSeFdoQN7U-.g57EQ1G2CEU-.DialogButton:not(.Disabled) /* Large: play / pause */ {
+    --library-soundtrack-iconbutton-fill: #fff;
+    background: var(--miku-teal-fill) !important;
+}
+
+button.GfSeFdoQN7U-.g57EQ1G2CEU-.DialogButton:not(.Disabled):hover {
+    background: var(--miku-teal-fill-hover) !important;
+}
+
+button.GfSeFdoQN7U-.gpfocus.DialogButton svg path {
+    stroke: none;
+    fill: var(--library-soundtrack-iconbutton-fill);
+}
+
+/* Steam's hover shadow. These buttons are not positioned, so it would frame
+   the whole row of buttons instead of the one under the mouse. */
+button.GfSeFdoQN7U-.DialogButton::before {
+    content: none;
+}
+
+/* Playing time and volume. The volume row reaches the repeat button, so it
+   gets no panel of its own. */
+.oeghmCoSTd8- .JJWOk--VgGc- /* ControlBlock Text */,
+.oeghmCoSTd8- .zHXVdka2fI0- /* VolumeControl */ {
+    color: var(--miku-text-2);
+}
+
+.oeghmCoSTd8- .zHXVdka2fI0-.kwxrGJQL5-4-.-ELZx7BKnW4- {
+    background: transparent !important;
+    border-color: transparent;
+    box-shadow: none;
+}
+
+/* Slider tracks without a handle style of their own (music position, volume).
+   The recording player sets its own colours and keeps them. */
+.bhfWNpXbH4Q-,
+.SQNxSZeoBHU- {
+    --left-track-color: var(--miku-teal-deep);
+    background-color: rgba(var(--miku-teal-rgb), 0.22);
+}
+
+/* Title-bar player: the album at the bottom */
+.vTeZ2aAiQQM- > .DialogButton.EmptyButton {
+    background: rgba(var(--miku-aqua-rgb), 0.35) !important;
+    border-radius: 6px;
+    color: var(--miku-text) !important;
+}
+
+.vTeZ2aAiQQM- > .DialogButton.EmptyButton:hover {
+    background: rgba(var(--miku-aqua-rgb), 0.6) !important;
+}

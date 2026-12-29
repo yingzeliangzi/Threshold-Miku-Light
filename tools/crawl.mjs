@@ -57,6 +57,8 @@ const KNOWN = new RegExp([
   'rALHh8gNXzk-', '-oIKqTeuyo8-', 'FlcSIYONWGQ-', // "zzz", nickname star, quote mark: small marks in their own colour
   'jOrR968-SXs-', 'cEhrtIM4JnM-', '^text$', // white on a coloured strip, or the game's name over its art
   'MIRPCLiqTN4-', '_6ro9yCwxPkY-', // a game that is updating: the skin's own --miku-blue-ink
+  '_1EZbnXS-4hI-', // the cloud on uploaded screenshots: white, with a dark edge
+  'SeIG9dGai4g-', // storage settings: the colour that stands for games in the drive chart
   'DialogButton\\._DialogLayout\\.Primary', // white on the teal button, fainter while it is disabled
 ].join('|'));
 const fresh = (list) => list.filter((x) => !KNOWN.test(x.chain[0]) && !(x.chain[0] === 'span' && /_6ro9yCwxPkY-/.test(x.chain[1])));
@@ -68,11 +70,12 @@ async function scan(win, name) {
   const raw = await win.ev(sweep);
   const seen = JSON.parse((await win.ev(`JSON.stringify([...new Set([...document.querySelectorAll('[class]')].flatMap(e => [...e.classList]))])`)) || '[]');
   seen.forEach((c) => classes.add(c));
-  const r = raw ? JSON.parse(raw) : { dark: [], text: [], blue: [], failed: true };
-  for (const k of ['dark', 'text', 'blue']) r[k] = fresh(r[k]);
+  const r = raw ? JSON.parse(raw) : { dark: [], text: [], blue: [], icon: [], failed: true };
+  for (const k of ['dark', 'text', 'blue', 'icon']) r[k] = fresh(r[k]);
+  r.icon = r.icon.filter((x) => !KNOWN.test(x.chain[1]));
   const where = await win.ev(`(() => { const t = [...document.querySelectorAll('body *')].filter(e => !e.childElementCount && e.textContent.trim()).length; return t; })()`);
-  results.push({ name, texts: where, dark: r.dark, text: r.text, blue: r.blue, failed: r.failed });
-  console.log(`${String(r.dark.length).padStart(3)} dark ${String(r.text.length).padStart(3)} faint ${String(r.blue.length).padStart(3)} blue  ${String(where).padStart(4)} texts  ${name}`);
+  results.push({ name, texts: where, dark: r.dark, text: r.text, blue: r.blue, icon: r.icon, failed: r.failed });
+  console.log(`${String(r.dark.length).padStart(3)} dark ${String(r.text.length).padStart(3)} faint ${String(r.blue.length).padStart(3)} blue ${String(r.icon.length).padStart(3)} icon  ${String(where).padStart(4)} texts  ${name}`);
 }
 
 const shared = await find((t) => t.title === 'SharedJSContext');
@@ -167,7 +170,9 @@ if (group === 'main') {
     await url(u);
     const win = await find((t) => !before.has(t.id) && t.url.startsWith('about:blank') && t.title && !/Menu|Supernav/.test(t.title), 4000);
     if (!win) { console.log(`     ${name}: already open or no window`); continue; }
-    await sleep(1800);
+    // the loader adds the skin a moment after the window opens
+    for (let i = 0; i < 15 && !(await win.ev(`[...document.querySelectorAll('link[rel=stylesheet]')].some((l) => /skins|themes/.test(l.href) && l.sheet)`)); i++) await sleep(200);
+    await sleep(1500);
     await scan(win, name);
     if (process.env.SHOTS) { const s = await win.send('Page.captureScreenshot', { format: 'png' }); if (s.result?.data) fs.writeFileSync(path.join(process.env.SHOTS, `${name.replace(/\W+/g, '-')}.png`), Buffer.from(s.result.data, 'base64')); }
     await win.ev('(SteamClient.Window.Close(), 1)').catch(() => 0);
@@ -176,6 +181,6 @@ if (group === 'main') {
 
 fs.mkdirSync(path.join(TOOLS, 'out'), { recursive: true });
 fs.writeFileSync(path.join(TOOLS, 'out', `crawl-${group}.json`), JSON.stringify({ group, results, classes: [...classes].sort() }, null, 1));
-const bad = results.filter((r) => r.dark.length || r.text.length || r.blue.length);
+const bad = results.filter((r) => r.dark.length || r.text.length || r.blue.length || r.icon.length);
 console.log(`\n${results.length} pages, ${bad.length} with findings, ${classes.size} classes seen -> out/crawl-${group}.json`);
 process.exit(0);

@@ -149,3 +149,19 @@ body.v6 .page_content_ctn.dark,
 .discussions_view_more_link a {
     color: #8fd0f0 !important;
 }
+
+/* "Back to top" on community hubs while a post is open over the page (see
+   js/webkit.js): the page's own button cannot be reached, a copy replaces it */
+html.miku-layer-open #BackToTop,
+html:has(.FullModalOverlay .ModalOverlayContent.active) #BackToTop {
+    visibility: hidden !important;
+}
+
+#MikuBackToTop {
+    display: none;
+    z-index: 1700 !important;
+}
+
+#MikuBackToTop.miku-show {
+    display: block;
+}

@@ -165,6 +165,12 @@ body.fullheight {
     border-color: transparent !important;
 }
 
+/* the magnifier itself: pale grey-blue, lost on the light header */
+.TabSearchButton .ColorSelector {
+    stroke: var(--miku-text-2) !important;
+    fill: var(--miku-text-2) !important;
+}
+
 .TabSearchButton:hover .ColorSelector {
     stroke: var(--miku-teal-ink) !important;
     fill: var(--miku-teal-ink) !important;
@@ -1063,4 +1069,13 @@ html.client_chat_frame body.ModalDialogBody {
 .title-area-highlight,
 .singleWindowFocusBar {
     background: linear-gradient(to right, var(--miku-teal), rgb(var(--miku-aqua-rgb))) !important;
+}
+
+/* Number of unread messages: yellow on pale amber */
+.FriendMessageCount,
+.ChatUnreadMessageIndicator,
+.chatTab .chatTabUnreadBadge {
+    background: #ffd27a !important;
+    color: #5a3a00 !important;
+    font-weight: 600;
 }
